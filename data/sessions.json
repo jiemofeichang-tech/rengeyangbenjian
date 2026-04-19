@@ -1,0 +1,3360 @@
+{
+  "sessions": [
+    {
+      "sessionId": "s_mo5jcjyw_zm5nm0",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T09:00:15.512Z",
+      "startedAt": "2026-04-19T09:00:15.512Z",
+      "lastSeenAt": "2026-04-19T09:00:52.243Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 28,
+      "totalCount": 31
+    },
+    {
+      "sessionId": "s_mo5iq4he_rd77z1",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:42:49.010Z",
+      "startedAt": "2026-04-19T08:42:49.010Z",
+      "lastSeenAt": "2026-04-19T08:42:54.592Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-devil",
+            "name": "恶魔",
+            "orientation": "upright",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "正位",
+            "headline": "现状 · 恶魔正位",
+            "interpretation": "你现在和某种执念绑得有点紧，明知累却还舍不得放。",
+            "keywords": [
+              "执念",
+              "欲望",
+              "束缚感"
+            ]
+          },
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 正义正位",
+            "interpretation": "阻力在于你可能太在意绝对公平，导致决策迟迟不肯落地。",
+            "keywords": [
+              "判断",
+              "公平",
+              "责任"
+            ]
+          },
+          {
+            "key": "strength",
+            "name": "力量",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 力量正位",
+            "interpretation": "建议把温柔和坚定一起用出来，不必二选一。",
+            "keywords": [
+              "温柔掌控",
+              "耐心",
+              "内在力量"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像恶魔正位，卡点主要落在正义正位提示的主题上，下一步可优先参考力量正位的建议。",
+        "guidance": "建议把温柔和坚定一起用出来，不必二选一。"
+      },
+      "resultCode": "res_mo5iq7te_ktfiw7",
+      "durationMs": 4324
+    },
+    {
+      "sessionId": "s_mo5iq4hv_aop28k",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-19T08:42:49.027Z",
+      "startedAt": "2026-04-19T08:42:49.027Z",
+      "lastSeenAt": "2026-04-19T08:42:49.027Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo5iq4ho_jqf681",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-19T08:42:49.020Z",
+      "startedAt": "2026-04-19T08:42:49.020Z",
+      "lastSeenAt": "2026-04-19T08:42:49.020Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 28
+    },
+    {
+      "sessionId": "s_mo5io23d_6w59er",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:41:12.601Z",
+      "startedAt": "2026-04-19T08:41:12.601Z",
+      "lastSeenAt": "2026-04-19T08:41:19.223Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 29,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 正义逆位",
+            "interpretation": "你已经察觉某处失衡，但还没真正把问题摆到台面上。",
+            "keywords": [
+              "失衡",
+              "偏见",
+              "回避后果"
+            ]
+          },
+          {
+            "key": "temperance",
+            "name": "节制",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 节制正位",
+            "interpretation": "阻力在于你想更快见效，却忽略了很多东西需要慢慢调和。",
+            "keywords": [
+              "平衡",
+              "调和",
+              "慢慢配比"
+            ]
+          },
+          {
+            "key": "judgement",
+            "name": "审判",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 审判逆位",
+            "interpretation": "建议把自责换成复盘，别让过去的版本继续定义现在的你。",
+            "keywords": [
+              "迟疑",
+              "自我批判",
+              "不肯回应召唤"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像正义逆位，卡点主要落在节制正位提示的主题上，下一步可优先参考审判逆位的建议。",
+        "guidance": "建议把自责换成复盘，别让过去的版本继续定义现在的你。"
+      },
+      "resultCode": "res_mo5io776_iv1mx0",
+      "durationMs": 6622
+    },
+    {
+      "sessionId": "s_mo5io248_82nvl7",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-19T08:41:12.632Z",
+      "startedAt": "2026-04-19T08:41:12.632Z",
+      "lastSeenAt": "2026-04-19T08:41:12.632Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo5io23u_9c2a1c",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-19T08:41:12.618Z",
+      "startedAt": "2026-04-19T08:41:12.618Z",
+      "lastSeenAt": "2026-04-19T08:41:12.618Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 28
+    },
+    {
+      "sessionId": "s_mo5i5m45_qs0ri4",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:26:52.085Z",
+      "startedAt": "2026-04-19T08:26:52.085Z",
+      "lastSeenAt": "2026-04-19T08:26:58.287Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "judgement",
+            "name": "审判",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 审判逆位",
+            "interpretation": "你已经隐约知道自己该往哪里走，但心里还有很多自我质疑。",
+            "keywords": [
+              "迟疑",
+              "自我批判",
+              "不肯回应召唤"
+            ]
+          },
+          {
+            "key": "the-world",
+            "name": "世界",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 世界逆位",
+            "interpretation": "阻力在于最后那一步看似不大，却一直占着你的心力。",
+            "keywords": [
+              "收尾未尽",
+              "循环未闭合",
+              "该完成却拖着"
+            ]
+          },
+          {
+            "key": "the-chariot",
+            "name": "战车",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 战车正位",
+            "interpretation": "建议定一条主线持续推进，同时预留修正窗口。",
+            "keywords": [
+              "推进",
+              "胜负心",
+              "执行力"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像审判逆位，卡点主要落在世界逆位提示的主题上，下一步可优先参考战车正位的建议。",
+        "guidance": "建议定一条主线持续推进，同时预留修正窗口。"
+      },
+      "resultCode": "res_mo5i5pzo_wael6r",
+      "durationMs": 5030
+    },
+    {
+      "sessionId": "s_mo5i5m4w_t4g1by",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-19T08:26:52.112Z",
+      "startedAt": "2026-04-19T08:26:52.112Z",
+      "lastSeenAt": "2026-04-19T08:26:52.112Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo5i5m4j_57exqb",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-19T08:26:52.099Z",
+      "startedAt": "2026-04-19T08:26:52.099Z",
+      "lastSeenAt": "2026-04-19T08:26:52.099Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 28
+    },
+    {
+      "sessionId": "s_mo5h9to3_hgd5d3",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:02:08.883Z",
+      "startedAt": "2026-04-19T08:02:08.883Z",
+      "lastSeenAt": "2026-04-19T08:12:41.381Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 11,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-hermit",
+            "name": "隐士",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 隐士逆位",
+            "interpretation": "你需要独处没错，但退得太深时，外界会很难接近你。",
+            "keywords": [
+              "封闭",
+              "拖延接触",
+              "过度退回"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 月亮逆位",
+            "interpretation": "阻力在于真相快出来了，但你可能还没准备好直面它。",
+            "keywords": [
+              "看清情绪",
+              "迷雾散开",
+              "不再自欺"
+            ]
+          },
+          {
+            "key": "wheel-of-fortune",
+            "name": "命运之轮",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 命运之轮逆位",
+            "interpretation": "建议先稳住基本盘，等轮盘转回顺风时再放大动作。",
+            "keywords": [
+              "反复",
+              "节奏失衡",
+              "被动感"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像隐士逆位，卡点主要落在月亮逆位提示的主题上，下一步可优先参考命运之轮逆位的建议。",
+        "guidance": "建议先稳住基本盘，等轮盘转回顺风时再放大动作。"
+      },
+      "resultCode": "res_mo5hndov_lpit7t",
+      "durationMs": 632498
+    },
+    {
+      "sessionId": "s_mo5gi0g7_pnloxo",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T07:40:31.303Z",
+      "startedAt": "2026-04-19T07:40:31.303Z",
+      "lastSeenAt": "2026-04-19T07:54:01.467Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 31,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-sun",
+            "name": "太阳",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 太阳逆位",
+            "interpretation": "你还是有力量的，只是现在的光感被疲惫和高期待压暗了一些。",
+            "keywords": [
+              "过曝",
+              "高期待",
+              "快乐感下降"
+            ]
+          },
+          {
+            "key": "death",
+            "name": "死神",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 死神逆位",
+            "interpretation": "阻力在于你明知旧结构不再合适，却还在期待它自己变好。",
+            "keywords": [
+              "拖着不放",
+              "害怕切断",
+              "旧结构滞留"
+            ]
+          },
+          {
+            "key": "the-empress",
+            "name": "皇后",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 皇后逆位",
+            "interpretation": "建议重新画边界，别把温柔变成无底线的消耗。",
+            "keywords": [
+              "过度付出",
+              "沉溺舒适",
+              "边界松动"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像太阳逆位，卡点主要落在死神逆位提示的主题上，下一步可优先参考皇后逆位的建议。",
+        "guidance": "建议重新画边界，别把温柔变成无底线的消耗。"
+      },
+      "resultCode": "res_mo5gzdkl_8pa8ip",
+      "durationMs": 810164
+    },
+    {
+      "sessionId": "s_mo4jll46_objrbd",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T16:19:30.726Z",
+      "startedAt": "2026-04-18T16:19:30.726Z",
+      "lastSeenAt": "2026-04-18T16:21:06.922Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 31,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-empress",
+            "name": "皇后",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 皇后逆位",
+            "interpretation": "你一边想照顾所有人，一边也开始感到自己的能量被慢慢耗空。",
+            "keywords": [
+              "过度付出",
+              "沉溺舒适",
+              "边界松动"
+            ]
+          },
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 正义逆位",
+            "interpretation": "阻力在于你想避开后果，可拖得越久，代价越容易放大。",
+            "keywords": [
+              "失衡",
+              "偏见",
+              "回避后果"
+            ]
+          },
+          {
+            "key": "the-magician",
+            "name": "魔术师",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 魔术师正位",
+            "interpretation": "建议挑一件最关键的事，把资源集中在第一步落地上。",
+            "keywords": [
+              "资源整合",
+              "表达",
+              "启动力"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像皇后逆位，卡点主要落在正义逆位提示的主题上，下一步可优先参考魔术师正位的建议。",
+        "guidance": "建议挑一件最关键的事，把资源集中在第一步落地上。"
+      },
+      "resultCode": "res_mo4jnnc4_rfmth9",
+      "durationMs": 96196
+    },
+    {
+      "sessionId": "s_mo4h7sgx_t3xosu",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T15:12:47.841Z",
+      "startedAt": "2026-04-18T15:12:47.841Z",
+      "lastSeenAt": "2026-04-18T16:18:44.222Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 35
+    },
+    {
+      "sessionId": "s_mo4jfjwt_zh3d5g",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T16:14:49.229Z",
+      "startedAt": "2026-04-18T16:14:49.229Z",
+      "lastSeenAt": "2026-04-18T16:14:55.228Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "temperance",
+            "name": "节制",
+            "orientation": "upright",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "正位",
+            "headline": "现状 · 节制正位",
+            "interpretation": "你现在需要的不是加码，而是把不同部分重新调到一个舒服配比。",
+            "keywords": [
+              "平衡",
+              "调和",
+              "慢慢配比"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 月亮逆位",
+            "interpretation": "阻力在于真相快出来了，但你可能还没准备好直面它。",
+            "keywords": [
+              "看清情绪",
+              "迷雾散开",
+              "不再自欺"
+            ]
+          },
+          {
+            "key": "the-emperor",
+            "name": "皇帝",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 皇帝逆位",
+            "interpretation": "建议把“必须这样”改成“我们可以怎样更稳”，冲突会少很多。",
+            "keywords": [
+              "过硬",
+              "固执",
+              "压迫感"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像节制正位，卡点主要落在月亮逆位提示的主题上，下一步可优先参考皇帝逆位的建议。",
+        "guidance": "建议把“必须这样”改成“我们可以怎样更稳”，冲突会少很多。"
+      },
+      "resultCode": "res_mo4jfnob_q7d8dn",
+      "durationMs": 4882
+    },
+    {
+      "sessionId": "s_mo4jfk2v_7qf9z0",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:14:49.447Z",
+      "startedAt": "2026-04-18T16:14:49.447Z",
+      "lastSeenAt": "2026-04-18T16:14:55.096Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 3,
+      "totalCount": 28,
+      "resultCode": "res_mo4jfofn_fwhcxb",
+      "durationMs": 5649
+    },
+    {
+      "sessionId": "s_mo4jfk3m_hgzn76",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T16:14:49.474Z",
+      "startedAt": "2026-04-18T16:14:49.474Z",
+      "lastSeenAt": "2026-04-18T16:14:49.474Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4jdvcj_n0iuuj",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T16:13:30.738Z",
+      "startedAt": "2026-04-18T16:13:30.738Z",
+      "lastSeenAt": "2026-04-18T16:13:36.476Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "death",
+            "name": "死神",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 死神逆位",
+            "interpretation": "你知道该翻篇了，但情感和惯性还在拉着你不肯松手。",
+            "keywords": [
+              "拖着不放",
+              "害怕切断",
+              "旧结构滞留"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 月亮正位",
+            "interpretation": "阻力在于你会把模糊感当成事实，于是越想越不安。",
+            "keywords": [
+              "情绪迷雾",
+              "敏感",
+              "潜意识波动"
+            ]
+          },
+          {
+            "key": "the-magician",
+            "name": "魔术师",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 魔术师逆位",
+            "interpretation": "建议把复杂工具先减半，回到真正有效的核心动作。",
+            "keywords": [
+              "操之过急",
+              "控场过强",
+              "分心"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像死神逆位，卡点主要落在月亮正位提示的主题上，下一步可优先参考魔术师逆位的建议。",
+        "guidance": "建议把复杂工具先减半，回到真正有效的核心动作。"
+      },
+      "resultCode": "res_mo4jdyob_9tncwd",
+      "durationMs": 4316
+    },
+    {
+      "sessionId": "s_mo4jdvd2_lprfo1",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T16:13:30.758Z",
+      "startedAt": "2026-04-18T16:13:30.758Z",
+      "lastSeenAt": "2026-04-18T16:13:30.758Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4jdvcs_7q49uw",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:13:30.748Z",
+      "startedAt": "2026-04-18T16:13:30.748Z",
+      "lastSeenAt": "2026-04-18T16:13:30.748Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 28
+    },
+    {
+      "sessionId": "s_mo4j8h0m_f5lh9v",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T16:09:18.886Z",
+      "startedAt": "2026-04-18T16:09:18.886Z",
+      "lastSeenAt": "2026-04-18T16:09:25.636Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 31,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-star",
+            "name": "星星",
+            "orientation": "upright",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "正位",
+            "headline": "现状 · 星星正位",
+            "interpretation": "你现在仍然保有愿景感，这也是你继续前行的重要能量来源。",
+            "keywords": [
+              "希望",
+              "愿景",
+              "修复"
+            ]
+          },
+          {
+            "key": "wheel-of-fortune",
+            "name": "命运之轮",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 命运之轮逆位",
+            "interpretation": "阻力在于你把暂时的不顺理解成长期趋势，容易失去耐心。",
+            "keywords": [
+              "反复",
+              "节奏失衡",
+              "被动感"
+            ]
+          },
+          {
+            "key": "the-tower",
+            "name": "高塔",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 高塔正位",
+            "interpretation": "建议先救最核心的部分，别把所有东西都试图一起保住。",
+            "keywords": [
+              "破局",
+              "真相",
+              "旧结构倒塌"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像星星正位，卡点主要落在命运之轮逆位提示的主题上，下一步可优先参考高塔正位的建议。",
+        "guidance": "建议先救最核心的部分，别把所有东西都试图一起保住。"
+      },
+      "resultCode": "res_mo4j8ky6_kq7gzz",
+      "durationMs": 5148
+    },
+    {
+      "sessionId": "s_mo4j8h2c_rvp7uk",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:09:18.948Z",
+      "startedAt": "2026-04-18T16:09:18.948Z",
+      "lastSeenAt": "2026-04-18T16:09:25.455Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 3,
+      "totalCount": 28,
+      "resultCode": "res_mo4j8m2y_58fjgf",
+      "durationMs": 6507
+    },
+    {
+      "sessionId": "s_mo4j8h3l_0ei6lg",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T16:09:18.993Z",
+      "startedAt": "2026-04-18T16:09:18.993Z",
+      "lastSeenAt": "2026-04-18T16:09:18.993Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4h6l0c_ccy2jl",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T15:11:51.516Z",
+      "startedAt": "2026-04-18T15:11:51.516Z",
+      "lastSeenAt": "2026-04-18T15:11:58.154Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 35,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 月亮逆位",
+            "interpretation": "一些曾经说不清的情绪开始浮出水面，这是看清的前奏。",
+            "keywords": [
+              "看清情绪",
+              "迷雾散开",
+              "不再自欺"
+            ]
+          },
+          {
+            "key": "the-hierophant",
+            "name": "教皇",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 教皇正位",
+            "interpretation": "阻力在于过度相信权威答案，反而削弱了自己的判断力。",
+            "keywords": [
+              "传统",
+              "规则",
+              "传承"
+            ]
+          },
+          {
+            "key": "death",
+            "name": "死神",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 死神正位",
+            "interpretation": "建议主动做一次清理，把真正结束的部分明确结束。",
+            "keywords": [
+              "结束",
+              "脱旧",
+              "重生前夜"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像月亮逆位，卡点主要落在教皇正位提示的主题上，下一步可优先参考死神正位的建议。",
+        "guidance": "建议主动做一次清理，把真正结束的部分明确结束。"
+      },
+      "resultCode": "res_mo4h6osv_xvljk5",
+      "durationMs": 4918
+    },
+    {
+      "sessionId": "s_mo4h6l10_75yzy4",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T15:11:51.540Z",
+      "startedAt": "2026-04-18T15:11:51.540Z",
+      "lastSeenAt": "2026-04-18T15:11:51.540Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4h6l0p_4yrgev",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T15:11:51.529Z",
+      "startedAt": "2026-04-18T15:11:51.529Z",
+      "lastSeenAt": "2026-04-18T15:11:51.529Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 32
+    },
+    {
+      "sessionId": "s_mo4fz21q_k2eu81",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T14:38:00.734Z",
+      "startedAt": "2026-04-18T14:38:00.734Z",
+      "lastSeenAt": "2026-04-18T14:38:04.569Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 35,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 正义逆位",
+            "interpretation": "你已经察觉某处失衡，但还没真正把问题摆到台面上。",
+            "keywords": [
+              "失衡",
+              "偏见",
+              "回避后果"
+            ]
+          },
+          {
+            "key": "the-magician",
+            "name": "魔术师",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 魔术师逆位",
+            "interpretation": "阻力在于你把方法当成了控制感来源，容易因此失去灵活度。",
+            "keywords": [
+              "操之过急",
+              "控场过强",
+              "分心"
+            ]
+          },
+          {
+            "key": "strength",
+            "name": "力量",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 力量逆位",
+            "interpretation": "建议承认疲惫，并把求助看成力量的一部分。",
+            "keywords": [
+              "自我怀疑",
+              "情绪消耗",
+              "硬撑"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像正义逆位，卡点主要落在魔术师逆位提示的主题上，下一步可优先参考力量逆位的建议。",
+        "guidance": "建议承认疲惫，并把求助看成力量的一部分。"
+      },
+      "resultCode": "res_mo4fz4u4_83gsh5",
+      "durationMs": 3617
+    },
+    {
+      "sessionId": "s_mo4fz22f_qwgijh",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T14:38:00.759Z",
+      "startedAt": "2026-04-18T14:38:00.759Z",
+      "lastSeenAt": "2026-04-18T14:38:00.759Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4fz223_607mgn",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T14:38:00.747Z",
+      "startedAt": "2026-04-18T14:38:00.747Z",
+      "lastSeenAt": "2026-04-18T14:38:00.747Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 32
+    },
+    {
+      "sessionId": "s_mo4fvsry_5nk5yf",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T14:35:28.750Z",
+      "startedAt": "2026-04-18T14:35:28.750Z",
+      "lastSeenAt": "2026-04-18T14:35:34.535Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 35,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "death",
+            "name": "死神",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 死神逆位",
+            "interpretation": "你知道该翻篇了，但情感和惯性还在拉着你不肯松手。",
+            "keywords": [
+              "拖着不放",
+              "害怕切断",
+              "旧结构滞留"
+            ]
+          },
+          {
+            "key": "the-hierophant",
+            "name": "教皇",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 教皇正位",
+            "interpretation": "阻力在于过度相信权威答案，反而削弱了自己的判断力。",
+            "keywords": [
+              "传统",
+              "规则",
+              "传承"
+            ]
+          },
+          {
+            "key": "the-hermit",
+            "name": "隐士",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 隐士正位",
+            "interpretation": "建议保留独处时间，但也为行动设一个明确截止点。",
+            "keywords": [
+              "沉淀",
+              "独处",
+              "自我校准"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像死神逆位，卡点主要落在教皇正位提示的主题上，下一步可优先参考隐士正位的建议。",
+        "guidance": "建议保留独处时间，但也为行动设一个明确截止点。"
+      },
+      "resultCode": "res_mo4fvw4s_vy9lob",
+      "durationMs": 4352
+    },
+    {
+      "sessionId": "s_mo4fvssb_bacx9y",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T14:35:28.763Z",
+      "startedAt": "2026-04-18T14:35:28.763Z",
+      "lastSeenAt": "2026-04-18T14:35:34.423Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 32,
+      "totalCount": 32,
+      "resultCode": "res_mo4fvx5h_7q1qgf",
+      "durationMs": 5660
+    },
+    {
+      "sessionId": "s_mo4fvssn_tmi68l",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T14:35:28.775Z",
+      "startedAt": "2026-04-18T14:35:28.775Z",
+      "lastSeenAt": "2026-04-18T14:35:28.775Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4emex3_jiyuj9",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T14:00:11.270Z",
+      "startedAt": "2026-04-18T14:00:11.270Z",
+      "lastSeenAt": "2026-04-18T14:00:57.123Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 24,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-star",
+            "name": "星星",
+            "orientation": "upright",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "正位",
+            "headline": "现状 · 星星正位",
+            "interpretation": "你现在仍然保有愿景感，这也是你继续前行的重要能量来源。",
+            "keywords": [
+              "希望",
+              "愿景",
+              "修复"
+            ]
+          },
+          {
+            "key": "the-hanged-man",
+            "name": "倒吊人",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 倒吊人正位",
+            "interpretation": "阻力在于你会把“再看看”说成审慎，但其实心里已经很累。",
+            "keywords": [
+              "暂停",
+              "换视角",
+              "延迟满足"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 月亮正位",
+            "interpretation": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。",
+            "keywords": [
+              "情绪迷雾",
+              "敏感",
+              "潜意识波动"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像星星正位，卡点主要落在倒吊人正位提示的主题上，下一步可优先参考月亮正位的建议。",
+        "guidance": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+      },
+      "resultCode": "res_mo4enean_jhcab8",
+      "durationMs": 45853
+    },
+    {
+      "sessionId": "s_mo4e2n69_4vxws3",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:44:48.849Z",
+      "startedAt": "2026-04-18T13:44:48.849Z",
+      "lastSeenAt": "2026-04-18T13:59:51.874Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 22,
+      "totalCount": 24
+    },
+    {
+      "sessionId": "s_mo4ehxdd_y18a8r",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:56:41.905Z",
+      "startedAt": "2026-04-18T13:56:41.905Z",
+      "lastSeenAt": "2026-04-18T13:56:46.311Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "judgement",
+            "name": "审判",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 审判逆位",
+            "interpretation": "你已经隐约知道自己该往哪里走，但心里还有很多自我质疑。",
+            "keywords": [
+              "迟疑",
+              "自我批判",
+              "不肯回应召唤"
+            ]
+          },
+          {
+            "key": "the-hermit",
+            "name": "隐士",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 隐士逆位",
+            "interpretation": "阻力在于你把回避误当成了沉淀，结果问题一直停在原地。",
+            "keywords": [
+              "封闭",
+              "拖延接触",
+              "过度退回"
+            ]
+          },
+          {
+            "key": "the-lovers",
+            "name": "恋人",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 恋人逆位",
+            "interpretation": "建议先说清自己的底线，再判断关系是否值得继续投入。",
+            "keywords": [
+              "摇摆",
+              "关系张力",
+              "价值冲突"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像审判逆位，卡点主要落在隐士逆位提示的主题上，下一步可优先参考恋人逆位的建议。",
+        "guidance": "建议先说清自己的底线，再判断关系是否值得继续投入。"
+      },
+      "resultCode": "res_mo4ei0bd_9p0tq6",
+      "durationMs": 3819
+    },
+    {
+      "sessionId": "s_mo4ehxdt_it8hbh",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:56:41.921Z",
+      "startedAt": "2026-04-18T13:56:41.921Z",
+      "lastSeenAt": "2026-04-18T13:56:41.921Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4ehxdm_jau8pf",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:56:41.914Z",
+      "startedAt": "2026-04-18T13:56:41.914Z",
+      "lastSeenAt": "2026-04-18T13:56:41.914Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo4efexc_31icjm",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:54:44.688Z",
+      "startedAt": "2026-04-18T13:54:44.688Z",
+      "lastSeenAt": "2026-04-18T13:54:51.498Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-fool",
+            "name": "愚者",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 愚者逆位",
+            "interpretation": "你想换方向，但还在冲动和担心犯错之间来回拉扯。",
+            "keywords": [
+              "莽撞",
+              "犹疑",
+              "边界感不足"
+            ]
+          },
+          {
+            "key": "the-devil",
+            "name": "恶魔",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 恶魔逆位",
+            "interpretation": "阻力在于你已经想离开旧束缚，但新的生活方式还没长稳。",
+            "keywords": [
+              "松绑",
+              "看见依赖",
+              "脱困"
+            ]
+          },
+          {
+            "key": "judgement",
+            "name": "审判",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 审判逆位",
+            "interpretation": "建议把自责换成复盘，别让过去的版本继续定义现在的你。",
+            "keywords": [
+              "迟疑",
+              "自我批判",
+              "不肯回应召唤"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像愚者逆位，卡点主要落在恶魔逆位提示的主题上，下一步可优先参考审判逆位的建议。",
+        "guidance": "建议把自责换成复盘，别让过去的版本继续定义现在的你。"
+      },
+      "resultCode": "res_mo4efj6e_iqqcrl",
+      "durationMs": 5512
+    },
+    {
+      "sessionId": "s_mo4efexs_3aemmk",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:54:44.704Z",
+      "startedAt": "2026-04-18T13:54:44.704Z",
+      "lastSeenAt": "2026-04-18T13:54:44.704Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4efexl_u1tlhg",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:54:44.697Z",
+      "startedAt": "2026-04-18T13:54:44.697Z",
+      "lastSeenAt": "2026-04-18T13:54:44.697Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo4e09ic_j5hjkm",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:42:57.828Z",
+      "startedAt": "2026-04-18T13:42:57.828Z",
+      "lastSeenAt": "2026-04-18T13:43:05.116Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-sun",
+            "name": "太阳",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 太阳逆位",
+            "interpretation": "你还是有力量的，只是现在的光感被疲惫和高期待压暗了一些。",
+            "keywords": [
+              "过曝",
+              "高期待",
+              "快乐感下降"
+            ]
+          },
+          {
+            "key": "the-star",
+            "name": "星星",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 星星逆位",
+            "interpretation": "阻力在于你把等待好转当成计划，行动因此被拖住了。",
+            "keywords": [
+              "理想化",
+              "信心不足",
+              "等奇迹"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 月亮逆位",
+            "interpretation": "建议顺着已经冒出来的线索继续整理，别再把自己带回迷雾。",
+            "keywords": [
+              "看清情绪",
+              "迷雾散开",
+              "不再自欺"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像太阳逆位，卡点主要落在星星逆位提示的主题上，下一步可优先参考月亮逆位的建议。",
+        "guidance": "建议顺着已经冒出来的线索继续整理，别再把自己带回迷雾。"
+      },
+      "resultCode": "res_mo4e0dqm_prapld",
+      "durationMs": 5485
+    },
+    {
+      "sessionId": "s_mo4e09j1_2thapq",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:42:57.853Z",
+      "startedAt": "2026-04-18T13:42:57.853Z",
+      "lastSeenAt": "2026-04-18T13:42:57.853Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4e09iq_p5ndmy",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:42:57.842Z",
+      "startedAt": "2026-04-18T13:42:57.842Z",
+      "lastSeenAt": "2026-04-18T13:42:57.842Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo4dybdo_956657",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:41:26.940Z",
+      "startedAt": "2026-04-18T13:41:26.940Z",
+      "lastSeenAt": "2026-04-18T13:41:33.705Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-high-priestess",
+            "name": "女祭司",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 女祭司逆位",
+            "interpretation": "你其实已经感觉到问题在哪里，只是还没有整理好怎么说出来。",
+            "keywords": [
+              "压抑",
+              "迟迟不说",
+              "信号混乱"
+            ]
+          },
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 正义正位",
+            "interpretation": "阻力在于你可能太在意绝对公平，导致决策迟迟不肯落地。",
+            "keywords": [
+              "判断",
+              "公平",
+              "责任"
+            ]
+          },
+          {
+            "key": "the-lovers",
+            "name": "恋人",
+            "orientation": "reversed",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "逆位",
+            "headline": "建议 · 恋人逆位",
+            "interpretation": "建议先说清自己的底线，再判断关系是否值得继续投入。",
+            "keywords": [
+              "摇摆",
+              "关系张力",
+              "价值冲突"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像女祭司逆位，卡点主要落在正义正位提示的主题上，下一步可优先参考恋人逆位的建议。",
+        "guidance": "建议先说清自己的底线，再判断关系是否值得继续投入。"
+      },
+      "resultCode": "res_mo4dyg3j_8yu78t",
+      "durationMs": 6122
+    },
+    {
+      "sessionId": "s_mo4dybec_yzqgqf",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:41:26.963Z",
+      "startedAt": "2026-04-18T13:41:26.963Z",
+      "lastSeenAt": "2026-04-18T13:41:26.963Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4dybe0_w7rizw",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:41:26.952Z",
+      "startedAt": "2026-04-18T13:41:26.952Z",
+      "lastSeenAt": "2026-04-18T13:41:26.952Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo4dtlnx_42jx35",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:37:46.989Z",
+      "startedAt": "2026-04-18T13:37:46.989Z",
+      "lastSeenAt": "2026-04-18T13:39:13.407Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 24,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-star",
+            "name": "星星",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 星星逆位",
+            "interpretation": "你想相信未来会变好，但眼下还没完全找回那份稳定信心。",
+            "keywords": [
+              "理想化",
+              "信心不足",
+              "等奇迹"
+            ]
+          },
+          {
+            "key": "judgement",
+            "name": "审判",
+            "orientation": "reversed",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "逆位",
+            "headline": "阻力 · 审判逆位",
+            "interpretation": "阻力在于你把反思做成了批判，结果越看越不敢动。",
+            "keywords": [
+              "迟疑",
+              "自我批判",
+              "不肯回应召唤"
+            ]
+          },
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 月亮正位",
+            "interpretation": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。",
+            "keywords": [
+              "情绪迷雾",
+              "敏感",
+              "潜意识波动"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像星星逆位，卡点主要落在审判逆位提示的主题上，下一步可优先参考月亮正位的建议。",
+        "guidance": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+      },
+      "resultCode": "res_mo4dvgcc_nupuau",
+      "durationMs": 86418
+    },
+    {
+      "sessionId": "s_mo4diklh_4rlm0l",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:29:12.389Z",
+      "startedAt": "2026-04-18T13:29:12.389Z",
+      "lastSeenAt": "2026-04-18T13:29:16.610Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-moon",
+            "name": "月亮",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 月亮逆位",
+            "interpretation": "一些曾经说不清的情绪开始浮出水面，这是看清的前奏。",
+            "keywords": [
+              "看清情绪",
+              "迷雾散开",
+              "不再自欺"
+            ]
+          },
+          {
+            "key": "the-magician",
+            "name": "魔术师",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 魔术师正位",
+            "interpretation": "阻力在于太想一次把所有工具都用上，反而让动作变形。",
+            "keywords": [
+              "资源整合",
+              "表达",
+              "启动力"
+            ]
+          },
+          {
+            "key": "justice",
+            "name": "正义",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 正义正位",
+            "interpretation": "建议把事实、责任和边界一件件说清楚，再谈感受。",
+            "keywords": [
+              "判断",
+              "公平",
+              "责任"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像月亮逆位，卡点主要落在魔术师正位提示的主题上，下一步可优先参考正义正位的建议。",
+        "guidance": "建议把事实、责任和边界一件件说清楚，再谈感受。"
+      },
+      "resultCode": "res_mo4dimrj_w1hlrt",
+      "durationMs": 2812
+    },
+    {
+      "sessionId": "s_mo4diklw_w13bo4",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:29:12.404Z",
+      "startedAt": "2026-04-18T13:29:12.404Z",
+      "lastSeenAt": "2026-04-18T13:29:12.404Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4diklp_iksq4m",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:29:12.397Z",
+      "startedAt": "2026-04-18T13:29:12.397Z",
+      "lastSeenAt": "2026-04-18T13:29:12.397Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo4dfsxk_ybsopv",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:27:03.224Z",
+      "startedAt": "2026-04-18T13:27:03.224Z",
+      "lastSeenAt": "2026-04-18T13:27:07.637Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 10,
+      "totalCount": 24,
+      "tarotSpread": {
+        "version": 1,
+        "cards": [
+          {
+            "key": "the-empress",
+            "name": "皇后",
+            "orientation": "reversed",
+            "position": "current",
+            "positionLabel": "现状",
+            "orientationLabel": "逆位",
+            "headline": "现状 · 皇后逆位",
+            "interpretation": "你一边想照顾所有人，一边也开始感到自己的能量被慢慢耗空。",
+            "keywords": [
+              "过度付出",
+              "沉溺舒适",
+              "边界松动"
+            ]
+          },
+          {
+            "key": "the-hermit",
+            "name": "隐士",
+            "orientation": "upright",
+            "position": "challenge",
+            "positionLabel": "阻力",
+            "orientationLabel": "正位",
+            "headline": "阻力 · 隐士正位",
+            "interpretation": "阻力在于你太习惯先想清楚再行动，容易错过实际窗口。",
+            "keywords": [
+              "沉淀",
+              "独处",
+              "自我校准"
+            ]
+          },
+          {
+            "key": "death",
+            "name": "死神",
+            "orientation": "upright",
+            "position": "guidance",
+            "positionLabel": "建议",
+            "orientationLabel": "正位",
+            "headline": "建议 · 死神正位",
+            "interpretation": "建议主动做一次清理，把真正结束的部分明确结束。",
+            "keywords": [
+              "结束",
+              "脱旧",
+              "重生前夜"
+            ]
+          }
+        ],
+        "summary": "你眼下的状态更像皇后逆位，卡点主要落在隐士正位提示的主题上，下一步可优先参考死神正位的建议。",
+        "guidance": "建议主动做一次清理，把真正结束的部分明确结束。"
+      },
+      "resultCode": "res_mo4dfv8h_njrh57",
+      "durationMs": 2987
+    },
+    {
+      "sessionId": "s_mo4dfsy0_q81g7i",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T13:27:03.240Z",
+      "startedAt": "2026-04-18T13:27:03.240Z",
+      "lastSeenAt": "2026-04-18T13:27:03.240Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo4dfsxt_pm66t8",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T13:27:03.233Z",
+      "startedAt": "2026-04-18T13:27:03.233Z",
+      "lastSeenAt": "2026-04-18T13:27:03.233Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo3ogjnx_74uypp",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T01:47:47.468Z",
+      "startedAt": "2026-04-18T01:47:47.468Z",
+      "lastSeenAt": "2026-04-18T11:22:44.666Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 39,
+      "totalCount": 39,
+      "resultCode": "res_mo48zxve_85ch6f",
+      "durationMs": 34497198
+    },
+    {
+      "sessionId": "s_mo3r2oh6_79oasz",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T03:00:59.370Z",
+      "startedAt": "2026-04-18T03:00:59.370Z",
+      "lastSeenAt": "2026-04-18T03:00:59.559Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo3r2ohl_knnubl",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T03:00:59.385Z",
+      "startedAt": "2026-04-18T03:00:59.385Z",
+      "lastSeenAt": "2026-04-18T03:00:59.385Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo3r2ohd_czqsr0",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T03:00:59.377Z",
+      "startedAt": "2026-04-18T03:00:59.377Z",
+      "lastSeenAt": "2026-04-18T03:00:59.377Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo3r1xbc_spixyb",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T03:00:24.168Z",
+      "startedAt": "2026-04-18T03:00:24.168Z",
+      "lastSeenAt": "2026-04-18T03:00:26.427Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo3r1xbr_ikczey",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-18T03:00:24.183Z",
+      "startedAt": "2026-04-18T03:00:24.183Z",
+      "lastSeenAt": "2026-04-18T03:00:24.183Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo3r1xbk_ml202a",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T03:00:24.176Z",
+      "startedAt": "2026-04-18T03:00:24.176Z",
+      "lastSeenAt": "2026-04-18T03:00:24.176Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo36ue1r_4lrqfa",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:34:40.287Z",
+      "startedAt": "2026-04-17T17:34:40.287Z",
+      "lastSeenAt": "2026-04-17T22:39:42.551Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 39,
+      "totalCount": 39,
+      "resultCode": "res_mo3hqo5z_e56u7z",
+      "durationMs": 18302264
+    },
+    {
+      "sessionId": "s_mo37h3z2_hc0ot7",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:52:20.318Z",
+      "startedAt": "2026-04-17T17:52:20.318Z",
+      "lastSeenAt": "2026-04-17T17:52:22.674Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:20.332Z",
+      "startedAt": "2026-04-17T17:52:20.332Z",
+      "lastSeenAt": "2026-04-17T17:52:22.658Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo37h5s2_neufl4",
+      "durationMs": 2326
+    },
+    {
+      "sessionId": "s_mo37h3za_pw26yn",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:52:20.326Z",
+      "startedAt": "2026-04-17T17:52:20.326Z",
+      "lastSeenAt": "2026-04-17T17:52:20.326Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo37enb8_a1mgjg",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:50:25.412Z",
+      "startedAt": "2026-04-17T17:50:25.412Z",
+      "lastSeenAt": "2026-04-17T17:50:25.412Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo37enb0_3z9zoy",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:50:25.404Z",
+      "startedAt": "2026-04-17T17:50:25.404Z",
+      "lastSeenAt": "2026-04-17T17:50:25.404Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo37enap_d7s449",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:50:25.393Z",
+      "startedAt": "2026-04-17T17:50:25.393Z",
+      "lastSeenAt": "2026-04-17T17:50:25.393Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36u0s1_63sqzi",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:34:23.089Z",
+      "startedAt": "2026-04-17T17:34:23.089Z",
+      "lastSeenAt": "2026-04-17T17:34:39.906Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36t6j0_5halau",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:33:43.884Z",
+      "startedAt": "2026-04-17T17:33:43.884Z",
+      "lastSeenAt": "2026-04-17T17:33:44.579Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36t6jt_t2m2mi",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:33:43.913Z",
+      "startedAt": "2026-04-17T17:33:43.913Z",
+      "lastSeenAt": "2026-04-17T17:33:43.913Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo36t6jc_52pcuq",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:33:43.896Z",
+      "startedAt": "2026-04-17T17:33:43.896Z",
+      "lastSeenAt": "2026-04-17T17:33:43.896Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo36sv0k_m2w92k",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:33:28.964Z",
+      "startedAt": "2026-04-17T17:33:28.964Z",
+      "lastSeenAt": "2026-04-17T17:33:29.422Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36p5y1_7mlalu",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:30:36.505Z",
+      "startedAt": "2026-04-17T17:30:36.505Z",
+      "lastSeenAt": "2026-04-17T17:30:45.622Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36p5xz_yjqff6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:30:36.503Z",
+      "startedAt": "2026-04-17T17:30:36.503Z",
+      "lastSeenAt": "2026-04-17T17:30:36.503Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36oc26_v43jff",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:29:57.774Z",
+      "startedAt": "2026-04-17T17:29:57.774Z",
+      "lastSeenAt": "2026-04-17T17:29:57.997Z",
+      "source": "home",
+      "referrer": "/result/res_mo35hkmb_o85t6g",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo36oc23_7c9zhe",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:29:57.771Z",
+      "startedAt": "2026-04-17T17:29:57.771Z",
+      "lastSeenAt": "2026-04-17T17:29:57.771Z",
+      "source": "home",
+      "referrer": "/result/res_mo35hkmb_o85t6g",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo36o6lh_14t63q",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:29:50.693Z",
+      "startedAt": "2026-04-17T17:29:50.693Z",
+      "lastSeenAt": "2026-04-17T17:29:50.916Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36o6le_ydsn2u",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:29:50.690Z",
+      "startedAt": "2026-04-17T17:29:50.690Z",
+      "lastSeenAt": "2026-04-17T17:29:50.690Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36mwe5_4yd38r",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:28:50.813Z",
+      "startedAt": "2026-04-17T17:28:50.813Z",
+      "lastSeenAt": "2026-04-17T17:29:26.458Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 39,
+      "totalCount": 39,
+      "resultCode": "res_mo36nnwa_za3cr5",
+      "durationMs": 35645
+    },
+    {
+      "sessionId": "s_mo36mwe2_o99g18",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:28:50.810Z",
+      "startedAt": "2026-04-17T17:28:50.810Z",
+      "lastSeenAt": "2026-04-17T17:28:50.810Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36649b_znniec",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:15:47.855Z",
+      "startedAt": "2026-04-17T17:15:47.855Z",
+      "lastSeenAt": "2026-04-17T17:15:50.171Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo36649u_i6p8dp",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:15:47.874Z",
+      "startedAt": "2026-04-17T17:15:47.874Z",
+      "lastSeenAt": "2026-04-17T17:15:47.874Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo36649j_6e7axq",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:15:47.863Z",
+      "startedAt": "2026-04-17T17:15:47.863Z",
+      "lastSeenAt": "2026-04-17T17:15:47.863Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo3653wt_q8rivn",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:15:00.749Z",
+      "startedAt": "2026-04-17T17:15:00.749Z",
+      "lastSeenAt": "2026-04-17T17:15:01.106Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 39
+    },
+    {
+      "sessionId": "s_mo3653xe_nf2yli",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:15:00.770Z",
+      "startedAt": "2026-04-17T17:15:00.770Z",
+      "lastSeenAt": "2026-04-17T17:15:00.770Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo3653x6_ysrlmp",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:15:00.762Z",
+      "startedAt": "2026-04-17T17:15:00.762Z",
+      "lastSeenAt": "2026-04-17T17:15:00.762Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo362tzy_abf4od",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:13:14.590Z",
+      "startedAt": "2026-04-17T17:13:14.590Z",
+      "lastSeenAt": "2026-04-17T17:13:15.339Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 99,
+      "totalCount": 39,
+      "resultCode": "res_mo362u3r_b2woq8",
+      "durationMs": 138
+    },
+    {
+      "sessionId": "s_mo362u0e_cxazot",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:13:14.606Z",
+      "startedAt": "2026-04-17T17:13:14.606Z",
+      "lastSeenAt": "2026-04-17T17:13:14.606Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo362u06_zczpsr",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:13:14.598Z",
+      "startedAt": "2026-04-17T17:13:14.598Z",
+      "lastSeenAt": "2026-04-17T17:13:14.598Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo360cmp_tnkukm",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:11:18.769Z",
+      "startedAt": "2026-04-17T17:11:18.769Z",
+      "lastSeenAt": "2026-04-17T17:11:19.474Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 99,
+      "totalCount": 39,
+      "resultCode": "res_mo360cuf_9vwyfl",
+      "durationMs": 278
+    },
+    {
+      "sessionId": "s_mo360cob_1sz5nl",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:18.827Z",
+      "startedAt": "2026-04-17T17:11:18.827Z",
+      "lastSeenAt": "2026-04-17T17:11:19.462Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo360d5y_xne418",
+      "durationMs": 635
+    },
+    {
+      "sessionId": "s_mo360cnk_po49b3",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:11:18.800Z",
+      "startedAt": "2026-04-17T17:11:18.800Z",
+      "lastSeenAt": "2026-04-17T17:11:19.363Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 21,
+      "totalCount": 21,
+      "resultCode": "res_mo360d37_dwh8g3",
+      "durationMs": 563
+    },
+    {
+      "sessionId": "s_mo35h1ac_m1uqmc",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:56:17.604Z",
+      "startedAt": "2026-04-17T16:56:17.604Z",
+      "lastSeenAt": "2026-04-17T16:56:42.659Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo35hkmb_o85t6g",
+      "durationMs": 25055
+    },
+    {
+      "sessionId": "s_mo35h1a9_lsbo0g",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:56:17.601Z",
+      "startedAt": "2026-04-17T16:56:17.601Z",
+      "lastSeenAt": "2026-04-17T16:56:17.601Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo35aiok_fqskhc",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:51:13.556Z",
+      "startedAt": "2026-04-17T16:51:13.556Z",
+      "lastSeenAt": "2026-04-17T16:51:33.182Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo358ui2_jhyklq",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:49:55.562Z",
+      "startedAt": "2026-04-17T16:49:55.562Z",
+      "lastSeenAt": "2026-04-17T16:49:57.883Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo358uii_z1vp7p",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:49:55.578Z",
+      "startedAt": "2026-04-17T16:49:55.578Z",
+      "lastSeenAt": "2026-04-17T16:49:55.578Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo358uib_fs0qe6",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:49:55.571Z",
+      "startedAt": "2026-04-17T16:49:55.571Z",
+      "lastSeenAt": "2026-04-17T16:49:55.571Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo353yv3_yphpu9",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:46:07.935Z",
+      "startedAt": "2026-04-17T16:46:07.935Z",
+      "lastSeenAt": "2026-04-17T16:46:08.416Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo352hpc_yvv7t8",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:44:59.040Z",
+      "startedAt": "2026-04-17T16:44:59.040Z",
+      "lastSeenAt": "2026-04-17T16:44:59.412Z",
+      "source": "home",
+      "referrer": "/test/quick-star-mbti",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo351n6k_ahpoeu",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:44:19.484Z",
+      "startedAt": "2026-04-17T16:44:19.484Z",
+      "lastSeenAt": "2026-04-17T16:44:24.682Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 21,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34urwg_u9nosz",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:38:59.008Z",
+      "startedAt": "2026-04-17T16:38:59.008Z",
+      "lastSeenAt": "2026-04-17T16:39:36.517Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo34vkud_8ygxn6",
+      "durationMs": 37509
+    },
+    {
+      "sessionId": "s_mo34ud7q_fvusc1",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:38:39.974Z",
+      "startedAt": "2026-04-17T16:38:39.974Z",
+      "lastSeenAt": "2026-04-17T16:38:40.191Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34ud7l_c7f0jv",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:38:39.969Z",
+      "startedAt": "2026-04-17T16:38:39.969Z",
+      "lastSeenAt": "2026-04-17T16:38:39.969Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34tqrs_577678",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:38:10.888Z",
+      "startedAt": "2026-04-17T16:38:10.888Z",
+      "lastSeenAt": "2026-04-17T16:38:11.105Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo34tqrq_u7owc5",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:38:10.886Z",
+      "startedAt": "2026-04-17T16:38:10.886Z",
+      "lastSeenAt": "2026-04-17T16:38:10.886Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo34tnrd_w6cbux",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:38:06.985Z",
+      "startedAt": "2026-04-17T16:38:06.985Z",
+      "lastSeenAt": "2026-04-17T16:38:07.213Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo34tnr9_8mstyl",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:38:06.981Z",
+      "startedAt": "2026-04-17T16:38:06.981Z",
+      "lastSeenAt": "2026-04-17T16:38:06.981Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo34tg60_4pwy6j",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:37:57.144Z",
+      "startedAt": "2026-04-17T16:37:57.144Z",
+      "lastSeenAt": "2026-04-17T16:37:57.394Z",
+      "source": "home",
+      "referrer": "/",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34r2nw_nq65iv",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:36:06.332Z",
+      "startedAt": "2026-04-17T16:36:06.332Z",
+      "lastSeenAt": "2026-04-17T16:36:06.463Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34r2o8_u12bel",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:36:06.344Z",
+      "startedAt": "2026-04-17T16:36:06.344Z",
+      "lastSeenAt": "2026-04-17T16:36:06.344Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo34r2o2_nhkbxt",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:36:06.338Z",
+      "startedAt": "2026-04-17T16:36:06.338Z",
+      "lastSeenAt": "2026-04-17T16:36:06.338Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo34q4l9_q0ol43",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:35:22.173Z",
+      "startedAt": "2026-04-17T16:35:22.173Z",
+      "lastSeenAt": "2026-04-17T16:35:22.173Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo34q4kz_pyem1h",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:35:22.163Z",
+      "startedAt": "2026-04-17T16:35:22.163Z",
+      "lastSeenAt": "2026-04-17T16:35:22.163Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34q32f_3zh3eh",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:35:20.199Z",
+      "startedAt": "2026-04-17T16:35:20.199Z",
+      "lastSeenAt": "2026-04-17T16:35:20.268Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34q32o_2cdhbu",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:35:20.208Z",
+      "startedAt": "2026-04-17T16:35:20.208Z",
+      "lastSeenAt": "2026-04-17T16:35:20.208Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo34q32k_mum6uc",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:35:20.204Z",
+      "startedAt": "2026-04-17T16:35:20.204Z",
+      "lastSeenAt": "2026-04-17T16:35:20.204Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo34q0q9_5z8z1g",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:35:17.169Z",
+      "startedAt": "2026-04-17T16:35:17.169Z",
+      "lastSeenAt": "2026-04-17T16:35:17.233Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34q0qg_qen96x",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:35:17.176Z",
+      "startedAt": "2026-04-17T16:35:17.176Z",
+      "lastSeenAt": "2026-04-17T16:35:17.223Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo34q0rr_a8fe68",
+      "durationMs": 47
+    },
+    {
+      "sessionId": "s_mo34q0qd_v689j3",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:35:17.173Z",
+      "startedAt": "2026-04-17T16:35:17.173Z",
+      "lastSeenAt": "2026-04-17T16:35:17.173Z",
+      "source": "smoke-suite",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo34p08r_taep86",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:34:29.883Z",
+      "startedAt": "2026-04-17T16:34:29.883Z",
+      "lastSeenAt": "2026-04-17T16:34:29.938Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34o2f1_a25tu6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:33:46.045Z",
+      "startedAt": "2026-04-17T16:33:46.045Z",
+      "lastSeenAt": "2026-04-17T16:33:46.144Z",
+      "source": "smoke-suite",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 99,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34ihrk_3y7j1p",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:29:26.000Z",
+      "startedAt": "2026-04-17T16:29:26.000Z",
+      "lastSeenAt": "2026-04-17T16:29:26.000Z",
+      "source": "smoke",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34h9d0_14tfuo",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:28.452Z",
+      "startedAt": "2026-04-17T16:28:28.452Z",
+      "lastSeenAt": "2026-04-17T16:28:28.452Z",
+      "source": "smoke",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34h5s0_ugd8tg",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:23.808Z",
+      "startedAt": "2026-04-17T16:28:23.808Z",
+      "lastSeenAt": "2026-04-17T16:28:23.808Z",
+      "source": "smoke",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:11.185Z",
+      "startedAt": "2026-04-17T16:28:11.185Z",
+      "lastSeenAt": "2026-04-17T16:28:11.258Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 26,
+      "resultCode": "res_mo34gw3e_41h151",
+      "durationMs": 73
+    },
+    {
+      "sessionId": "s_mo34gne8_vea6wo",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:27:59.984Z",
+      "startedAt": "2026-04-17T16:27:59.984Z",
+      "lastSeenAt": "2026-04-17T16:27:59.984Z",
+      "source": "smoke",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34gjj2_fx7jxs",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:27:54.974Z",
+      "startedAt": "2026-04-17T16:27:54.974Z",
+      "lastSeenAt": "2026-04-17T16:27:54.974Z",
+      "source": "smoke",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34gheq_6yi5zv",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:27:52.226Z",
+      "startedAt": "2026-04-17T16:27:52.226Z",
+      "lastSeenAt": "2026-04-17T16:27:52.226Z",
+      "source": "smoke",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34gfxz_r0walf",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:27:50.327Z",
+      "startedAt": "2026-04-17T16:27:50.327Z",
+      "lastSeenAt": "2026-04-17T16:27:50.327Z",
+      "source": "smoke",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34genc_3ycq29",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:27:48.648Z",
+      "startedAt": "2026-04-17T16:27:48.648Z",
+      "lastSeenAt": "2026-04-17T16:27:48.648Z",
+      "source": "smoke",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34djbu_zuqeyn",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:25:34.746Z",
+      "startedAt": "2026-04-17T16:25:34.746Z",
+      "lastSeenAt": "2026-04-17T16:25:34.746Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34d2ru_10x6kw",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:25:13.290Z",
+      "startedAt": "2026-04-17T16:25:13.290Z",
+      "lastSeenAt": "2026-04-17T16:25:13.290Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34d054_ap50qy",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:25:09.880Z",
+      "startedAt": "2026-04-17T16:25:09.880Z",
+      "lastSeenAt": "2026-04-17T16:25:09.880Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34cq6g_u6h5ip",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:24:56.968Z",
+      "startedAt": "2026-04-17T16:24:56.968Z",
+      "lastSeenAt": "2026-04-17T16:24:56.968Z",
+      "source": "smoke",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo34ayn4_o5qmpy",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:23:34.624Z",
+      "startedAt": "2026-04-17T16:23:34.624Z",
+      "lastSeenAt": "2026-04-17T16:23:34.624Z",
+      "source": "smoke",
+      "referrer": "api-test",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo348ikf_74tcxq",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:21:40.479Z",
+      "startedAt": "2026-04-17T16:21:40.479Z",
+      "lastSeenAt": "2026-04-17T16:21:40.479Z",
+      "source": "smoke-test",
+      "referrer": "cli",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo345ale_a3xy0m",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:19:10.178Z",
+      "startedAt": "2026-04-17T16:19:10.178Z",
+      "lastSeenAt": "2026-04-17T16:19:10.178Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo345al3_frje04",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:19:10.167Z",
+      "startedAt": "2026-04-17T16:19:10.167Z",
+      "lastSeenAt": "2026-04-17T16:19:10.172Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo345al8_kcfwnl",
+      "durationMs": 5
+    },
+    {
+      "sessionId": "s_mo345akt_dvw5aj",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:19:10.157Z",
+      "startedAt": "2026-04-17T16:19:10.157Z",
+      "lastSeenAt": "2026-04-17T16:19:10.157Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo345aki_rp18ye",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:19:10.146Z",
+      "startedAt": "2026-04-17T16:19:10.146Z",
+      "lastSeenAt": "2026-04-17T16:19:10.146Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo345937_1bnw26",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:19:08.227Z",
+      "startedAt": "2026-04-17T16:19:08.227Z",
+      "lastSeenAt": "2026-04-17T16:19:08.227Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo342xa9_s9i2eu",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.617Z",
+      "startedAt": "2026-04-17T16:17:19.617Z",
+      "lastSeenAt": "2026-04-17T16:17:19.624Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo342xag_tte5iy",
+      "durationMs": 7
+    },
+    {
+      "sessionId": "s_mo342x9v_w2hvar",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.603Z",
+      "startedAt": "2026-04-17T16:17:19.603Z",
+      "lastSeenAt": "2026-04-17T16:17:19.610Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo342xa2_rc0dho",
+      "durationMs": 7
+    },
+    {
+      "sessionId": "s_mo342x9i_b0u4d7",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.590Z",
+      "startedAt": "2026-04-17T16:17:19.590Z",
+      "lastSeenAt": "2026-04-17T16:17:19.590Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo342x6p_jaymy7",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.489Z",
+      "startedAt": "2026-04-17T16:17:19.489Z",
+      "lastSeenAt": "2026-04-17T16:17:19.489Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo342pql_qzaewl",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:17:09.835Z",
+      "startedAt": "2026-04-17T16:17:09.835Z",
+      "lastSeenAt": "2026-04-17T16:17:10.516Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 21,
+      "totalCount": 26,
+      "resultCode": "res_mo342q9g_asor1o",
+      "durationMs": 681
+    },
+    {
+      "sessionId": "s_mo33zkwu_es4ka6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:14:43.614Z",
+      "startedAt": "2026-04-17T16:14:43.614Z",
+      "lastSeenAt": "2026-04-17T16:14:43.614Z",
+      "source": "smoke",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33yfyt_e30hn5",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:13:50.549Z",
+      "startedAt": "2026-04-17T16:13:50.549Z",
+      "lastSeenAt": "2026-04-17T16:13:50.700Z",
+      "source": "smoke",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33yg30_4thidc",
+      "durationMs": 151
+    },
+    {
+      "sessionId": "s_mo33wyux_fl8bm9",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:12:41.721Z",
+      "startedAt": "2026-04-17T16:12:41.721Z",
+      "lastSeenAt": "2026-04-17T16:12:41.823Z",
+      "source": "smoke",
+      "referrer": "/",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33wyxr_et8hz6",
+      "durationMs": 102
+    },
+    {
+      "sessionId": "s_mo33slfr_4k2pbo",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:09:17.703Z",
+      "startedAt": "2026-04-17T16:09:17.703Z",
+      "lastSeenAt": "2026-04-17T16:09:17.927Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 3,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33slll_qjzzc1",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:09:17.912Z",
+      "startedAt": "2026-04-17T16:09:17.912Z",
+      "lastSeenAt": "2026-04-17T16:09:17.912Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33sll5_c4au2q",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:09:17.897Z",
+      "startedAt": "2026-04-17T16:09:17.897Z",
+      "lastSeenAt": "2026-04-17T16:09:17.897Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33slkq_sdzpzp",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:09:17.882Z",
+      "startedAt": "2026-04-17T16:09:17.882Z",
+      "lastSeenAt": "2026-04-17T16:09:17.882Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33slk7_sytht5",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:09:17.863Z",
+      "startedAt": "2026-04-17T16:09:17.863Z",
+      "lastSeenAt": "2026-04-17T16:09:17.863Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33rjqv_255w30",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:08:28.855Z",
+      "startedAt": "2026-04-17T16:08:28.855Z",
+      "lastSeenAt": "2026-04-17T16:08:28.859Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 7,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo33rjqn_um8kxu",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:08:28.847Z",
+      "startedAt": "2026-04-17T16:08:28.847Z",
+      "lastSeenAt": "2026-04-17T16:08:28.847Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33rjqe_1234t2",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:08:28.838Z",
+      "startedAt": "2026-04-17T16:08:28.838Z",
+      "lastSeenAt": "2026-04-17T16:08:28.838Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33rjq5_x0dw85",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:08:28.829Z",
+      "startedAt": "2026-04-17T16:08:28.829Z",
+      "lastSeenAt": "2026-04-17T16:08:28.829Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33rjpv_xyxskx",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:08:28.819Z",
+      "startedAt": "2026-04-17T16:08:28.819Z",
+      "lastSeenAt": "2026-04-17T16:08:28.819Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33rjm7_slvamu",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:08:28.687Z",
+      "startedAt": "2026-04-17T16:08:28.687Z",
+      "lastSeenAt": "2026-04-17T16:08:28.687Z",
+      "source": "qa",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33q99o_5sg4qn",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:07:28.620Z",
+      "startedAt": "2026-04-17T16:07:28.620Z",
+      "lastSeenAt": "2026-04-17T16:07:28.648Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 7,
+      "totalCount": 21
+    },
+    {
+      "sessionId": "s_mo33pzhu_7cs9ii",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:15.954Z",
+      "startedAt": "2026-04-17T16:07:15.954Z",
+      "lastSeenAt": "2026-04-17T16:07:15.954Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33pzhj_krmbvd",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:15.943Z",
+      "startedAt": "2026-04-17T16:07:15.943Z",
+      "lastSeenAt": "2026-04-17T16:07:15.943Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33pzh8_dtxe26",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:15.932Z",
+      "startedAt": "2026-04-17T16:07:15.932Z",
+      "lastSeenAt": "2026-04-17T16:07:15.932Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33pzgu_f7phzw",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:15.918Z",
+      "startedAt": "2026-04-17T16:07:15.918Z",
+      "lastSeenAt": "2026-04-17T16:07:15.918Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33pzfj_lkr21d",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:15.871Z",
+      "startedAt": "2026-04-17T16:07:15.871Z",
+      "lastSeenAt": "2026-04-17T16:07:15.886Z",
+      "source": "qa",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33pzfy_18podb",
+      "durationMs": 15
+    },
+    {
+      "sessionId": "s_mo33pv7f_z63m45",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:10.395Z",
+      "startedAt": "2026-04-17T16:07:10.395Z",
+      "lastSeenAt": "2026-04-17T16:07:10.395Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33ptgo_8k19eg",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.136Z",
+      "startedAt": "2026-04-17T16:07:08.136Z",
+      "lastSeenAt": "2026-04-17T16:07:08.141Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33ptgt_o5jvbr",
+      "durationMs": 5
+    },
+    {
+      "sessionId": "s_mo33ptfp_8hbsqx",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.101Z",
+      "startedAt": "2026-04-17T16:07:08.101Z",
+      "lastSeenAt": "2026-04-17T16:07:08.106Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33ptfu_dyz5r3",
+      "durationMs": 5
+    },
+    {
+      "sessionId": "s_mo33pteo_c8h1b3",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.064Z",
+      "startedAt": "2026-04-17T16:07:08.064Z",
+      "lastSeenAt": "2026-04-17T16:07:08.064Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33ptdl_uzj5k0",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.025Z",
+      "startedAt": "2026-04-17T16:07:08.025Z",
+      "lastSeenAt": "2026-04-17T16:07:08.025Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33pt95_nndpt6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:07.865Z",
+      "startedAt": "2026-04-17T16:07:07.865Z",
+      "lastSeenAt": "2026-04-17T16:07:07.881Z",
+      "source": "qa",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33pt9l_khwpk9",
+      "durationMs": 16
+    },
+    {
+      "sessionId": "s_mo33pr9o_bsndds",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:05.292Z",
+      "startedAt": "2026-04-17T16:07:05.292Z",
+      "lastSeenAt": "2026-04-17T16:07:05.292Z",
+      "source": "qa",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33ppm0_jgwd2v",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.144Z",
+      "startedAt": "2026-04-17T16:07:03.144Z",
+      "lastSeenAt": "2026-04-17T16:07:03.149Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33ppm5_rft643",
+      "durationMs": 5
+    },
+    {
+      "sessionId": "s_mo33pplr_s7mr8o",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.135Z",
+      "startedAt": "2026-04-17T16:07:03.135Z",
+      "lastSeenAt": "2026-04-17T16:07:03.139Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33pplv_fr9j3f",
+      "durationMs": 4
+    },
+    {
+      "sessionId": "s_mo33pplf_4t14gb",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.123Z",
+      "startedAt": "2026-04-17T16:07:03.123Z",
+      "lastSeenAt": "2026-04-17T16:07:03.129Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33ppll_4lvl7p",
+      "durationMs": 6
+    },
+    {
+      "sessionId": "s_mo33ppl1_2quc4t",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.109Z",
+      "startedAt": "2026-04-17T16:07:03.109Z",
+      "lastSeenAt": "2026-04-17T16:07:03.116Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 5,
+      "totalCount": 5,
+      "resultCode": "res_mo33ppl8_azsuvd",
+      "durationMs": 7
+    },
+    {
+      "sessionId": "s_mo33ppg4_7uuao2",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:02.932Z",
+      "startedAt": "2026-04-17T16:07:02.932Z",
+      "lastSeenAt": "2026-04-17T16:07:02.932Z",
+      "source": "qa",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33ofap_ur1u43",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:06:03.121Z",
+      "startedAt": "2026-04-17T16:06:03.121Z",
+      "lastSeenAt": "2026-04-17T16:06:03.175Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 2,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33mfo6_tsxami",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:04:30.293Z",
+      "startedAt": "2026-04-17T16:04:30.293Z",
+      "lastSeenAt": "2026-04-17T16:04:30.334Z",
+      "abVariant": "A",
+      "complete": false,
+      "answeredCount": 2,
+      "totalCount": 5
+    },
+    {
+      "sessionId": "s_mo33make_dzj80i",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:23.678Z",
+      "startedAt": "2026-04-17T16:04:23.678Z",
+      "lastSeenAt": "2026-04-17T16:04:23.721Z",
+      "abVariant": "B",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33mall_shxmat",
+      "durationMs": 43
+    },
+    {
+      "sessionId": "s_mo33m99i_qr8h3d",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:21.990Z",
+      "startedAt": "2026-04-17T16:04:21.990Z",
+      "lastSeenAt": "2026-04-17T16:04:22.046Z",
+      "abVariant": "A",
+      "complete": true,
+      "answeredCount": 26,
+      "totalCount": 26,
+      "resultCode": "res_mo33m9b2_2404qm",
+      "durationMs": 56
+    },
+    {
+      "sessionId": "s_mo33m81t_v58kr0",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:20.417Z",
+      "startedAt": "2026-04-17T16:04:20.417Z",
+      "lastSeenAt": "2026-04-17T16:04:20.417Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    },
+    {
+      "sessionId": "s_mo33m4kw_g97gca",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:15.920Z",
+      "startedAt": "2026-04-17T16:04:15.920Z",
+      "lastSeenAt": "2026-04-17T16:04:15.920Z",
+      "abVariant": "B",
+      "complete": false,
+      "answeredCount": 0,
+      "totalCount": 26
+    }
+  ]
+}

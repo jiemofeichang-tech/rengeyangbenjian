@@ -1,0 +1,297 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --apple-text: #1d1d1f;
+    --apple-text-secondary: #6e6e73;
+    --apple-border: #e7e8ee;
+    --apple-surface: rgba(255, 255, 255, 0.94);
+    --apple-bg: #f5f5f7;
+    --apple-accent: #0071e3;
+    --apple-accent-soft: rgba(0, 125, 250, 0.12);
+    --apple-danger: #ff453a;
+    --apple-success: #30d158;
+    --content-max: 720px;
+    --question-max: 640px;
+    --mobile-inline: 20px;
+    --tablet-inline: 48px;
+    --desktop-inline: 64px;
+    --sample-gap-mobile: 20px;
+    --sample-gap-tablet: 28px;
+    --sample-gap-desktop: 36px;
+    --ending-gap-mobile: 72px;
+    --ending-gap-desktop: 120px;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 10% 0%, #f2f4ff 0%, var(--apple-bg) 35%, #edf1f6 100%);
+    color: var(--apple-text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.78;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  img,
+  svg,
+  canvas,
+  video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  button,
+  a,
+  summary,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+.page-shell {
+  @apply mx-auto flex min-h-screen w-full flex-col px-5 pb-12 pt-4 md:px-12 md:pb-14 md:pt-6 lg:px-16;
+}
+
+.site-footer {
+  @apply mt-16 flex flex-col items-center gap-3 border-t border-white/70 px-2 pt-6 text-center text-[11px] text-slate-500 md:text-xs;
+}
+
+.apple-header {
+  @apply rounded-[20px] border border-white/70 bg-white/80 p-5 shadow-[0_24px_60px_-35px_rgba(15,23,42,0.22)] backdrop-blur md:p-6 lg:p-7;
+}
+
+.apple-nav {
+  @apply grid w-full grid-cols-2 gap-2 md:flex md:w-auto md:justify-end;
+}
+
+.apple-nav-link {
+  @apply inline-flex min-h-[44px] items-center justify-center rounded-full px-4 py-2.5 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgba(0,125,250,0.35)] focus-visible:ring-offset-2;
+}
+
+.apple-nav-link-home {
+  @apply border border-transparent bg-[var(--apple-accent)] text-white shadow-[0_14px_28px_-18px_rgba(0,125,250,0.78)] hover:brightness-105;
+}
+
+.apple-nav-link-secondary {
+  @apply border border-[var(--apple-border)] bg-white/90 text-slate-700 hover:border-slate-300 hover:bg-white hover:text-slate-900;
+}
+
+.apple-nav-link-active {
+  @apply border border-[rgba(0,113,227,0.18)] bg-[rgba(0,113,227,0.1)] text-[var(--apple-accent)] shadow-[0_12px_24px_-18px_rgba(0,113,227,0.45)];
+}
+
+.apple-card {
+  @apply rounded-[12px] border border-[var(--apple-border)] bg-[var(--apple-surface)] p-5 shadow-[0_16px_40px_-32px_rgba(15,23,42,0.22)] md:rounded-[18px] md:p-6 lg:p-8;
+}
+
+.apple-chip {
+  @apply inline-flex items-center rounded-full border border-[var(--apple-border)] bg-[#f6f7fb] px-3.5 py-1.5 text-xs font-medium text-slate-700;
+}
+
+.apple-btn {
+  @apply inline-flex min-h-[48px] items-center justify-center rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-sm font-medium text-slate-900 shadow-sm transition hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgba(0,125,250,0.35)] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.apple-btn-primary {
+  @apply inline-flex min-h-[48px] items-center justify-center rounded-xl border border-transparent bg-[var(--apple-accent)] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_12px_24px_-18px_rgba(0,125,250,0.72)] transition hover:brightness-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[rgba(0,125,250,0.35)] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:brightness-100;
+}
+
+.apple-btn-ghost {
+  @apply inline-flex min-h-[44px] items-center justify-center rounded-xl border border-slate-200 bg-white/90 px-5 py-2.5 text-sm font-medium text-slate-800 transition hover:border-slate-300 hover:bg-white;
+}
+
+.apple-option {
+  @apply block min-h-[48px] w-full cursor-pointer rounded-[12px] border border-slate-200 bg-white px-4 py-4 text-left text-base leading-relaxed text-slate-800 shadow-[0_10px_24px_-22px_rgba(15,23,42,0.24)] transition md:rounded-[16px];
+}
+
+.apple-option:hover,
+.apple-option:focus {
+  border-color: rgba(0, 125, 250, 0.45);
+  background: rgba(0, 125, 250, 0.06);
+}
+
+.apple-option[aria-pressed="true"],
+.apple-option.is-selected {
+  @apply border-[var(--apple-accent)] bg-[rgba(0,113,227,0.09)] shadow-[0_16px_32px_-24px_rgba(0,113,227,0.48)];
+}
+
+.apple-input {
+  @apply mt-2 min-h-[48px] w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base leading-normal text-slate-900 outline-none transition;
+}
+
+.apple-input:focus {
+  @apply border-[var(--apple-accent)] ring-2 ring-[rgba(0,125,250,0.15)];
+}
+
+.content-narrow {
+  @apply mx-auto w-full max-w-[720px];
+}
+
+.home-shell {
+  @apply mx-auto w-full max-w-[720px] space-y-6 md:space-y-8;
+}
+
+.home-hero {
+  @apply space-y-4 md:space-y-6;
+}
+
+.home-title {
+  @apply text-[30px] font-semibold leading-[1.08] tracking-tight text-slate-950 md:text-[40px] lg:text-[52px];
+}
+
+.home-subtitle {
+  @apply text-[15px] leading-[1.68] text-slate-600 md:text-[18px] md:leading-[1.72] lg:text-[19px];
+}
+
+.home-card-list {
+  @apply space-y-4 md:space-y-5;
+}
+
+.result-shell {
+  @apply mx-auto w-full max-w-[720px] space-y-5 md:space-y-7 lg:space-y-8;
+}
+
+.result-hero {
+  @apply py-6 md:py-7 lg:py-8;
+}
+
+.result-hero-title {
+  @apply text-[30px] font-semibold leading-[1.1] tracking-tight text-slate-950 md:text-[40px] lg:text-[44px];
+}
+
+.result-hero-subtitle {
+  @apply mt-3 text-[15px] leading-[1.7] text-slate-600 md:text-[16px] md:leading-[1.75];
+}
+
+.result-sample-list {
+  @apply space-y-5 md:space-y-7 lg:space-y-9;
+}
+
+.result-sample-card {
+  @apply space-y-4 md:space-y-5;
+}
+
+.result-sample-kicker {
+  @apply text-[13px] font-medium tracking-[0.02em] text-slate-500 md:text-[14px];
+}
+
+.result-sample-title {
+  @apply text-[22px] font-semibold tracking-tight text-slate-950 md:text-[28px];
+}
+
+.result-sample-body {
+  @apply space-y-3 text-[15px] leading-[1.75] text-slate-700 md:space-y-4 md:text-[16px] md:leading-[1.8];
+}
+
+.result-ending {
+  @apply pt-16 text-center md:pt-20 lg:pt-[120px];
+}
+
+.result-ending-text {
+  @apply text-[19px] font-medium tracking-tight text-slate-800 md:text-[20px] lg:text-[23px];
+}
+
+.quiz-screen {
+  @apply mx-auto w-full max-w-[720px] space-y-6 md:space-y-7;
+}
+
+.quiz-question-card {
+  @apply mx-auto w-full max-w-[640px];
+}
+
+.birth-form-grid {
+  @apply space-y-5 md:space-y-6;
+}
+
+.birth-primary-grid {
+  @apply grid gap-4 md:grid-cols-[minmax(0,1fr)_220px] md:items-start;
+}
+
+.birth-date-grid {
+  @apply grid gap-3 md:grid-cols-3;
+}
+
+.birth-place-results {
+  @apply mt-3 max-h-64 space-y-2 overflow-y-auto pr-1;
+  overscroll-behavior: contain;
+}
+
+.tarot-stack {
+  @apply mt-5 grid gap-3 md:grid-cols-3;
+}
+
+.tarot-card-shell {
+  scroll-margin-top: 6rem;
+}
+
+.tarot-card {
+  @apply rounded-[12px] border border-slate-200 bg-slate-50 p-5 md:rounded-[16px];
+}
+
+.tarot-card-back {
+  @apply flex min-h-[168px] items-center justify-center rounded-[12px] border border-dashed border-slate-300 bg-slate-100 text-sm font-medium text-slate-500 md:min-h-[220px] md:rounded-[16px];
+}
+
+.result-card {
+  transition: transform 0.25s ease;
+}
+
+.result-card:hover {
+  transform: translateY(-4px);
+}
+
+.stagger > * {
+  animation: slideIn 0.35s ease both;
+}
+
+.stagger > *:nth-child(2) {
+  animation-delay: 0.06s;
+}
+
+.stagger > *:nth-child(3) {
+  animation-delay: 0.12s;
+}
+
+.stagger > *:nth-child(4) {
+  animation-delay: 0.18s;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

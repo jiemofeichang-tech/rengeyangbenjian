@@ -1,0 +1,5527 @@
+{
+  "results": [
+    {
+      "shareCode": "res_mo5io776_iv1mx0",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:41:19.218Z",
+      "sessionId": "s_mo5io23d_6w59er",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q10": "A",
+          "Q11": "A",
+          "Q12": "A",
+          "Q13": "A",
+          "Q14": "A",
+          "Q15": "A",
+          "Q16": "A",
+          "Q17": "A",
+          "Q18": "A",
+          "Q19": "A",
+          "Q2": "A",
+          "Q20": "A",
+          "Q21": "A",
+          "Q22": "A",
+          "Q23": "A",
+          "Q24": "A",
+          "Q25": "A",
+          "Q26": "A",
+          "Q27": "A",
+          "Q28": "A",
+          "Q3": "A",
+          "Q4": "A",
+          "Q5": "A",
+          "Q6": "A",
+          "Q7": "A",
+          "Q8": "A",
+          "Q9": "A"
+        },
+        "birthTimeEstimated": true,
+        "birthPlaceId": "4089440"
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiReport": {
+          "displayCode": "ESTJ",
+          "subtitle": "哪怕来做娱乐测试，也想把流程走完整的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 84,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 76,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "T",
+              "strengthPercent": 44,
+              "summary": "你做决定靠“这对不对”而不是“这会让谁难过”。你不是没有感情，你只是把感情放在决策之后。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "J",
+              "strengthPercent": 92,
+              "summary": "事情没收尾你会难受。你不是控制欲强，你只是需要“结束”才能睡觉。 在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。",
+              "representativeChoice": "在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 0.7,
+            "moralityChoiceCount": 4,
+            "message": "你可能比测试显示的更有棱角一点，下次更诚实一些，结果会更准。"
+          },
+          "skipCount": 0
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 10.5,
+            "scenarioScore": 10,
+            "maxAbsScore": 12.5,
+            "percentLeft": 92,
+            "percentRight": 8,
+            "strengthPercent": 84,
+            "strength": "strong"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -9.5,
+            "scenarioScore": -9,
+            "maxAbsScore": 12.5,
+            "percentLeft": 12,
+            "percentRight": 88,
+            "strengthPercent": 76,
+            "strength": "strong"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "T",
+            "rawScore": 5.5,
+            "scenarioScore": 5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 72,
+            "percentRight": 28,
+            "strengthPercent": 44,
+            "strength": "clear"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "J",
+            "rawScore": 11.5,
+            "scenarioScore": 12,
+            "maxAbsScore": 12.5,
+            "percentLeft": 96,
+            "percentRight": 4,
+            "strengthPercent": 92,
+            "strength": "strong"
+          }
+        },
+        "mbtiStability": 74,
+        "zodiac": "Aquarius",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "justice",
+              "name": "正义",
+              "orientation": "reversed",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "逆位",
+              "headline": "现状 · 正义逆位",
+              "interpretation": "你已经察觉某处失衡，但还没真正把问题摆到台面上。",
+              "keywords": [
+                "失衡",
+                "偏见",
+                "回避后果"
+              ]
+            },
+            {
+              "key": "temperance",
+              "name": "节制",
+              "orientation": "upright",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "正位",
+              "headline": "阻力 · 节制正位",
+              "interpretation": "阻力在于你想更快见效，却忽略了很多东西需要慢慢调和。",
+              "keywords": [
+                "平衡",
+                "调和",
+                "慢慢配比"
+              ]
+            },
+            {
+              "key": "judgement",
+              "name": "审判",
+              "orientation": "reversed",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "逆位",
+              "headline": "建议 · 审判逆位",
+              "interpretation": "建议把自责换成复盘，别让过去的版本继续定义现在的你。",
+              "keywords": [
+                "迟疑",
+                "自我批判",
+                "不肯回应召唤"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像正义逆位，卡点主要落在节制正位提示的主题上，下一步可优先参考审判逆位的建议。",
+          "guidance": "建议把自责换成复盘，别让过去的版本继续定义现在的你。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Aquarius",
+          "label": "水瓶座",
+          "title": "水瓶座个人解读",
+          "coreVibe": "你善于围绕未来可能性连接人和想法。",
+          "summary": "你善于围绕未来可能性连接人和想法。",
+          "strengths": [
+            "原创性",
+            "群体视角",
+            "独立性"
+          ],
+          "blindSpots": [
+            "表达可能过于抽象",
+            "容易理想化"
+          ],
+          "relationStyle": "关系里需要思想共鸣和自由度，过度黏连会让你后退。",
+          "workStyle": "工作氛围适合创新、社群、平台和新想法驱动的环境。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "己巳",
+            "month": "丁丑",
+            "day": "丁酉",
+            "hour": "丙午"
+          },
+          "dayMaster": "丁",
+          "dayMasterLabel": "丁点燃型日主",
+          "dayMasterElement": "火",
+          "dominantElement": "火",
+          "weakestElement": "木",
+          "tenGodFocus": "比劫倾向",
+          "summary": "你的日主像火，核心动力来自表达、点亮气氛和快速形成影响。 四柱以己巳年、丁丑月、丁酉日、丙午时展开，当前五行更偏火，较弱的是木。命盘里“我自己怎么站稳”是反复出现的主题。",
+          "strengths": [
+            "感染力",
+            "行动带动",
+            "存在感"
+          ],
+          "blindSpots": [
+            "容易消耗过快",
+            "节奏一快就可能压过细节"
+          ],
+          "relationHint": "关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "workHint": "适合高反馈、高曝光、能快速看到回应的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Aquarius",
+          "moonSign": "Aries",
+          "risingSign": "Gemini",
+          "midheavenSign": "Aquarius",
+          "dominantHouses": [
+            "第8宫",
+            "第9宫"
+          ],
+          "dominantSigns": [
+            "Capricorn",
+            "Aquarius"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Aquarius",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Aries",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Capricorn",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Capricorn",
+              "house": 9,
+              "retrograde": true
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Capricorn",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Cancer",
+              "house": 2,
+              "retrograde": true
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Capricorn",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Capricorn",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Capricorn",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Scorpio",
+              "house": 6,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Aquarius，月亮落在Aries，上升落在Gemini，MC 落在Aquarius。命盘重心偏向深度与转化，说明你的注意力常被“人格驱动力来自深度洞察、风险判断和本质问题。”这一类议题牵动。",
+          "coreDrive": "信息切换快，表达灵动，喜欢同时观察多条线索。 人格驱动力来自深度洞察、风险判断和本质问题。",
+          "relationshipPattern": "关系里讨厌拖拉和猜来猜去，直球沟通更有效。 关系里不喜欢浮面来往，信任需要通过真实与深度建立。",
+          "workStyle": "适合传播、内容、学习与连接性强的场景。 工作环境适合复杂问题、策略分析和高压深度议题。",
+          "growthTip": "把深度判断翻译成别人听得懂的话，会让你的价值更容易被接住。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "ESTJ × 水瓶座 轻总结",
+          "personalityThread": "你重视可靠性、顺序感和可执行标准。 同时，你善于围绕未来可能性连接人和想法。 八字里又反复强调比劫倾向与火性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合传播、内容、学习与连接性强的场景。 工作环境适合复杂问题、策略分析和高压深度议题。 适合高反馈、高曝光、能快速看到回应的工作环境。",
+          "relationshipThread": "关系里需要思想共鸣和自由度，过度黏连会让你后退。 关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议把自责换成复盘，别让过去的版本继续定义现在的你。"
+        },
+        "birthTimeEstimated": true,
+        "resultId": "A-ESTJ-Aquarius-res_mo5io776_iv1mx0",
+        "comboTitle": "ESTJ × 水瓶座 轻总结",
+        "fingerprint": "fp_2ebb6f99"
+      }
+    },
+    {
+      "shareCode": "res_mo5hndov_lpit7t",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T08:12:41.359Z",
+      "sessionId": "s_mo5h9to3_hgd5d3",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q12": "A",
+          "Q17": "A",
+          "Q18": "A",
+          "Q23": "A",
+          "Q24": "B",
+          "Q28": "E",
+          "Q5": "D",
+          "Q6": "A"
+        },
+        "birthTimeEstimated": false,
+        "birthPlaceId": "1816670"
+      },
+      "response": {
+        "mbtiCode": "ISTJ",
+        "mbtiReport": {
+          "displayCode": "ISTJ",
+          "subtitle": "会在算命摊前把题认真读三遍的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "I",
+              "strengthPercent": 8,
+              "summary": "你恢复能量的方式是独处。热闹对你不是补给而是账单。 在「发烧时的冷淡室友」里，你选了「硬扛到天亮，心里默默给他降级」。 这说明 你更倾向先退回自己的空间里消化，再决定是否回应外界。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「发烧时的冷淡室友」里，你选了「硬扛到天亮，心里默默给他降级」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 8,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「12 岁侄子留给爷爷的那块肉」里，你选了「这孩子真懂事」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且不是轻轻碰一下。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「12 岁侄子留给爷爷的那块肉」里，你选了「这孩子真懂事」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "T",
+              "strengthPercent": 12,
+              "summary": "你做决定靠“这对不对”而不是“这会让谁难过”。你不是没有感情，你只是把感情放在决策之后。 在「出轨朋友与她老公的直接询问」里，你选了「告诉他真相，他有知情权」。 这说明 你会先守住边界、规则和事实，不急着把情绪放在最前面。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「出轨朋友与她老公的直接询问」里，你选了「告诉他真相，他有知情权」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "J",
+              "strengthPercent": 24,
+              "summary": "事情没收尾你会难受。你不是控制欲强，你只是需要“结束”才能睡觉。 在「小团体与被排挤的老员工」里，你选了「很快站队——要么融入主流，要么明确和老员工走近」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。",
+              "representativeChoice": "在「小团体与被排挤的老员工」里，你选了「很快站队——要么融入主流，要么明确和老员工走近」。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q5",
+              "tag": "发烧时的冷淡室友",
+              "stem": "你生病发烧 39 度，一个人在出租屋。室友回来了，看到你躺在沙发上，问了一句「要不要紧」，你说「还行」。他「哦」了一声就回房间了。你其实烧得很难受。你会……",
+              "choiceLetter": "D",
+              "choiceText": "硬扛到天亮，心里默默给他降级",
+              "side": "I",
+              "weight": 2,
+              "interpretation": "在「发烧时的冷淡室友」里，你选了「硬扛到天亮，心里默默给他降级」。 这说明 你更倾向先退回自己的空间里消化，再决定是否回应外界。而且力度很大。"
+            },
+            {
+              "questionId": "Q17",
+              "tag": "出轨朋友与她老公的直接询问",
+              "stem": "你的好朋友出轨了，她老公是你也认识的人，人很好，对她也很好。她哭着告诉你，求你不要说。一个月后你和她老公单独吃饭，他喝多了跟你说：「我最近老觉得她不对劲，你是她最好的朋友，你跟我说实话——她是不是有别人了？」他眼睛是红的。你会……",
+              "choiceLetter": "A",
+              "choiceText": "告诉他真相，他有知情权",
+              "side": "T",
+              "weight": 2,
+              "interpretation": "在「出轨朋友与她老公的直接询问」里，你选了「告诉他真相，他有知情权」。 这说明 你会先守住边界、规则和事实，不急着把情绪放在最前面。而且力度很大。"
+            },
+            {
+              "questionId": "Q23",
+              "tag": "小团体与被排挤的老员工",
+              "stem": "你加入了一个新部门，发现里面有明显的小团体排挤一个老员工——开会不叫他、项目不带他、吃饭不喊他。那个老员工看起来已经麻木了。你是新人，和双方都还没深交。你会……",
+              "choiceLetter": "A",
+              "choiceText": "很快站队——要么融入主流，要么明确和老员工走近",
+              "side": "J",
+              "weight": 2,
+              "interpretation": "在「小团体与被排挤的老员工」里，你选了「很快站队——要么融入主流，要么明确和老员工走近」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 1
+          },
+          "skipCount": 20,
+          "precisionNote": "你跳过了比较多的题，结果精度会下降。"
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "I",
+            "displayLetter": "I",
+            "rawScore": -1,
+            "scenarioScore": -1,
+            "maxAbsScore": 12.5,
+            "percentLeft": 46,
+            "percentRight": 54,
+            "strengthPercent": 8,
+            "strength": "balanced"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -1,
+            "scenarioScore": -1,
+            "maxAbsScore": 12.5,
+            "percentLeft": 46,
+            "percentRight": 54,
+            "strengthPercent": 8,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "T",
+            "rawScore": 1.5,
+            "scenarioScore": 1,
+            "maxAbsScore": 12.5,
+            "percentLeft": 56,
+            "percentRight": 44,
+            "strengthPercent": 12,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "J",
+            "rawScore": 3,
+            "scenarioScore": 3,
+            "maxAbsScore": 12.5,
+            "percentLeft": 62,
+            "percentRight": 38,
+            "strengthPercent": 24,
+            "strength": "leaning"
+          }
+        },
+        "mbtiStability": 13,
+        "zodiac": "Aquarius",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "the-hermit",
+              "name": "隐士",
+              "orientation": "reversed",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "逆位",
+              "headline": "现状 · 隐士逆位",
+              "interpretation": "你需要独处没错，但退得太深时，外界会很难接近你。",
+              "keywords": [
+                "封闭",
+                "拖延接触",
+                "过度退回"
+              ]
+            },
+            {
+              "key": "the-moon",
+              "name": "月亮",
+              "orientation": "reversed",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "逆位",
+              "headline": "阻力 · 月亮逆位",
+              "interpretation": "阻力在于真相快出来了，但你可能还没准备好直面它。",
+              "keywords": [
+                "看清情绪",
+                "迷雾散开",
+                "不再自欺"
+              ]
+            },
+            {
+              "key": "wheel-of-fortune",
+              "name": "命运之轮",
+              "orientation": "reversed",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "逆位",
+              "headline": "建议 · 命运之轮逆位",
+              "interpretation": "建议先稳住基本盘，等轮盘转回顺风时再放大动作。",
+              "keywords": [
+                "反复",
+                "节奏失衡",
+                "被动感"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像隐士逆位，卡点主要落在月亮逆位提示的主题上，下一步可优先参考命运之轮逆位的建议。",
+          "guidance": "建议先稳住基本盘，等轮盘转回顺风时再放大动作。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Aquarius",
+          "label": "水瓶座",
+          "title": "水瓶座个人解读",
+          "coreVibe": "你善于围绕未来可能性连接人和想法。",
+          "summary": "你善于围绕未来可能性连接人和想法。",
+          "strengths": [
+            "原创性",
+            "群体视角",
+            "独立性"
+          ],
+          "blindSpots": [
+            "表达可能过于抽象",
+            "容易理想化"
+          ],
+          "relationStyle": "关系里需要思想共鸣和自由度，过度黏连会让你后退。",
+          "workStyle": "工作氛围适合创新、社群、平台和新想法驱动的环境。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "丙午",
+            "month": "庚寅",
+            "day": "己酉",
+            "hour": "庚午"
+          },
+          "dayMaster": "己",
+          "dayMasterLabel": "己承载型日主",
+          "dayMasterElement": "土",
+          "dominantElement": "火",
+          "weakestElement": "水",
+          "tenGodFocus": "食伤倾向",
+          "summary": "你的日主像土，核心动力来自稳定承接、组织秩序和慢慢把事做实。 四柱以丙午年、庚寅月、己酉日、庚午时展开，当前五行更偏火，较弱的是水。命盘里“把想法和感受表达出来”是反复出现的主题。",
+          "strengths": [
+            "托底能力",
+            "耐心",
+            "责任感"
+          ],
+          "blindSpots": [
+            "容易过度承担",
+            "对变化启动偏慢"
+          ],
+          "relationHint": "关系里需要表达出口，闷着不说会很快转成情绪压力。",
+          "workHint": "适合边界清晰、重长期关系和稳定交付的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Aquarius",
+          "moonSign": "Virgo",
+          "risingSign": "Gemini",
+          "midheavenSign": "Aquarius",
+          "dominantHouses": [
+            "第10宫",
+            "第11宫"
+          ],
+          "dominantSigns": [
+            "Aquarius",
+            "Virgo"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Aquarius",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Virgo",
+              "house": 5,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Aquarius",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Aquarius",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Aquarius",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Cancer",
+              "house": 3,
+              "retrograde": true
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Pisces",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Taurus",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Aries",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Aquarius",
+              "house": 9,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Aquarius，月亮落在Virgo，上升落在Gemini，MC 落在Aquarius。命盘重心偏向事业与位置，说明你的注意力常被“人格驱动力来自职业目标、社会角色和影响力位置。”这一类议题牵动。",
+          "coreDrive": "信息切换快，表达灵动，喜欢同时观察多条线索。 人格驱动力来自职业目标、社会角色和影响力位置。",
+          "relationshipPattern": "关系里会用细节照顾表达在意，但也容易因为细节紧绷。 关系里会自然关注彼此是否都在认真承担角色。",
+          "workStyle": "适合传播、内容、学习与连接性强的场景。 工作环境适合目标明确、能看见成长台阶和责任位阶的组织。",
+          "growthTip": "把远大的目标拆成阶段里程碑，会比长期绷紧更稳。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "ISTJ × 水瓶座 轻总结",
+          "personalityThread": "你重视承诺，也擅长用稳定节奏把事做好。 同时，你善于围绕未来可能性连接人和想法。 八字里又反复强调食伤倾向与土性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合传播、内容、学习与连接性强的场景。 工作环境适合目标明确、能看见成长台阶和责任位阶的组织。 适合边界清晰、重长期关系和稳定交付的工作环境。",
+          "relationshipThread": "关系里需要思想共鸣和自由度，过度黏连会让你后退。 关系里需要表达出口，闷着不说会很快转成情绪压力。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议先稳住基本盘，等轮盘转回顺风时再放大动作。"
+        },
+        "birthTimeEstimated": false,
+        "resultId": "A-ISTJ-Aquarius-res_mo5hndov_lpit7t",
+        "comboTitle": "ISTJ × 水瓶座 轻总结",
+        "fingerprint": "fp_673a1ba3"
+      }
+    },
+    {
+      "shareCode": "res_mo5gzdkl_8pa8ip",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-19T07:54:01.461Z",
+      "sessionId": "s_mo5gi0g7_pnloxo",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "C",
+          "Q10": "A",
+          "Q11": "C",
+          "Q12": "A",
+          "Q13": "D",
+          "Q14": "C",
+          "Q15": "B",
+          "Q16": "A",
+          "Q17": "C",
+          "Q18": "B",
+          "Q19": "C",
+          "Q2": "B",
+          "Q20": "B",
+          "Q21": "B",
+          "Q22": "A",
+          "Q23": "C",
+          "Q24": "A",
+          "Q25": "A",
+          "Q26": "A",
+          "Q27": "A",
+          "Q28": "C",
+          "Q3": "C",
+          "Q4": "C",
+          "Q5": "C",
+          "Q6": "A",
+          "Q7": "D",
+          "Q8": "B",
+          "Q9": "A"
+        },
+        "birthTimeEstimated": false,
+        "birthPlaceId": "1796823"
+      },
+      "response": {
+        "mbtiCode": "INFJ",
+        "mbtiReport": {
+          "displayCode": "INFJ",
+          "subtitle": "一边共情一边旁观，心里已经写了第二版注释的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "I",
+              "strengthPercent": 20,
+              "summary": "你恢复能量的方式是独处。热闹对你不是补给而是账单。 在「聚会羞辱后的夜晚」里，你选了「一个人躺在床上把整件事在脑子里过三遍」。 这说明 你更倾向先退回自己的空间里消化，再决定是否回应外界。而且力度很大。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「一个人躺在床上把整件事在脑子里过三遍」。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "N",
+              "strengthPercent": 12,
+              "summary": "你看到一件事的时候，脑子会自动跳到它背后的结构、规律、代际、系统。你累的地方也在这，你很难只看一件事。 在「外卖员之死的新闻推送」里，你选了「每一个骑手都在这个系统里倒计时，今天是他，明天是谁」。 这说明 你会自然去看这件事背后的结构、权力关系和长期后果。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「每一个骑手都在这个系统里倒计时，今天是他，明天是谁」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "F",
+              "strengthPercent": 16,
+              "summary": "你做决定靠“这会让谁难过”而不是“这对不对”。你不是感性到不讲道理，你只是把“谁在哭”放进了理性公式。 在「被克扣的离职同事」里，你选了「记下来，以后说不定有用」。 这说明 你会先守住边界、规则和事实，不急着把情绪放在最前面。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「记下来，以后说不定有用」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "J",
+              "strengthPercent": 24,
+              "summary": "事情没收尾你会难受。你不是控制欲强，你只是需要“结束”才能睡觉。 在「暧昧对象的语焉不详」里，你选了「回「嗯，照顾好自己」，继续等」。 这说明 你更能带着不确定往前走，不会急着逼自己立刻下结论。而且力度很大。",
+              "representativeChoice": "在「暧昧对象的语焉不详」里，你选了「回「嗯，照顾好自己」，继续等」。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "C",
+              "choiceText": "一个人躺在床上把整件事在脑子里过三遍",
+              "side": "I",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「一个人躺在床上把整件事在脑子里过三遍」。 这说明 你更倾向先退回自己的空间里消化，再决定是否回应外界。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "D",
+              "choiceText": "每一个骑手都在这个系统里倒计时，今天是他，明天是谁",
+              "side": "N",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「每一个骑手都在这个系统里倒计时，今天是他，明天是谁」。 这说明 你会自然去看这件事背后的结构、权力关系和长期后果。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "D",
+              "choiceText": "记下来，以后说不定有用",
+              "side": "T",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「记下来，以后说不定有用」。 这说明 你会先守住边界、规则和事实，不急着把情绪放在最前面。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 1
+          },
+          "skipCount": 0
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "I",
+            "displayLetter": "I",
+            "rawScore": -2.5,
+            "scenarioScore": -3,
+            "maxAbsScore": 12.5,
+            "percentLeft": 40,
+            "percentRight": 60,
+            "strengthPercent": 20,
+            "strength": "leaning"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "N",
+            "displayLetter": "N",
+            "rawScore": 1.5,
+            "scenarioScore": 2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 56,
+            "percentRight": 44,
+            "strengthPercent": 12,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "F",
+            "displayLetter": "F",
+            "rawScore": -2,
+            "scenarioScore": -2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 42,
+            "percentRight": 58,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "J",
+            "rawScore": 3,
+            "scenarioScore": 4,
+            "maxAbsScore": 12.5,
+            "percentLeft": 62,
+            "percentRight": 38,
+            "strengthPercent": 24,
+            "strength": "leaning"
+          }
+        },
+        "mbtiStability": 18,
+        "zodiac": "Capricorn",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "the-sun",
+              "name": "太阳",
+              "orientation": "reversed",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "逆位",
+              "headline": "现状 · 太阳逆位",
+              "interpretation": "你还是有力量的，只是现在的光感被疲惫和高期待压暗了一些。",
+              "keywords": [
+                "过曝",
+                "高期待",
+                "快乐感下降"
+              ]
+            },
+            {
+              "key": "death",
+              "name": "死神",
+              "orientation": "reversed",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "逆位",
+              "headline": "阻力 · 死神逆位",
+              "interpretation": "阻力在于你明知旧结构不再合适，却还在期待它自己变好。",
+              "keywords": [
+                "拖着不放",
+                "害怕切断",
+                "旧结构滞留"
+              ]
+            },
+            {
+              "key": "the-empress",
+              "name": "皇后",
+              "orientation": "reversed",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "逆位",
+              "headline": "建议 · 皇后逆位",
+              "interpretation": "建议重新画边界，别把温柔变成无底线的消耗。",
+              "keywords": [
+                "过度付出",
+                "沉溺舒适",
+                "边界松动"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像太阳逆位，卡点主要落在死神逆位提示的主题上，下一步可优先参考皇后逆位的建议。",
+          "guidance": "建议重新画边界，别把温柔变成无底线的消耗。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Capricorn",
+          "label": "摩羯座",
+          "title": "摩羯座个人解读",
+          "coreVibe": "你通过结构和持续投入来确保结果。",
+          "summary": "你通过结构和持续投入来确保结果。",
+          "strengths": [
+            "责任感",
+            "稳定性",
+            "标准感"
+          ],
+          "blindSpots": [
+            "容易给自己太大压力",
+            "容易过度工作"
+          ],
+          "relationStyle": "关系里更相信长期兑现，不太吃口头热情。",
+          "workStyle": "工作氛围适合责任清晰、目标明确、长期主义的组织。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "己卯",
+            "month": "丙子",
+            "day": "己酉",
+            "hour": "庚午"
+          },
+          "dayMaster": "己",
+          "dayMasterLabel": "己承载型日主",
+          "dayMasterElement": "土",
+          "dominantElement": "土",
+          "weakestElement": "木",
+          "tenGodFocus": "比劫倾向",
+          "summary": "你的日主像土，核心动力来自稳定承接、组织秩序和慢慢把事做实。 四柱以己卯年、丙子月、己酉日、庚午时展开，当前五行更偏土，较弱的是木。命盘里“我自己怎么站稳”是反复出现的主题。",
+          "strengths": [
+            "托底能力",
+            "耐心",
+            "责任感"
+          ],
+          "blindSpots": [
+            "容易过度承担",
+            "对变化启动偏慢"
+          ],
+          "relationHint": "关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "workHint": "适合边界清晰、重长期关系和稳定交付的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Capricorn",
+          "moonSign": "Cancer",
+          "risingSign": "Pisces",
+          "midheavenSign": "Sagittarius",
+          "dominantHouses": [
+            "第9宫",
+            "第11宫"
+          ],
+          "dominantSigns": [
+            "Aquarius",
+            "Sagittarius"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Cancer",
+              "house": 4,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Sagittarius",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Scorpio",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Aquarius",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Aries",
+              "house": 1,
+              "retrograde": false
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Taurus",
+              "house": 2,
+              "retrograde": true
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Aquarius",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Aquarius",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Sagittarius",
+              "house": 9,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Capricorn，月亮落在Cancer，上升落在Pisces，MC 落在Sagittarius。命盘重心偏向远景与扩张，说明你的注意力常被“人格驱动力来自远景、信念和持续拓宽边界。”这一类议题牵动。",
+          "coreDrive": "感受力强，边界柔软，容易接收到细腻情绪。 人格驱动力来自远景、信念和持续拓宽边界。",
+          "relationshipPattern": "关系里最看重被理解和被照顾的感觉。 关系里需要共同成长和一起看到更大世界的感觉。",
+          "workStyle": "适合创意、疗愈、内容和高感受力任务。 工作环境适合教育、研究、跨界和国际化视角任务。",
+          "growthTip": "给远景配一张执行地图，理想才不会只停在天空里。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "INFJ × 摩羯座 轻总结",
+          "personalityThread": "你能把价值感和现实影响连接起来。 同时，你通过结构和持续投入来确保结果。 八字里又反复强调比劫倾向与土性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合创意、疗愈、内容和高感受力任务。 工作环境适合教育、研究、跨界和国际化视角任务。 适合边界清晰、重长期关系和稳定交付的工作环境。",
+          "relationshipThread": "关系里更相信长期兑现，不太吃口头热情。 关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议重新画边界，别把温柔变成无底线的消耗。"
+        },
+        "birthTimeEstimated": false,
+        "resultId": "A-INFJ-Capricorn-res_mo5gzdkl_8pa8ip",
+        "comboTitle": "INFJ × 摩羯座 轻总结",
+        "fingerprint": "fp_3d4544b4"
+      }
+    },
+    {
+      "shareCode": "res_mo4jnnc4_rfmth9",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T16:21:06.917Z",
+      "sessionId": "s_mo4jll46_objrbd",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "D",
+          "Q10": "A",
+          "Q11": "C",
+          "Q12": "A",
+          "Q13": "A",
+          "Q14": "A",
+          "Q15": "A",
+          "Q16": "C",
+          "Q17": "A",
+          "Q18": "A",
+          "Q19": "B",
+          "Q2": "A",
+          "Q20": "A",
+          "Q21": "A",
+          "Q22": "C",
+          "Q23": "A",
+          "Q24": "A",
+          "Q25": "A",
+          "Q26": "B",
+          "Q27": "A",
+          "Q28": "C",
+          "Q3": "A",
+          "Q4": "C",
+          "Q5": "C",
+          "Q6": "A",
+          "Q7": "A",
+          "Q8": "B",
+          "Q9": "A"
+        },
+        "birthTimeEstimated": false,
+        "birthPlaceId": "2038087"
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiReport": {
+          "displayCode": "ESTJ",
+          "subtitle": "哪怕来做娱乐测试，也想把流程走完整的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 12,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「被裁员同事的最后一餐」里，你选了「放下急件，端着饭过去陪他吃」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被裁员同事的最后一餐」里，你选了「放下急件，端着饭过去陪他吃」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 12,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "T",
+              "strengthPercent": 16,
+              "summary": "你做决定靠“这对不对”而不是“这会让谁难过”。你不是没有感情，你只是把感情放在决策之后。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "J",
+              "strengthPercent": 56,
+              "summary": "事情没收尾你会难受。你不是控制欲强，你只是需要“结束”才能睡觉。 在「7 岁老猫病危的 6 万」里，你选了「当场决定：救，砸锅卖铁也救」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。",
+              "representativeChoice": "在「7 岁老猫病危的 6 万」里，你选了「当场决定：救，砸锅卖铁也救」。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            },
+            {
+              "questionId": "Q14",
+              "tag": "失忆后改写童年的母亲",
+              "stem": "你妈得了阿尔茨海默病早期，开始记不清事。某天她坚持说你小时候她从来没打过你——但你清楚记得她打过，而且打得很重，那是你童年的阴影。她现在忘了，很开心地跟亲戚说「我从小就舍不得动她一根手指」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "当场纠正她，这个事不能被改写",
+              "side": "T",
+              "weight": 2,
+              "interpretation": "在「失忆后改写童年的母亲」里，你选了「当场纠正她，这个事不能被改写」。 这说明 你会先守住边界、规则和事实，不急着把情绪放在最前面。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 2
+          },
+          "skipCount": 0
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 1.5,
+            "scenarioScore": 1,
+            "maxAbsScore": 12.5,
+            "percentLeft": 56,
+            "percentRight": 44,
+            "strengthPercent": 12,
+            "strength": "balanced"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -1.5,
+            "scenarioScore": -2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 44,
+            "percentRight": 56,
+            "strengthPercent": 12,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "T",
+            "rawScore": 2,
+            "scenarioScore": 2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 58,
+            "percentRight": 42,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "J",
+            "rawScore": 7,
+            "scenarioScore": 8,
+            "maxAbsScore": 12.5,
+            "percentLeft": 78,
+            "percentRight": 22,
+            "strengthPercent": 56,
+            "strength": "clear"
+          }
+        },
+        "mbtiStability": 24,
+        "zodiac": "Capricorn",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "the-empress",
+              "name": "皇后",
+              "orientation": "reversed",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "逆位",
+              "headline": "现状 · 皇后逆位",
+              "interpretation": "你一边想照顾所有人，一边也开始感到自己的能量被慢慢耗空。",
+              "keywords": [
+                "过度付出",
+                "沉溺舒适",
+                "边界松动"
+              ]
+            },
+            {
+              "key": "justice",
+              "name": "正义",
+              "orientation": "reversed",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "逆位",
+              "headline": "阻力 · 正义逆位",
+              "interpretation": "阻力在于你想避开后果，可拖得越久，代价越容易放大。",
+              "keywords": [
+                "失衡",
+                "偏见",
+                "回避后果"
+              ]
+            },
+            {
+              "key": "the-magician",
+              "name": "魔术师",
+              "orientation": "upright",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "正位",
+              "headline": "建议 · 魔术师正位",
+              "interpretation": "建议挑一件最关键的事，把资源集中在第一步落地上。",
+              "keywords": [
+                "资源整合",
+                "表达",
+                "启动力"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像皇后逆位，卡点主要落在正义逆位提示的主题上，下一步可优先参考魔术师正位的建议。",
+          "guidance": "建议挑一件最关键的事，把资源集中在第一步落地上。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Capricorn",
+          "label": "摩羯座",
+          "title": "摩羯座个人解读",
+          "coreVibe": "你通过结构和持续投入来确保结果。",
+          "summary": "你通过结构和持续投入来确保结果。",
+          "strengths": [
+            "责任感",
+            "稳定性",
+            "标准感"
+          ],
+          "blindSpots": [
+            "容易给自己太大压力",
+            "容易过度工作"
+          ],
+          "relationStyle": "关系里更相信长期兑现，不太吃口头热情。",
+          "workStyle": "工作氛围适合责任清晰、目标明确、长期主义的组织。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "己卯",
+            "month": "丙子",
+            "day": "己酉",
+            "hour": "庚午"
+          },
+          "dayMaster": "己",
+          "dayMasterLabel": "己承载型日主",
+          "dayMasterElement": "土",
+          "dominantElement": "土",
+          "weakestElement": "木",
+          "tenGodFocus": "比劫倾向",
+          "summary": "你的日主像土，核心动力来自稳定承接、组织秩序和慢慢把事做实。 四柱以己卯年、丙子月、己酉日、庚午时展开，当前五行更偏土，较弱的是木。命盘里“我自己怎么站稳”是反复出现的主题。",
+          "strengths": [
+            "托底能力",
+            "耐心",
+            "责任感"
+          ],
+          "blindSpots": [
+            "容易过度承担",
+            "对变化启动偏慢"
+          ],
+          "relationHint": "关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "workHint": "适合边界清晰、重长期关系和稳定交付的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Capricorn",
+          "moonSign": "Cancer",
+          "risingSign": "Pisces",
+          "midheavenSign": "Sagittarius",
+          "dominantHouses": [
+            "第1宫",
+            "第9宫"
+          ],
+          "dominantSigns": [
+            "Aquarius",
+            "Sagittarius"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Cancer",
+              "house": 4,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Sagittarius",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Scorpio",
+              "house": 8,
+              "retrograde": false
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Aquarius",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Aries",
+              "house": 1,
+              "retrograde": false
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Taurus",
+              "house": 1,
+              "retrograde": true
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Aquarius",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Aquarius",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Sagittarius",
+              "house": 9,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Capricorn，月亮落在Cancer，上升落在Pisces，MC 落在Sagittarius。命盘重心偏向自我启动，说明你的注意力常被“人格驱动力来自自我表达与主动出手，很多事要你先迈第一步才会动起来。”这一类议题牵动。",
+          "coreDrive": "感受力强，边界柔软，容易接收到细腻情绪。 人格驱动力来自自我表达与主动出手，很多事要你先迈第一步才会动起来。",
+          "relationshipPattern": "关系里最看重被理解和被照顾的感觉。 关系里需要被当成独立个体看见，而不是被定义成某种固定角色。",
+          "workStyle": "适合创意、疗愈、内容和高感受力任务。 工作环境适合有自主度、有启动权、允许个人风格被看见的位置。",
+          "growthTip": "学会在主动表达的同时保留对他人节奏的感知。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "ESTJ × 摩羯座 轻总结",
+          "personalityThread": "你重视可靠性、顺序感和可执行标准。 同时，你通过结构和持续投入来确保结果。 八字里又反复强调比劫倾向与土性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合创意、疗愈、内容和高感受力任务。 工作环境适合有自主度、有启动权、允许个人风格被看见的位置。 适合边界清晰、重长期关系和稳定交付的工作环境。",
+          "relationshipThread": "关系里更相信长期兑现，不太吃口头热情。 关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议挑一件最关键的事，把资源集中在第一步落地上。"
+        },
+        "birthTimeEstimated": false,
+        "resultId": "A-ESTJ-Capricorn-res_mo4jnnc4_rfmth9",
+        "comboTitle": "ESTJ × 摩羯座 轻总结",
+        "fingerprint": "fp_fa084e9b"
+      }
+    },
+    {
+      "shareCode": "res_mo4jfofn_fwhcxb",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:14:55.091Z",
+      "sessionId": "s_mo4jfk2v_7qf9z0",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q13": "A",
+          "Q7": "A"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESFJ",
+        "mbtiReport": {
+          "displayCode": "ESFX",
+          "subtitle": "没那么容易被四个字母一下子判死的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 16,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 16,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "F",
+              "strengthPercent": 16,
+              "summary": "你做决定靠“这会让谁难过”而不是“这对不对”。你不是感性到不讲道理，你只是把“谁在哭”放进了理性公式。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你既需要某种收口，也能容忍局面暂时悬着。你不是特别爱定性，也不是完全放任不管。 你在这个维度上并不极端，两侧特质都有。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 0
+          },
+          "skipCount": 25,
+          "precisionNote": "你跳过了比较多的题，结果精度会下降。"
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 2,
+            "scenarioScore": 2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 58,
+            "percentRight": 42,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -2,
+            "scenarioScore": -2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 42,
+            "percentRight": 58,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "F",
+            "displayLetter": "F",
+            "rawScore": -2,
+            "scenarioScore": -2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 42,
+            "percentRight": 58,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          }
+        },
+        "mbtiStability": 12,
+        "zodiac": "Unknown",
+        "resultId": "A-ESFJ-Unknown-res_mo4jfofn_fwhcxb",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_d6e2e8d3"
+      }
+    },
+    {
+      "shareCode": "res_mo4jfof3_nmllcg",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:14:55.071Z",
+      "sessionId": "s_mo4jfk2v_7qf9z0",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q10": "B",
+          "Q11": "C",
+          "Q12": "C",
+          "Q13": "A",
+          "Q14": "A",
+          "Q15": "A",
+          "Q16": "A",
+          "Q17": "C",
+          "Q18": "B",
+          "Q19": "A",
+          "Q2": "A",
+          "Q20": "A",
+          "Q21": "A",
+          "Q22": "D",
+          "Q23": "D",
+          "Q24": "D",
+          "Q3": "A",
+          "Q4": "C",
+          "Q5": "D",
+          "Q6": "D",
+          "Q7": "A",
+          "Q8": "A",
+          "Q9": "B"
+        }
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "mbtiReport": {
+          "displayCode": "XXXX",
+          "subtitle": "没那么容易被四个字母一下子判死的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你在靠近人和退回自己之间没有明显偏向。场景安全时你能外放，受伤时也会很快收回来。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你会在现场细节和背后结构之间来回切换，很难说自己只靠其中一套系统判断世界。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你既会看边界和对错，也会看人会不会因此受伤。这个维度上你不是单一路线。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你既需要某种收口，也能容忍局面暂时悬着。你不是特别爱定性，也不是完全放任不管。 在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 2
+          },
+          "skipCount": 4
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "N",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          }
+        },
+        "mbtiStability": 0,
+        "zodiac": "Unknown",
+        "resultId": "A-ENTJ-Unknown-res_mo4jfof3_nmllcg",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_363d6125"
+      }
+    },
+    {
+      "shareCode": "res_mo4j8m2y_58fjgf",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:09:25.450Z",
+      "sessionId": "s_mo4j8h2c_rvp7uk",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q25": "A",
+          "Q7": "A"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiReport": {
+          "displayCode": "ESXX",
+          "subtitle": "没那么容易被四个字母一下子判死的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 20,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 16,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你既会看边界和对错，也会看人会不会因此受伤。这个维度上你不是单一路线。 你在这个维度上并不极端，两侧特质都有。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "X",
+              "strengthPercent": 0,
+              "summary": "你既需要某种收口，也能容忍局面暂时悬着。你不是特别爱定性，也不是完全放任不管。 你在这个维度上并不极端，两侧特质都有。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q25",
+              "tag": "周五晚上的外卖选择",
+              "stem": "周五晚上 9 点，你终于做完了这周所有工作。打开外卖 app，你最想吃的是……",
+              "choiceLetter": "A",
+              "choiceText": "火锅或烧烤（热闹、重口）",
+              "side": "E",
+              "weight": 0.5,
+              "interpretation": "在「周五晚上的外卖选择」里，你选了「火锅或烧烤（热闹、重口）」。 这说明 你更愿意把冲击放回人与人的连接里处理。哪怕只是轻轻偏了一点。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 0
+          },
+          "skipCount": 25,
+          "precisionNote": "你跳过了比较多的题，结果精度会下降。"
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 2.5,
+            "scenarioScore": 2.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 60,
+            "percentRight": 40,
+            "strengthPercent": 20,
+            "strength": "leaning"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -2,
+            "scenarioScore": -2,
+            "maxAbsScore": 12.5,
+            "percentLeft": 42,
+            "percentRight": 58,
+            "strengthPercent": 16,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "X",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 12.5,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strengthPercent": 0,
+            "strength": "balanced"
+          }
+        },
+        "mbtiStability": 9,
+        "zodiac": "Unknown",
+        "resultId": "A-ESTJ-Unknown-res_mo4j8m2y_58fjgf",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_fcde008a"
+      }
+    },
+    {
+      "shareCode": "res_mo4j8m2c_97dq4a",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:09:25.428Z",
+      "sessionId": "s_mo4j8h2c_rvp7uk",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q10": "B",
+          "Q11": "C",
+          "Q12": "C",
+          "Q13": "A",
+          "Q14": "A",
+          "Q15": "A",
+          "Q16": "A",
+          "Q17": "C",
+          "Q18": "B",
+          "Q19": "A",
+          "Q2": "A",
+          "Q20": "A",
+          "Q21": "A",
+          "Q22": "D",
+          "Q23": "D",
+          "Q24": "D",
+          "Q25": "A",
+          "Q26": "A",
+          "Q27": "A",
+          "Q28": "A",
+          "Q3": "A",
+          "Q4": "C",
+          "Q5": "D",
+          "Q6": "D",
+          "Q7": "A",
+          "Q8": "A",
+          "Q9": "B"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESTP",
+        "mbtiReport": {
+          "displayCode": "ESTP",
+          "subtitle": "人在现场、脑子也在现场，先把局面撑过去的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 4,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 4,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "T",
+              "strengthPercent": 4,
+              "summary": "你做决定靠“这对不对”而不是“这会让谁难过”。你不是没有感情，你只是把感情放在决策之后。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "P",
+              "strengthPercent": 4,
+              "summary": "你能忍受悬着。不是因为你不在乎，是因为你知道很多事本来就没有答案，强行收尾反而是另一种伤害。 在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。 你在这个维度上并不极端，两侧特质都有。",
+              "representativeChoice": "在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。",
+              "balancedNote": "你在这个维度上并不极端，两侧特质都有。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 1,
+            "moralityChoiceCount": 2
+          },
+          "skipCount": 0
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 0.5,
+            "scenarioScore": 0.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 52,
+            "percentRight": 48,
+            "strengthPercent": 4,
+            "strength": "balanced"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -0.5,
+            "scenarioScore": -0.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 48,
+            "percentRight": 52,
+            "strengthPercent": 4,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "T",
+            "rawScore": 0.5,
+            "scenarioScore": 0.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 52,
+            "percentRight": 48,
+            "strengthPercent": 4,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "P",
+            "displayLetter": "P",
+            "rawScore": -0.5,
+            "scenarioScore": -0.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 48,
+            "percentRight": 52,
+            "strengthPercent": 4,
+            "strength": "balanced"
+          }
+        },
+        "mbtiStability": 4,
+        "zodiac": "Unknown",
+        "resultId": "A-ESTP-Unknown-res_mo4j8m2c_97dq4a",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_db7af181"
+      }
+    },
+    {
+      "shareCode": "res_mo4j8m0w_hulpmu",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T16:09:25.376Z",
+      "sessionId": "s_mo4j8h2c_rvp7uk",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "Q1": "A",
+          "Q10": "A",
+          "Q11": "A",
+          "Q12": "A",
+          "Q13": "A",
+          "Q14": "A",
+          "Q15": "A",
+          "Q16": "A",
+          "Q17": "A",
+          "Q18": "A",
+          "Q19": "A",
+          "Q2": "A",
+          "Q20": "A",
+          "Q21": "A",
+          "Q22": "A",
+          "Q23": "A",
+          "Q24": "A",
+          "Q25": "A",
+          "Q26": "A",
+          "Q27": "A",
+          "Q28": "A",
+          "Q3": "A",
+          "Q4": "A",
+          "Q5": "A",
+          "Q6": "A",
+          "Q7": "A",
+          "Q8": "A",
+          "Q9": "A"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiReport": {
+          "displayCode": "ESTJ",
+          "subtitle": "哪怕来做娱乐测试，也想把流程走完整的人",
+          "narratives": [
+            {
+              "axis": "EI",
+              "label": "外向 / 内向",
+              "activeLetter": "E",
+              "strengthPercent": 84,
+              "summary": "你恢复能量的方式是和人在一起。孤独对你不是休息而是消耗。 在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。",
+              "representativeChoice": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。"
+            },
+            {
+              "axis": "NS",
+              "label": "直觉 / 实感",
+              "activeLetter": "S",
+              "strengthPercent": 76,
+              "summary": "你信任眼睛看到的、手摸到的、此刻在场的。这让你落地，也让你偶尔错过更大的图景。 在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。",
+              "representativeChoice": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。"
+            },
+            {
+              "axis": "TF",
+              "label": "思考 / 情感",
+              "activeLetter": "T",
+              "strengthPercent": 44,
+              "summary": "你做决定靠“这对不对”而不是“这会让谁难过”。你不是没有感情，你只是把感情放在决策之后。 在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。",
+              "representativeChoice": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。"
+            },
+            {
+              "axis": "JP",
+              "label": "判断 / 感知",
+              "activeLetter": "J",
+              "strengthPercent": 92,
+              "summary": "事情没收尾你会难受。你不是控制欲强，你只是需要“结束”才能睡觉。 在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。 这说明 你更想尽快收口、定性和处理完，悬着会持续消耗你。而且力度很大。",
+              "representativeChoice": "在「暧昧对象的语焉不详」里，你选了「直接问：「我们到底算什么，你给个答复」」。"
+            }
+          ],
+          "keyChoices": [
+            {
+              "questionId": "Q1",
+              "tag": "聚会羞辱后的夜晚",
+              "stem": "你刚结束一场让你很不舒服的聚会——有人当众开了关于你长相的玩笑，全桌在笑，你也笑了。回到家是晚上十一点半。你会……",
+              "choiceLetter": "A",
+              "choiceText": "立刻给最好的朋友打电话复盘这件事",
+              "side": "E",
+              "weight": 2,
+              "interpretation": "在「聚会羞辱后的夜晚」里，你选了「立刻给最好的朋友打电话复盘这件事」。 这说明 你更愿意把冲击放回人与人的连接里处理。而且力度很大。"
+            },
+            {
+              "questionId": "Q7",
+              "tag": "外卖员之死的新闻推送",
+              "stem": "新闻推送：一个 28 岁的外卖员送餐途中被车撞死，后续报道说他那天已经跑了 14 小时，系统显示他当时在抢一个超时 3 分钟的订单。评论区分成两派在吵。你看完的第一反应是……",
+              "choiceLetter": "A",
+              "choiceText": "天啊太惨了，他家里人怎么办",
+              "side": "S",
+              "weight": 2,
+              "interpretation": "在「外卖员之死的新闻推送」里，你选了「天啊太惨了，他家里人怎么办」。 这说明 你会先抓住眼前发生了什么，以及谁正在具体承受它。而且力度很大。"
+            },
+            {
+              "questionId": "Q13",
+              "tag": "被克扣的离职同事",
+              "stem": "你发现公司财务在系统里给一个刚离职的同事「漏算」了 8000 块提成，那个同事已经走了，大概率不会发现。财务是你朋友，她小声跟你说「这是领导的意思，说他走得不体面」。你会……",
+              "choiceLetter": "A",
+              "choiceText": "匿名告诉那个离职同事，让他去要",
+              "side": "F",
+              "weight": 2,
+              "interpretation": "在「被克扣的离职同事」里，你选了「匿名告诉那个离职同事，让他去要」。 这说明 你会先把人的处境放进判断里，不愿把关系成本假装看不见。而且力度很大。"
+            }
+          ],
+          "honesty": {
+            "coefficient": 0.7,
+            "moralityChoiceCount": 4,
+            "message": "你可能比测试显示的更有棱角一点，下次更诚实一些，结果会更准。"
+          },
+          "skipCount": 0
+        },
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "displayLetter": "E",
+            "rawScore": 10.5,
+            "scenarioScore": 10.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 92,
+            "percentRight": 8,
+            "strengthPercent": 84,
+            "strength": "strong"
+          },
+          "NS": {
+            "axis": "NS",
+            "leftLetter": "N",
+            "rightLetter": "S",
+            "typeLetter": "S",
+            "displayLetter": "S",
+            "rawScore": -9.5,
+            "scenarioScore": -9.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 12,
+            "percentRight": 88,
+            "strengthPercent": 76,
+            "strength": "strong"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "displayLetter": "T",
+            "rawScore": 5.5,
+            "scenarioScore": 5.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 72,
+            "percentRight": 28,
+            "strengthPercent": 44,
+            "strength": "clear"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "displayLetter": "J",
+            "rawScore": 11.5,
+            "scenarioScore": 11.5,
+            "maxAbsScore": 12.5,
+            "percentLeft": 96,
+            "percentRight": 4,
+            "strengthPercent": 92,
+            "strength": "strong"
+          }
+        },
+        "mbtiStability": 74,
+        "zodiac": "Unknown",
+        "resultId": "A-ESTJ-Unknown-res_mo4j8m0w_hulpmu",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_205111bb"
+      }
+    },
+    {
+      "shareCode": "res_mo4fvx5h_7q1qgf",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T14:35:34.421Z",
+      "sessionId": "s_mo4fvssb_bacx9y",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_v2_01": "4",
+          "mbti_v2_02": "4",
+          "mbti_v2_03": "4",
+          "mbti_v2_04": "4",
+          "mbti_v2_05": "4",
+          "mbti_v2_06": "4",
+          "mbti_v2_07": "a",
+          "mbti_v2_08": "b",
+          "mbti_v2_09": "4",
+          "mbti_v2_10": "4",
+          "mbti_v2_11": "4",
+          "mbti_v2_12": "4",
+          "mbti_v2_13": "4",
+          "mbti_v2_14": "4",
+          "mbti_v2_15": "a",
+          "mbti_v2_16": "b",
+          "mbti_v2_17": "4",
+          "mbti_v2_18": "4",
+          "mbti_v2_19": "4",
+          "mbti_v2_20": "4",
+          "mbti_v2_21": "4",
+          "mbti_v2_22": "4",
+          "mbti_v2_23": "a",
+          "mbti_v2_24": "b",
+          "mbti_v2_25": "4",
+          "mbti_v2_26": "4",
+          "mbti_v2_27": "4",
+          "mbti_v2_28": "4",
+          "mbti_v2_29": "4",
+          "mbti_v2_30": "4",
+          "mbti_v2_31": "a",
+          "mbti_v2_32": "b"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 22,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strength": "balanced"
+          },
+          "SN": {
+            "axis": "SN",
+            "leftLetter": "S",
+            "rightLetter": "N",
+            "typeLetter": "S",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 22,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strength": "balanced"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 22,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strength": "balanced"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "rawScore": 0,
+            "scenarioScore": 0,
+            "maxAbsScore": 22,
+            "percentLeft": 50,
+            "percentRight": 50,
+            "strength": "balanced"
+          }
+        },
+        "mbtiStability": 0,
+        "zodiac": "Unknown",
+        "resultId": "A-ESTJ-Unknown-res_mo4fvx5h_7q1qgf",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_4fe6ca1a"
+      }
+    },
+    {
+      "shareCode": "res_mo4fvx4p_5curoa",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-18T14:35:34.393Z",
+      "sessionId": "s_mo4fvssb_bacx9y",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_v2_01": "7",
+          "mbti_v2_02": "7",
+          "mbti_v2_03": "7",
+          "mbti_v2_04": "1",
+          "mbti_v2_05": "1",
+          "mbti_v2_06": "7",
+          "mbti_v2_07": "a",
+          "mbti_v2_08": "a",
+          "mbti_v2_09": "7",
+          "mbti_v2_10": "7",
+          "mbti_v2_11": "7",
+          "mbti_v2_12": "1",
+          "mbti_v2_13": "1",
+          "mbti_v2_14": "7",
+          "mbti_v2_15": "a",
+          "mbti_v2_16": "a",
+          "mbti_v2_17": "7",
+          "mbti_v2_18": "7",
+          "mbti_v2_19": "7",
+          "mbti_v2_20": "1",
+          "mbti_v2_21": "1",
+          "mbti_v2_22": "7",
+          "mbti_v2_23": "a",
+          "mbti_v2_24": "a",
+          "mbti_v2_25": "7",
+          "mbti_v2_26": "7",
+          "mbti_v2_27": "7",
+          "mbti_v2_28": "1",
+          "mbti_v2_29": "1",
+          "mbti_v2_30": "7",
+          "mbti_v2_31": "a",
+          "mbti_v2_32": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "mbtiAxisScores": {
+          "EI": {
+            "axis": "EI",
+            "leftLetter": "E",
+            "rightLetter": "I",
+            "typeLetter": "E",
+            "rawScore": 22,
+            "scenarioScore": 4,
+            "maxAbsScore": 22,
+            "percentLeft": 100,
+            "percentRight": 0,
+            "strength": "strong"
+          },
+          "SN": {
+            "axis": "SN",
+            "leftLetter": "S",
+            "rightLetter": "N",
+            "typeLetter": "S",
+            "rawScore": 22,
+            "scenarioScore": 4,
+            "maxAbsScore": 22,
+            "percentLeft": 100,
+            "percentRight": 0,
+            "strength": "strong"
+          },
+          "TF": {
+            "axis": "TF",
+            "leftLetter": "T",
+            "rightLetter": "F",
+            "typeLetter": "T",
+            "rawScore": 22,
+            "scenarioScore": 4,
+            "maxAbsScore": 22,
+            "percentLeft": 100,
+            "percentRight": 0,
+            "strength": "strong"
+          },
+          "JP": {
+            "axis": "JP",
+            "leftLetter": "J",
+            "rightLetter": "P",
+            "typeLetter": "J",
+            "rawScore": 22,
+            "scenarioScore": 4,
+            "maxAbsScore": 22,
+            "percentLeft": 100,
+            "percentRight": 0,
+            "strength": "strong"
+          }
+        },
+        "mbtiStability": 100,
+        "zodiac": "Unknown",
+        "resultId": "A-ESTJ-Unknown-res_mo4fvx4p_5curoa",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_2659cabe"
+      }
+    },
+    {
+      "shareCode": "res_mo4enean_jhcab8",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T14:00:57.119Z",
+      "sessionId": "s_mo4emex3_jiyuj9",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "b",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "b",
+          "mbti_14": "b",
+          "mbti_15": "b",
+          "mbti_16": "b",
+          "mbti_17": "b",
+          "mbti_18": "b",
+          "mbti_19": "b",
+          "mbti_20": "b",
+          "mbti_21": "b"
+        },
+        "birthTimeEstimated": true,
+        "birthPlaceId": "1796823"
+      },
+      "response": {
+        "mbtiCode": "ISFP",
+        "zodiac": "Aries",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "the-star",
+              "name": "星星",
+              "orientation": "upright",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "正位",
+              "headline": "现状 · 星星正位",
+              "interpretation": "你现在仍然保有愿景感，这也是你继续前行的重要能量来源。",
+              "keywords": [
+                "希望",
+                "愿景",
+                "修复"
+              ]
+            },
+            {
+              "key": "the-hanged-man",
+              "name": "倒吊人",
+              "orientation": "upright",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "正位",
+              "headline": "阻力 · 倒吊人正位",
+              "interpretation": "阻力在于你会把“再看看”说成审慎，但其实心里已经很累。",
+              "keywords": [
+                "暂停",
+                "换视角",
+                "延迟满足"
+              ]
+            },
+            {
+              "key": "the-moon",
+              "name": "月亮",
+              "orientation": "upright",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "正位",
+              "headline": "建议 · 月亮正位",
+              "interpretation": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。",
+              "keywords": [
+                "情绪迷雾",
+                "敏感",
+                "潜意识波动"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像星星正位，卡点主要落在倒吊人正位提示的主题上，下一步可优先参考月亮正位的建议。",
+          "guidance": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Aries",
+          "label": "白羊座",
+          "title": "白羊座个人解读",
+          "coreVibe": "你起步快，行动力强，容易带起节奏。",
+          "summary": "你起步快，行动力强，容易带起节奏。",
+          "strengths": [
+            "行动力强",
+            "有勇气",
+            "精力高"
+          ],
+          "blindSpots": [
+            "容易不耐烦",
+            "有透支风险"
+          ],
+          "relationStyle": "关系里需要直接和热烈，越拖越容易失去耐心。",
+          "workStyle": "工作氛围适合有启动权、能快速试错的环境。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "丙午",
+            "month": "壬辰",
+            "day": "己酉",
+            "hour": "庚午"
+          },
+          "dayMaster": "己",
+          "dayMasterLabel": "己承载型日主",
+          "dayMasterElement": "土",
+          "dominantElement": "火",
+          "weakestElement": "木",
+          "tenGodFocus": "印星倾向",
+          "summary": "你的日主像土，核心动力来自稳定承接、组织秩序和慢慢把事做实。 四柱以丙午年、壬辰月、己酉日、庚午时展开，当前五行更偏火，较弱的是木。命盘里“理解、保护和内在安全感”是反复出现的主题。",
+          "strengths": [
+            "托底能力",
+            "耐心",
+            "责任感"
+          ],
+          "blindSpots": [
+            "容易过度承担",
+            "对变化启动偏慢"
+          ],
+          "relationHint": "关系里需要理解与支持感，被真正听懂比被说服更重要。",
+          "workHint": "适合边界清晰、重长期关系和稳定交付的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Aries",
+          "moonSign": "Scorpio",
+          "risingSign": "Cancer",
+          "midheavenSign": "Aries",
+          "dominantHouses": [
+            "第9宫",
+            "第10宫"
+          ],
+          "dominantSigns": [
+            "Aries",
+            "Pisces"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Aries",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Scorpio",
+              "house": 5,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Pisces",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Taurus",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Pisces",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Cancer",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Aries",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Taurus",
+              "house": 11,
+              "retrograde": false
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Aries",
+              "house": 9,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Aquarius",
+              "house": 7,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Aries，月亮落在Scorpio，上升落在Cancer，MC 落在Aries。命盘重心偏向远景与扩张，说明你的注意力常被“人格驱动力来自远景、信念和持续拓宽边界。”这一类议题牵动。",
+          "coreDrive": "对情绪与氛围很敏感，容易先感知安全或不安全。 人格驱动力来自远景、信念和持续拓宽边界。",
+          "relationshipPattern": "关系里要么不进，要进就会想要足够深和足够真。 关系里需要共同成长和一起看到更大世界的感觉。",
+          "workStyle": "适合需要长期陪伴、情绪承接和稳定关系的团队。 工作环境适合教育、研究、跨界和国际化视角任务。",
+          "growthTip": "给远景配一张执行地图，理想才不会只停在天空里。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "ISFP × 白羊座 轻总结",
+          "personalityThread": "你能把感受转化成具体而有温度的行动。 同时，你起步快，行动力强，容易带起节奏。 八字里又反复强调印星倾向与土性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合需要长期陪伴、情绪承接和稳定关系的团队。 工作环境适合教育、研究、跨界和国际化视角任务。 适合边界清晰、重长期关系和稳定交付的工作环境。",
+          "relationshipThread": "关系里需要直接和热烈，越拖越容易失去耐心。 关系里需要理解与支持感，被真正听懂比被说服更重要。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+        },
+        "birthTimeEstimated": true,
+        "resultId": "B-ISFP-Aries-res_mo4enean_jhcab8",
+        "comboTitle": "ISFP × 白羊座 轻总结",
+        "fingerprint": "fp_0dd05a2c"
+      }
+    },
+    {
+      "shareCode": "res_mo4dvgcc_nupuau",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T13:39:13.404Z",
+      "sessionId": "s_mo4dtlnx_42jx35",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a"
+        },
+        "birthTimeEstimated": false,
+        "birthPlaceId": "8404324"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "tarotSpread": {
+          "version": 1,
+          "cards": [
+            {
+              "key": "the-star",
+              "name": "星星",
+              "orientation": "reversed",
+              "position": "current",
+              "positionLabel": "现状",
+              "orientationLabel": "逆位",
+              "headline": "现状 · 星星逆位",
+              "interpretation": "你想相信未来会变好，但眼下还没完全找回那份稳定信心。",
+              "keywords": [
+                "理想化",
+                "信心不足",
+                "等奇迹"
+              ]
+            },
+            {
+              "key": "judgement",
+              "name": "审判",
+              "orientation": "reversed",
+              "position": "challenge",
+              "positionLabel": "阻力",
+              "orientationLabel": "逆位",
+              "headline": "阻力 · 审判逆位",
+              "interpretation": "阻力在于你把反思做成了批判，结果越看越不敢动。",
+              "keywords": [
+                "迟疑",
+                "自我批判",
+                "不肯回应召唤"
+              ]
+            },
+            {
+              "key": "the-moon",
+              "name": "月亮",
+              "orientation": "upright",
+              "position": "guidance",
+              "positionLabel": "建议",
+              "orientationLabel": "正位",
+              "headline": "建议 · 月亮正位",
+              "interpretation": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。",
+              "keywords": [
+                "情绪迷雾",
+                "敏感",
+                "潜意识波动"
+              ]
+            }
+          ],
+          "summary": "你眼下的状态更像星星逆位，卡点主要落在审判逆位提示的主题上，下一步可优先参考月亮正位的建议。",
+          "guidance": "建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+        },
+        "zodiacSnapshot": {
+          "sign": "Capricorn",
+          "label": "摩羯座",
+          "title": "摩羯座个人解读",
+          "coreVibe": "你通过结构和持续投入来确保结果。",
+          "summary": "你通过结构和持续投入来确保结果。",
+          "strengths": [
+            "责任感",
+            "稳定性",
+            "标准感"
+          ],
+          "blindSpots": [
+            "容易给自己太大压力",
+            "容易过度工作"
+          ],
+          "relationStyle": "关系里更相信长期兑现，不太吃口头热情。",
+          "workStyle": "工作氛围适合责任清晰、目标明确、长期主义的组织。"
+        },
+        "baziSnapshot": {
+          "pillars": {
+            "year": "乙巳",
+            "month": "戊子",
+            "day": "丁丑",
+            "hour": "丙午"
+          },
+          "dayMaster": "丁",
+          "dayMasterLabel": "丁点燃型日主",
+          "dayMasterElement": "火",
+          "dominantElement": "火",
+          "weakestElement": "金",
+          "tenGodFocus": "比劫倾向",
+          "summary": "你的日主像火，核心动力来自表达、点亮气氛和快速形成影响。 四柱以乙巳年、戊子月、丁丑日、丙午时展开，当前五行更偏火，较弱的是金。命盘里“我自己怎么站稳”是反复出现的主题。",
+          "strengths": [
+            "感染力",
+            "行动带动",
+            "存在感"
+          ],
+          "blindSpots": [
+            "容易消耗过快",
+            "节奏一快就可能压过细节"
+          ],
+          "relationHint": "关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "workHint": "适合高反馈、高曝光、能快速看到回应的工作环境。"
+        },
+        "astroSnapshot": {
+          "houseSystem": "placidus",
+          "isFallback": false,
+          "sunSign": "Capricorn",
+          "moonSign": "Cancer",
+          "risingSign": "Aries",
+          "midheavenSign": "Capricorn",
+          "dominantHouses": [
+            "第10宫",
+            "第4宫"
+          ],
+          "dominantSigns": [
+            "Capricorn",
+            "Cancer"
+          ],
+          "planets": [
+            {
+              "key": "sun",
+              "label": "太阳",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "moon",
+              "label": "月亮",
+              "sign": "Cancer",
+              "house": 4,
+              "retrograde": false
+            },
+            {
+              "key": "mercury",
+              "label": "水星",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "venus",
+              "label": "金星",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "mars",
+              "label": "火星",
+              "sign": "Capricorn",
+              "house": 10,
+              "retrograde": false
+            },
+            {
+              "key": "jupiter",
+              "label": "木星",
+              "sign": "Cancer",
+              "house": 4,
+              "retrograde": true
+            },
+            {
+              "key": "saturn",
+              "label": "土星",
+              "sign": "Pisces",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "uranus",
+              "label": "天王星",
+              "sign": "Taurus",
+              "house": 2,
+              "retrograde": true
+            },
+            {
+              "key": "neptune",
+              "label": "海王星",
+              "sign": "Pisces",
+              "house": 12,
+              "retrograde": false
+            },
+            {
+              "key": "pluto",
+              "label": "冥王星",
+              "sign": "Aquarius",
+              "house": 11,
+              "retrograde": false
+            }
+          ],
+          "summary": "太阳落在Capricorn，月亮落在Cancer，上升落在Aries，MC 落在Capricorn。命盘重心偏向事业与位置，说明你的注意力常被“人格驱动力来自职业目标、社会角色和影响力位置。”这一类议题牵动。",
+          "coreDrive": "更愿意先行动再校正，气场直接，适合带起局面。 人格驱动力来自职业目标、社会角色和影响力位置。",
+          "relationshipPattern": "关系里最看重被理解和被照顾的感觉。 关系里会自然关注彼此是否都在认真承担角色。",
+          "workStyle": "适合需要启动感、冲劲和快速应变的职业环境。 工作环境适合目标明确、能看见成长台阶和责任位阶的组织。",
+          "growthTip": "把远大的目标拆成阶段里程碑，会比长期绷紧更稳。",
+          "note": ""
+        },
+        "lightSummary": {
+          "title": "ENTJ × 摩羯座 轻总结",
+          "personalityThread": "你擅长把目标拆成结构，并高效推进落地。 同时，你通过结构和持续投入来确保结果。 八字里又反复强调比劫倾向与火性动力，这几套语言都在指向“先建立自己的节奏，再把能量投到真正重要的事”。",
+          "workStyle": "适合需要启动感、冲劲和快速应变的职业环境。 工作环境适合目标明确、能看见成长台阶和责任位阶的组织。 适合高反馈、高曝光、能快速看到回应的工作环境。",
+          "relationshipThread": "关系里更相信长期兑现，不太吃口头热情。 关系里会很重视平等与自主，太强的控制感容易让你后退。",
+          "note": "跨体系参考只当线索看待。塔罗建议牌给你的提醒是：建议先分清哪些是事实，哪些只是当下情绪放大的猜测。"
+        },
+        "birthTimeEstimated": false,
+        "resultId": "B-ENTJ-Capricorn-res_mo4dvgcc_nupuau",
+        "comboTitle": "ENTJ × 摩羯座 轻总结",
+        "fingerprint": "fp_80772389"
+      }
+    },
+    {
+      "shareCode": "res_mo48zxve_85ch6f",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-18T11:22:44.666Z",
+      "sessionId": "s_mo3ogjnx_74uypp",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "astro_01": "a",
+          "astro_02": "c",
+          "astro_03": "a",
+          "astro_04": "a",
+          "bazi_01": "a",
+          "bazi_02": "b",
+          "bazi_03": "a",
+          "bazi_04": "a",
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "b",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "b",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "b",
+          "tarot_01": "a",
+          "tarot_02": "c",
+          "tarot_03": "c",
+          "tarot_04": "c",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "INTP",
+        "zodiac": "Aquarius",
+        "tarotKey": "tarot_hermit",
+        "baziKey": "bazi_wood",
+        "astroKey": "house_1",
+        "resultId": "B-INTP-Aquarius-res_mo48zxve_85ch6f",
+        "comboTitle": "先思后说",
+        "fingerprint": "fp_7d657aaf"
+      }
+    },
+    {
+      "shareCode": "res_mo3hqo5z_e56u7z",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T22:39:42.551Z",
+      "sessionId": "s_mo36ue1r_4lrqfa",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "astro_01": "b",
+          "astro_02": "a",
+          "astro_03": "b",
+          "astro_04": "a",
+          "bazi_01": "a",
+          "bazi_02": "a",
+          "bazi_03": "a",
+          "bazi_04": "a",
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "tarot_01": "a",
+          "tarot_02": "a",
+          "tarot_03": "a",
+          "tarot_04": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "tarotKey": "tarot_chariot",
+        "baziKey": "bazi_wood",
+        "astroKey": "house_10",
+        "resultId": "A-ENTJ-Aquarius-res_mo3hqo5z_e56u7z",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_e8250911"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5s2_neufl4",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.658Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "B-N/A-Capricorn-res_mo37h5s2_neufl4",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_52c24de3"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5rm_yd6lp6",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.642Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Sagittarius",
+        "resultId": "B-N/A-Sagittarius-res_mo37h5rm_yd6lp6",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_58480677"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5r5_p4bxis",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.625Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "B-N/A-Aries-res_mo37h5r5_p4bxis",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_f8d9e69b"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5qn_3uqoa7",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.607Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "B-N/A-Pisces-res_mo37h5qn_3uqoa7",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_7246e0b7"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5q5_iq2e47",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.589Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "B-N/A-Pisces-res_mo37h5q5_iq2e47",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_7916ef4b"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5pk_ymmgdd",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.568Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "B-N/A-Aquarius-res_mo37h5pk_ymmgdd",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_691f7b93"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5p1_dke47y",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.550Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "B-N/A-Aquarius-res_mo37h5p1_dke47y",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_fbc0f9f3"
+      }
+    },
+    {
+      "shareCode": "res_mo37h5ok_6br6zx",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:52:22.532Z",
+      "sessionId": "s_mo37h3zg_zbym1x",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "B-N/A-Capricorn-res_mo37h5ok_6br6zx",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_20b33d67"
+      }
+    },
+    {
+      "shareCode": "res_mo36nnwa_za3cr5",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:29:26.458Z",
+      "sessionId": "s_mo36mwe5_4yd38r",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "astro_01": "a",
+          "astro_02": "a",
+          "astro_03": "a",
+          "astro_04": "a",
+          "bazi_01": "a",
+          "bazi_02": "a",
+          "bazi_03": "a",
+          "bazi_04": "b",
+          "birth_time": "12:23",
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "tarot_01": "a",
+          "tarot_02": "a",
+          "tarot_03": "a",
+          "tarot_04": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-09-09"
+        },
+        "birthDate": "1999-09-09",
+        "birthTime": "12:23"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Virgo",
+        "tarotKey": "tarot_chariot",
+        "baziKey": "bazi_wood",
+        "astroKey": "house_1",
+        "resultId": "B-ENTJ-Virgo-res_mo36nnwa_za3cr5",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_bfa303b7"
+      }
+    },
+    {
+      "shareCode": "res_mo360d5y_xne418",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.462Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-22"
+        },
+        "birthDate": "2000-12-22"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo360d5y_xne418",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_ea79293a"
+      }
+    },
+    {
+      "shareCode": "res_mo360d5o_xx7prh",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.452Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-21"
+        },
+        "birthDate": "2000-12-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Sagittarius",
+        "resultId": "A-N/A-Sagittarius-res_mo360d5o_xx7prh",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_f00074ce"
+      }
+    },
+    {
+      "shareCode": "res_mo360d5e_l0tgop",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.442Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-21"
+        },
+        "birthDate": "2000-03-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "A-N/A-Aries-res_mo360d5e_l0tgop",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_9090c1f2"
+      }
+    },
+    {
+      "shareCode": "res_mo360d55_08miej",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.433Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-20"
+        },
+        "birthDate": "2000-03-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo360d55_08miej",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_09ff4f0e"
+      }
+    },
+    {
+      "shareCode": "res_mo360d4x_jbldb5",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.425Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-19"
+        },
+        "birthDate": "2000-02-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo360d4x_jbldb5",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_102ff9e2"
+      }
+    },
+    {
+      "shareCode": "res_mo360d4p_g2uhc3",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.417Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-18"
+        },
+        "birthDate": "2000-02-18"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo360d4p_g2uhc3",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_003a192a"
+      }
+    },
+    {
+      "shareCode": "res_mo360d4h_b4043q",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.409Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-20"
+        },
+        "birthDate": "2000-01-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo360d4h_b4043q",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_92da048a"
+      }
+    },
+    {
+      "shareCode": "res_mo360d48_54r8nl",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T17:11:19.400Z",
+      "sessionId": "s_mo360cob_1sz5nl",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-19"
+        },
+        "birthDate": "2000-01-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo360d48_54r8nl",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_b72ce43e"
+      }
+    },
+    {
+      "shareCode": "res_mo360d37_dwh8g3",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T17:11:19.363Z",
+      "sessionId": "s_mo360cnk_po49b3",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Unknown",
+        "resultId": "A-ENTJ-Unknown-res_mo360d37_dwh8g3",
+        "comboTitle": "默认混合型",
+        "fingerprint": "fp_53ec2c48"
+      }
+    },
+    {
+      "shareCode": "res_mo360cuf_9vwyfl",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T17:11:19.047Z",
+      "sessionId": "s_mo360cmp_tnkukm",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "astro_01": "a",
+          "astro_02": "a",
+          "astro_03": "a",
+          "astro_04": "a",
+          "bazi_01": "a",
+          "bazi_02": "a",
+          "bazi_03": "a",
+          "bazi_04": "a",
+          "birth_time": "09:30",
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "tarot_01": "a",
+          "tarot_02": "a",
+          "tarot_03": "a",
+          "tarot_04": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1990-02-01"
+        },
+        "birthDate": "1990-02-01",
+        "birthTime": "09:30"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "tarotKey": "tarot_chariot",
+        "baziKey": "bazi_wood",
+        "astroKey": "house_1",
+        "resultId": "B-ENTJ-Aquarius-res_mo360cuf_9vwyfl",
+        "comboTitle": "联结启动器",
+        "fingerprint": "fp_93a5ffec"
+      }
+    },
+    {
+      "shareCode": "res_mo35hkmb_o85t6g",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:56:42.659Z",
+      "sessionId": "s_mo35h1ac_m1uqmc",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "b",
+          "mbti_05": "a",
+          "mbti_06": "b",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "a",
+          "mbti_14": "b",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "b",
+          "mbti_18": "a",
+          "mbti_19": "b",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-02-23"
+        },
+        "birthDate": "1999-02-23"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Pisces",
+        "resultId": "B-ENTJ-Pisces-res_mo35hkmb_o85t6g",
+        "comboTitle": "通用融合型",
+        "fingerprint": "fp_38daac20"
+      }
+    },
+    {
+      "shareCode": "res_mo34vkud_8ygxn6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:39:36.517Z",
+      "sessionId": "s_mo34urwg_u9nosz",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "b",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-02-03"
+        },
+        "birthDate": "1999-02-03"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "B-ENTJ-Aquarius-res_mo34vkud_8ygxn6",
+        "comboTitle": "Network Starter",
+        "fingerprint": "fp_cdb78ae8"
+      }
+    },
+    {
+      "shareCode": "res_mo34q0rr_a8fe68",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:35:17.223Z",
+      "sessionId": "s_mo34q0qg_qen96x",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-21"
+        },
+        "birthDate": "2000-03-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "A-N/A-Aries-res_mo34q0rr_a8fe68",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_26bd941a"
+      }
+    },
+    {
+      "shareCode": "res_mo34q0ro_76vqgb",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:35:17.220Z",
+      "sessionId": "s_mo34q0qg_qen96x",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-20"
+        },
+        "birthDate": "2000-03-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo34q0ro_76vqgb",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_4a9bc21e"
+      }
+    },
+    {
+      "shareCode": "res_mo34hsul_jdyyzm",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:53.709Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "invalid",
+          "mbti_02": "invalid",
+          "mbti_03": "invalid",
+          "mbti_04": "invalid",
+          "mbti_05": "invalid",
+          "mbti_06": "invalid",
+          "mbti_07": "invalid",
+          "mbti_08": "invalid",
+          "mbti_09": "invalid",
+          "mbti_10": "invalid",
+          "mbti_11": "invalid",
+          "mbti_12": "invalid",
+          "mbti_13": "invalid",
+          "mbti_14": "invalid",
+          "mbti_15": "invalid",
+          "mbti_16": "invalid",
+          "mbti_17": "invalid",
+          "mbti_18": "invalid",
+          "mbti_19": "invalid",
+          "mbti_20": "invalid",
+          "mbti_21": "invalid",
+          "zodiac_01": "invalid",
+          "zodiac_02": "invalid",
+          "zodiac_03": "invalid",
+          "zodiac_04": "invalid",
+          "zodiac_date": "1990-01-01"
+        },
+        "birthDate": "1990-01-01"
+      },
+      "response": {
+        "mbtiCode": "ESTJ",
+        "zodiac": "Capricorn",
+        "resultId": "A-ESTJ-Capricorn-res_mo34hsul_jdyyzm",
+        "comboTitle": "Action + Stability Pattern",
+        "fingerprint": "fp_100db320"
+      }
+    },
+    {
+      "shareCode": "res_mo34h9dk_yg7m63",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:28.472Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1990-02-01"
+        },
+        "birthDate": "1990-02-01"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "A-ENTJ-Aquarius-res_mo34h9dk_yg7m63",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_61736fac"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw3e_41h151",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:28:11.258Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-21"
+        },
+        "birthDate": "2000-03-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "B-N/A-Aries-res_mo34gw3e_41h151",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_90425a43"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw3b_wc2gva",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:28:11.255Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-03-20"
+        },
+        "birthDate": "2000-03-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "B-N/A-Pisces-res_mo34gw3b_wc2gva",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_b2e4e6c7"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw37_ikb22k",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:28:11.251Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-22"
+        },
+        "birthDate": "2000-12-22"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "B-N/A-Capricorn-res_mo34gw37_ikb22k",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_bea2931b"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw2z_yufhlt",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:28:11.243Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-21"
+        },
+        "birthDate": "2000-12-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Sagittarius",
+        "resultId": "B-N/A-Sagittarius-res_mo34gw2z_yufhlt",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_4f863287"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw2v_igjcvn",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:28:11.239Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-19"
+        },
+        "birthDate": "2000-02-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "B-N/A-Pisces-res_mo34gw2v_igjcvn",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_cd0bcfb3"
+      }
+    },
+    {
+      "shareCode": "res_mo34gw27_obuj1r",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:28:11.215Z",
+      "sessionId": "s_mo34gw1d_yxa67k",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1990-02-01"
+        },
+        "birthDate": "1990-02-01"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "B-ENTJ-Aquarius-res_mo34gw27_obuj1r",
+        "comboTitle": "Network Starter",
+        "fingerprint": "fp_1ec015d9"
+      }
+    },
+    {
+      "shareCode": "res_mo34f5st_7gbvj2",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:26:50.525Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-20"
+        },
+        "birthDate": "1999-01-20"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "A-ENTJ-Aquarius-res_mo34f5st_7gbvj2",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_d9a455d4"
+      }
+    },
+    {
+      "shareCode": "res_mo34d4g0_nepkr5",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:25:15.456Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-19"
+        },
+        "birthDate": "1999-01-19"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "A-ENTJ-Capricorn-res_mo34d4g0_nepkr5",
+        "comboTitle": "Action + Stability Pattern",
+        "fingerprint": "fp_2392e4d4"
+      }
+    },
+    {
+      "shareCode": "res_mo34ctrm_q7ns8t",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:25:01.618Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1998-08-15"
+        },
+        "birthDate": "1998-08-15"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Leo",
+        "resultId": "A-ENTJ-Leo-res_mo34ctrm_q7ns8t",
+        "comboTitle": "High-energy Fire Link",
+        "fingerprint": "fp_a9a31b50"
+      }
+    },
+    {
+      "shareCode": "res_mo34cqts_y7ny8r",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:24:57.808Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1998-08-15"
+        },
+        "birthDate": "1999-02-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo34cqts_y7ny8r",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_413c2c7b"
+      }
+    },
+    {
+      "shareCode": "res_mo34cqtj_3101ez",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:24:57.799Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1998-08-15"
+        },
+        "birthDate": "1999-02-18"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo34cqtj_3101ez",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_63798320"
+      }
+    },
+    {
+      "shareCode": "res_mo34cqta_pf6j25",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:24:57.790Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1998-08-15"
+        },
+        "birthDate": "1999-01-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo34cqta_pf6j25",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_d9efbb30"
+      }
+    },
+    {
+      "shareCode": "res_mo34cqt0_estr9j",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:24:57.780Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1998-08-15"
+        },
+        "birthDate": "1999-01-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo34cqt0_estr9j",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_255c2f70"
+      }
+    },
+    {
+      "shareCode": "res_mo34bjv4_f1bbuu",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:24:02.128Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1990-06-15"
+        },
+        "birthDate": "1990-06-15"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Gemini",
+        "resultId": "A-ENTJ-Gemini-res_mo34bjv4_f1bbuu",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_60b4a4f4"
+      }
+    },
+    {
+      "shareCode": "res_mo3495fn_azo07r",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:22:10.115Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1990-03-21"
+        },
+        "birthDate": "1990-03-21"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aries",
+        "resultId": "A-ENTJ-Aries-res_mo3495fn_azo07r",
+        "comboTitle": "High-energy Fire Link",
+        "fingerprint": "fp_40f601a8"
+      }
+    },
+    {
+      "shareCode": "res_mo348im3_kb31ne",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:21:40.539Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a"
+        },
+        "birthDate": "1999-05-05"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Unknown",
+        "resultId": "A-ENTJ-Unknown-res_mo348im3_kb31ne",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_bbcabf9c"
+      }
+    },
+    {
+      "shareCode": "res_mo348ilx_1hiqs4",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:21:40.533Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-19"
+        },
+        "birthDate": "1999-02-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo348ilx_1hiqs4",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_dd54c77d"
+      }
+    },
+    {
+      "shareCode": "res_mo348ilq_ll0suy",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:21:40.526Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-19"
+        },
+        "birthDate": "1999-02-18"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo348ilq_ll0suy",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_83d7b7d2"
+      }
+    },
+    {
+      "shareCode": "res_mo348ilj_6gr7vi",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:21:40.519Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-19"
+        },
+        "birthDate": "1999-01-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo348ilj_6gr7vi",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_36104182"
+      }
+    },
+    {
+      "shareCode": "res_mo348ila_wdmi95",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:21:40.510Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-01-19"
+        },
+        "birthDate": "1999-01-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo348ila_wdmi95",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_164a4b4e"
+      }
+    },
+    {
+      "shareCode": "res_mo345al8_kcfwnl",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:19:10.172Z",
+      "sessionId": "s_mo345al3_frje04",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-18"
+        },
+        "birthDate": "2000-02-18"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "B-N/A-Aquarius-res_mo345al8_kcfwnl",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_2eec658b"
+      }
+    },
+    {
+      "shareCode": "res_mo342xag_tte5iy",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.624Z",
+      "sessionId": "s_mo342xa9_s9i2eu",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-19"
+        },
+        "birthDate": "2000-02-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Pisces",
+        "resultId": "A-N/A-Pisces-res_mo342xag_tte5iy",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_6424da4a"
+      }
+    },
+    {
+      "shareCode": "res_mo342xa2_rc0dho",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:17:19.610Z",
+      "sessionId": "s_mo342x9v_w2hvar",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-02-18"
+        },
+        "birthDate": "2000-02-18"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo342xa2_rc0dho",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_c6057022"
+      }
+    },
+    {
+      "shareCode": "res_mo342q9g_asor1o",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:17:10.516Z",
+      "sessionId": "s_mo342pql_qzaewl",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "b",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "b",
+          "mbti_14": "b",
+          "mbti_15": "b",
+          "mbti_16": "b",
+          "mbti_17": "b",
+          "mbti_18": "b",
+          "mbti_19": "b",
+          "mbti_20": "b",
+          "mbti_21": "b"
+        }
+      },
+      "response": {
+        "mbtiCode": "ISFP",
+        "zodiac": "Unknown",
+        "resultId": "B-ISFP-Unknown-res_mo342q9g_asor1o",
+        "comboTitle": "Quiet Anchor",
+        "fingerprint": "fp_eca04912"
+      }
+    },
+    {
+      "shareCode": "res_mo342q8r_0l6qpt",
+      "testSlug": "quick-mbti",
+      "createdAt": "2026-04-17T16:17:10.491Z",
+      "sessionId": "s_mo342pql_qzaewl",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a"
+        }
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Unknown",
+        "resultId": "B-ENTJ-Unknown-res_mo342q8r_0l6qpt",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_7915d2c9"
+      }
+    },
+    {
+      "shareCode": "res_mo33ygj1_wc2fs8",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:13:51.277Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-22"
+        },
+        "birthDate": "2024-12-22"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo33ygj1_wc2fs8",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_6ee18762"
+      }
+    },
+    {
+      "shareCode": "res_mo33ygie_540wii",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:13:51.254Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-04-19"
+        },
+        "birthDate": "2024-04-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "A-N/A-Aries-res_mo33ygie_540wii",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_5aa72ce2"
+      }
+    },
+    {
+      "shareCode": "res_mo33yghs_x3bv0n",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:13:51.232Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-04-20"
+        },
+        "birthDate": "2024-04-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Taurus",
+        "resultId": "A-N/A-Taurus-res_mo33yghs_x3bv0n",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_7fa0bc36"
+      }
+    },
+    {
+      "shareCode": "res_mo33ygh4_c4xvoq",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:13:51.208Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-03-21"
+        },
+        "birthDate": "2024-03-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aries",
+        "resultId": "A-N/A-Aries-res_mo33ygh4_c4xvoq",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_8dda8c0a"
+      }
+    },
+    {
+      "shareCode": "res_mo33yg30_4thidc",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:13:50.700Z",
+      "sessionId": "s_mo33yfyt_e30hn5",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1999-12-31"
+        },
+        "birthDate": "1999-12-31"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "B-ENTJ-Capricorn-res_mo33yg30_4thidc",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_a821a07d"
+      }
+    },
+    {
+      "shareCode": "res_mo33wyxr_et8hz6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:12:41.823Z",
+      "sessionId": "s_mo33wyux_fl8bm9",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-01"
+        },
+        "birthDate": "2000-01-01"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "B-ENTJ-Capricorn-res_mo33wyxr_et8hz6",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_d6ac8675"
+      }
+    },
+    {
+      "shareCode": "res_mo33pzfy_18podb",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:15.886Z",
+      "sessionId": "s_mo33pzfj_lkr21d",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1993-07-12"
+        },
+        "birthDate": "1993-07-12"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Cancer",
+        "resultId": "B-ENTJ-Cancer-res_mo33pzfy_18podb",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_21fb4e31"
+      }
+    },
+    {
+      "shareCode": "res_mo33ptgt_o5jvbr",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.141Z",
+      "sessionId": "s_mo33ptgo_8k19eg",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-20"
+        },
+        "birthDate": "2000-01-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "B-N/A-Aquarius-res_mo33ptgt_o5jvbr",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_9a7e502b"
+      }
+    },
+    {
+      "shareCode": "res_mo33ptfu_dyz5r3",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:08.106Z",
+      "sessionId": "s_mo33ptfp_8hbsqx",
+      "abVariant": "B",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-19"
+        },
+        "birthDate": "2000-01-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "B-N/A-Capricorn-res_mo33ptfu_dyz5r3",
+        "comboTitle": "General Blend",
+        "fingerprint": "fp_edde3af7"
+      }
+    },
+    {
+      "shareCode": "res_mo33pt9l_khwpk9",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:07:07.881Z",
+      "sessionId": "s_mo33pt95_nndpt6",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "1993-07-12"
+        },
+        "birthDate": "1993-07-12"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Cancer",
+        "resultId": "A-ENTJ-Cancer-res_mo33pt9l_khwpk9",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_64b03b04"
+      }
+    },
+    {
+      "shareCode": "res_mo33ppm5_rft643",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.149Z",
+      "sessionId": "s_mo33ppm0_jgwd2v",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-20"
+        },
+        "birthDate": "2000-01-20"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Aquarius",
+        "resultId": "A-N/A-Aquarius-res_mo33ppm5_rft643",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_3198edc2"
+      }
+    },
+    {
+      "shareCode": "res_mo33pplv_fr9j3f",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.139Z",
+      "sessionId": "s_mo33pplr_s7mr8o",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-01-19"
+        },
+        "birthDate": "2000-01-19"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo33pplv_fr9j3f",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_8596a94e"
+      }
+    },
+    {
+      "shareCode": "res_mo33ppll_4lvl7p",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.129Z",
+      "sessionId": "s_mo33pplf_4t14gb",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-22"
+        },
+        "birthDate": "2000-12-22"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Capricorn",
+        "resultId": "A-N/A-Capricorn-res_mo33ppll_4lvl7p",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_56596e72"
+      }
+    },
+    {
+      "shareCode": "res_mo33ppl8_azsuvd",
+      "testSlug": "quick-zodiac",
+      "createdAt": "2026-04-17T16:07:03.116Z",
+      "sessionId": "s_mo33ppl1_2quc4t",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2000-12-21"
+        },
+        "birthDate": "2000-12-21"
+      },
+      "response": {
+        "mbtiCode": "N/A",
+        "zodiac": "Sagittarius",
+        "resultId": "A-N/A-Sagittarius-res_mo33ppl8_azsuvd",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_e73ea0de"
+      }
+    },
+    {
+      "shareCode": "res_mo33o3kf_u9otys",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:05:47.919Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "b",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "b",
+          "mbti_14": "b",
+          "mbti_15": "b",
+          "mbti_16": "b",
+          "mbti_17": "b",
+          "mbti_18": "b",
+          "mbti_19": "b",
+          "mbti_20": "b",
+          "mbti_21": "b",
+          "zodiac_01": "b",
+          "zodiac_02": "b",
+          "zodiac_03": "b",
+          "zodiac_04": "b",
+          "zodiac_date": "2025-01-19"
+        },
+        "birthDate": "2025-01-19"
+      },
+      "response": {
+        "mbtiCode": "ISFP",
+        "zodiac": "Capricorn",
+        "resultId": "A-ISFP-Capricorn-res_mo33o3kf_u9otys",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_694ac1b1"
+      }
+    },
+    {
+      "shareCode": "res_mo33o3jz_7362q6",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:05:47.903Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "b",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "b",
+          "mbti_14": "b",
+          "mbti_15": "b",
+          "mbti_16": "b",
+          "mbti_17": "b",
+          "mbti_18": "b",
+          "mbti_19": "b",
+          "mbti_20": "b",
+          "mbti_21": "b",
+          "zodiac_01": "b",
+          "zodiac_02": "b",
+          "zodiac_03": "b",
+          "zodiac_04": "b",
+          "zodiac_date": "2025-01-20"
+        },
+        "birthDate": "2025-01-20"
+      },
+      "response": {
+        "mbtiCode": "ISFP",
+        "zodiac": "Aquarius",
+        "resultId": "A-ISFP-Aquarius-res_mo33o3jz_7362q6",
+        "comboTitle": "Analyst in Dialogue",
+        "fingerprint": "fp_f88132c1"
+      }
+    },
+    {
+      "shareCode": "res_mo33o3jn_a729ow",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:05:47.891Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-22"
+        },
+        "birthDate": "2024-12-22"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "A-ENTJ-Capricorn-res_mo33o3jn_a729ow",
+        "comboTitle": "Action + Stability Pattern",
+        "fingerprint": "fp_f6bbc030"
+      }
+    },
+    {
+      "shareCode": "res_mo33mbr7_c64n1r",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:25.219Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-21"
+        },
+        "birthDate": "2025-01-20"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "A-ENTJ-Aquarius-res_mo33mbr7_c64n1r",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_8627a42c"
+      }
+    },
+    {
+      "shareCode": "res_mo33mbr0_0pkw6e",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:25.212Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-21"
+        },
+        "birthDate": "2025-01-19"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "A-ENTJ-Capricorn-res_mo33mbr0_0pkw6e",
+        "comboTitle": "Action + Stability Pattern",
+        "fingerprint": "fp_7fcb8e3c"
+      }
+    },
+    {
+      "shareCode": "res_mo33mbqs_b15xz2",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:25.204Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-21"
+        },
+        "birthDate": "2024-12-22"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Capricorn",
+        "resultId": "A-ENTJ-Capricorn-res_mo33mbqs_b15xz2",
+        "comboTitle": "Action + Stability Pattern",
+        "fingerprint": "fp_02b74e7b"
+      }
+    },
+    {
+      "shareCode": "res_mo33mbqh_n9m2vn",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:25.193Z",
+      "sessionId": "anonymous",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2024-12-21"
+        },
+        "birthDate": "2024-12-21"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Sagittarius",
+        "resultId": "A-ENTJ-Sagittarius-res_mo33mbqh_n9m2vn",
+        "comboTitle": "High-energy Fire Link",
+        "fingerprint": "fp_f098b8c0"
+      }
+    },
+    {
+      "shareCode": "res_mo33mall_shxmat",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:23.721Z",
+      "sessionId": "s_mo33make_dzj80i",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "b",
+          "mbti_02": "b",
+          "mbti_03": "b",
+          "mbti_04": "b",
+          "mbti_05": "b",
+          "mbti_06": "b",
+          "mbti_07": "b",
+          "mbti_08": "b",
+          "mbti_09": "b",
+          "mbti_10": "b",
+          "mbti_11": "b",
+          "mbti_12": "b",
+          "mbti_13": "b",
+          "mbti_14": "b",
+          "mbti_15": "b",
+          "mbti_16": "b",
+          "mbti_17": "b",
+          "mbti_18": "b",
+          "mbti_19": "b",
+          "mbti_20": "b",
+          "mbti_21": "b",
+          "zodiac_01": "b",
+          "zodiac_02": "b",
+          "zodiac_03": "b",
+          "zodiac_04": "b",
+          "zodiac_date": "2024-12-31"
+        },
+        "birthDate": "2024-12-31"
+      },
+      "response": {
+        "mbtiCode": "ISFP",
+        "zodiac": "Capricorn",
+        "resultId": "A-ISFP-Capricorn-res_mo33mall_shxmat",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_2ac4d129"
+      }
+    },
+    {
+      "shareCode": "res_mo33m9b2_2404qm",
+      "testSlug": "quick-star-mbti",
+      "createdAt": "2026-04-17T16:04:22.046Z",
+      "sessionId": "s_mo33m99i_qr8h3d",
+      "abVariant": "A",
+      "input": {
+        "answers": {
+          "mbti_01": "a",
+          "mbti_02": "a",
+          "mbti_03": "a",
+          "mbti_04": "a",
+          "mbti_05": "a",
+          "mbti_06": "a",
+          "mbti_07": "a",
+          "mbti_08": "a",
+          "mbti_09": "a",
+          "mbti_10": "a",
+          "mbti_11": "a",
+          "mbti_12": "a",
+          "mbti_13": "a",
+          "mbti_14": "a",
+          "mbti_15": "a",
+          "mbti_16": "a",
+          "mbti_17": "a",
+          "mbti_18": "a",
+          "mbti_19": "a",
+          "mbti_20": "a",
+          "mbti_21": "a",
+          "zodiac_01": "a",
+          "zodiac_02": "a",
+          "zodiac_03": "a",
+          "zodiac_04": "a",
+          "zodiac_date": "2025-01-20"
+        },
+        "birthDate": "2025-01-20"
+      },
+      "response": {
+        "mbtiCode": "ENTJ",
+        "zodiac": "Aquarius",
+        "resultId": "A-ENTJ-Aquarius-res_mo33m9b2_2404qm",
+        "comboTitle": "Default Mix",
+        "fingerprint": "fp_b5ffdbc0"
+      }
+    }
+  ]
+}

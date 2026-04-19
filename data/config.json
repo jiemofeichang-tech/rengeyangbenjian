@@ -1,0 +1,2659 @@
+{
+  "version": 3,
+  "disclaimer": "测测玩玩就好，人生还是自己说了算。",
+  "tests": [
+    {
+      "id": "quick-star-mbti",
+      "slug": "quick-star-mbti",
+      "name": "五体系分段探索",
+      "description": "??? MBTI??????????????????????????????????????????",
+      "version": "4.0.0",
+      "tags": [
+        "mbti",
+        "zodiac",
+        "tarot",
+        "bazi",
+        "astro",
+        "popular"
+      ],
+      "questionIds": [
+        "mbti_v2_01",
+        "mbti_v2_02",
+        "mbti_v2_03",
+        "mbti_v2_04",
+        "mbti_v2_05",
+        "mbti_v2_06",
+        "mbti_v2_07",
+        "mbti_v2_08",
+        "mbti_v2_09",
+        "mbti_v2_10",
+        "mbti_v2_11",
+        "mbti_v2_12",
+        "mbti_v2_13",
+        "mbti_v2_14",
+        "mbti_v2_15",
+        "mbti_v2_16",
+        "mbti_v2_17",
+        "mbti_v2_18",
+        "mbti_v2_19",
+        "mbti_v2_20",
+        "mbti_v2_21",
+        "mbti_v2_22",
+        "mbti_v2_23",
+        "mbti_v2_24",
+        "mbti_v2_25",
+        "mbti_v2_26",
+        "mbti_v2_27",
+        "mbti_v2_28",
+        "mbti_v2_29",
+        "mbti_v2_30",
+        "mbti_v2_31",
+        "mbti_v2_32",
+        "zodiac_date",
+        "birth_time",
+        "birth_place"
+      ],
+      "defaultABVariant": "A",
+      "estimateMinutes": 9,
+      "active": true
+    },
+    {
+      "id": "quick-mbti",
+      "slug": "quick-mbti",
+      "name": "MBTI????",
+      "description": "32 ???????????????????????",
+      "version": "2.0.0",
+      "tags": [
+        "mbti"
+      ],
+      "questionIds": [
+        "mbti_v2_01",
+        "mbti_v2_02",
+        "mbti_v2_03",
+        "mbti_v2_04",
+        "mbti_v2_05",
+        "mbti_v2_06",
+        "mbti_v2_07",
+        "mbti_v2_08",
+        "mbti_v2_09",
+        "mbti_v2_10",
+        "mbti_v2_11",
+        "mbti_v2_12",
+        "mbti_v2_13",
+        "mbti_v2_14",
+        "mbti_v2_15",
+        "mbti_v2_16",
+        "mbti_v2_17",
+        "mbti_v2_18",
+        "mbti_v2_19",
+        "mbti_v2_20",
+        "mbti_v2_21",
+        "mbti_v2_22",
+        "mbti_v2_23",
+        "mbti_v2_24",
+        "mbti_v2_25",
+        "mbti_v2_26",
+        "mbti_v2_27",
+        "mbti_v2_28",
+        "mbti_v2_29",
+        "mbti_v2_30",
+        "mbti_v2_31",
+        "mbti_v2_32"
+      ],
+      "defaultABVariant": "A",
+      "estimateMinutes": 6,
+      "active": true
+    },
+    {
+      "id": "quick-zodiac",
+      "slug": "quick-zodiac",
+      "name": "星座速测",
+      "description": "出生日期加 4 道场景题，快速补充你的气质偏好与情绪氛围。",
+      "version": "1.0.0",
+      "tags": [
+        "zodiac"
+      ],
+      "questionIds": [
+        "zodiac_date",
+        "zodiac_01",
+        "zodiac_02",
+        "zodiac_03",
+        "zodiac_04"
+      ],
+      "defaultABVariant": "A",
+      "estimateMinutes": 1,
+      "active": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "mbti_01",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "空闲的夜晚里，你更倾向于：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "和朋友见面聊天",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "待在家里恢复状态",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_02",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你更容易记住：",
+      "active": true,
+      "dimension": "SN",
+      "options": [
+        {
+          "id": "a",
+          "label": "亲身经历过的具体细节",
+          "weight": {
+            "SN": -2
+          }
+        },
+        {
+          "id": "b",
+          "label": "事情背后的可能含义",
+          "weight": {
+            "SN": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_03",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "做决定时，你通常先看：",
+      "active": true,
+      "dimension": "TF",
+      "options": [
+        {
+          "id": "a",
+          "label": "逻辑是否合理一致",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "他人的情绪感受",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_04",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "截止日期来临前，你通常会：",
+      "active": true,
+      "dimension": "JP",
+      "options": [
+        {
+          "id": "a",
+          "label": "先做好清晰计划",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "一边推进一边调整",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_05",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "在对话里，你通常会：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "主动打开并延续话题",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "先听别人怎么说",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_06",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你更喜欢这样的故事：",
+      "active": true,
+      "dimension": "SN",
+      "options": [
+        {
+          "id": "a",
+          "label": "精确、可验证",
+          "weight": {
+            "SN": -2
+          }
+        },
+        {
+          "id": "b",
+          "label": "开放、有方向感",
+          "weight": {
+            "SN": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_07",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "别人做错事时，你第一反应是：",
+      "active": true,
+      "dimension": "TF",
+      "options": [
+        {
+          "id": "a",
+          "label": "哪些地方应该纠正",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "对方现在心情如何",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_08",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你的做事风格更像：",
+      "active": true,
+      "dimension": "JP",
+      "options": [
+        {
+          "id": "a",
+          "label": "列清单、按节奏推进",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "边做边探索",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_09",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "社交活动结束后，你通常会：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "还想继续找人聊天",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "安静下来重新充电",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_10",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "回顾一件事时，你更关注：",
+      "active": true,
+      "dimension": "SN",
+      "options": [
+        {
+          "id": "a",
+          "label": "事情到底是怎么发生的",
+          "weight": {
+            "SN": -2
+          }
+        },
+        {
+          "id": "b",
+          "label": "它意味着什么",
+          "weight": {
+            "SN": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_11",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "计划变动时，你会：",
+      "active": true,
+      "dimension": "TF",
+      "options": [
+        {
+          "id": "a",
+          "label": "客观调整安排",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "先稳住团队情绪",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_12",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "在截止压力下，你更看重：",
+      "active": true,
+      "dimension": "JP",
+      "options": [
+        {
+          "id": "a",
+          "label": "清晰的里程碑",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "灵活的执行空间",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_13",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你的表达方式通常是：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "比较外放，愿意直接分享感受",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "先想清楚再表达",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_14",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你更相信：",
+      "active": true,
+      "dimension": "SN",
+      "options": [
+        {
+          "id": "a",
+          "label": "可观察的事实",
+          "weight": {
+            "SN": -2
+          }
+        },
+        {
+          "id": "b",
+          "label": "整体趋势与模式",
+          "weight": {
+            "SN": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_15",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "在争论里，你更偏向：",
+      "active": true,
+      "dimension": "TF",
+      "options": [
+        {
+          "id": "a",
+          "label": "准确性和一致性",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "关系氛围优先",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_16",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "在项目交付时，你更倾向于：",
+      "active": true,
+      "dimension": "JP",
+      "options": [
+        {
+          "id": "a",
+          "label": "提前铺好执行路径",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "后期根据情况灵活应变",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_17",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你的能量更多来自：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "与人互动",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "独处时间",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_18",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你更感兴趣的是：",
+      "active": true,
+      "dimension": "SN",
+      "options": [
+        {
+          "id": "a",
+          "label": "已被验证的细节",
+          "weight": {
+            "SN": -2
+          }
+        },
+        {
+          "id": "b",
+          "label": "可能出现的新机会",
+          "weight": {
+            "SN": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_19",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "在有冲突的讨论中，你通常会：",
+      "active": true,
+      "dimension": "TF",
+      "options": [
+        {
+          "id": "a",
+          "label": "直接摆出证据",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "先照顾现场情绪",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_20",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "你希望工作目标：",
+      "active": true,
+      "dimension": "JP",
+      "options": [
+        {
+          "id": "a",
+          "label": "定义清晰、容易检验",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "可以持续调整",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_21",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "别人通常觉得你：",
+      "active": true,
+      "dimension": "EI",
+      "options": [
+        {
+          "id": "a",
+          "label": "外向开放、表达直接",
+          "weight": {
+            "EI": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "冷静克制、比较内敛",
+          "weight": {
+            "EI": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "zodiac_date",
+      "section": "birth",
+      "type": "date",
+      "text": "出生日期（YYYY-MM-DD）",
+      "active": true
+    },
+    {
+      "id": "zodiac_01",
+      "section": "zodiac",
+      "type": "mcq",
+      "text": "当计划突然被调整时，你更可能：",
+      "active": true,
+      "dimension": "SOCIAL",
+      "options": [
+        {
+          "id": "a",
+          "label": "帮大家重新对齐方向",
+          "weight": {
+            "SOCIAL": 1,
+            "JP": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "坚持原本目标不要偏移",
+          "weight": {
+            "SOCIAL": -1,
+            "JP": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "zodiac_02",
+      "section": "zodiac",
+      "type": "mcq",
+      "text": "你更喜欢聊：",
+      "active": true,
+      "dimension": "STYLE",
+      "options": [
+        {
+          "id": "a",
+          "label": "情绪和背景",
+          "weight": {
+            "STYLE": 1,
+            "TF": -1
+          }
+        },
+        {
+          "id": "b",
+          "label": "结构和结果",
+          "weight": {
+            "STYLE": -1,
+            "TF": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "zodiac_03",
+      "section": "zodiac",
+      "type": "mcq",
+      "text": "在新的关系里，你最先在意：",
+      "active": true,
+      "dimension": "RELATION",
+      "options": [
+        {
+          "id": "a",
+          "label": "连结感和氛围",
+          "weight": {
+            "RELATION": 1,
+            "EI": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "价值观和稳定性",
+          "weight": {
+            "RELATION": -1,
+            "EI": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "zodiac_04",
+      "section": "zodiac",
+      "type": "mcq",
+      "text": "发生矛盾后，你通常会：",
+      "active": true,
+      "dimension": "EMOTION",
+      "options": [
+        {
+          "id": "a",
+          "label": "先讲清问题，再规划修复步骤",
+          "weight": {
+            "EMOTION": 1,
+            "JP": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "先慢慢安抚大家的情绪",
+          "weight": {
+            "EMOTION": -1,
+            "TF": -1
+          }
+        }
+      ]
+    },
+    {
+      "id": "birth_time",
+      "section": "birth",
+      "type": "time",
+      "text": "如果你知道自己的出生时间，请尽量填写，这会用于八字与星盘的娱乐向推断。",
+      "active": true
+    },
+    {
+      "id": "birth_place",
+      "section": "birth",
+      "type": "location",
+      "text": "出生地（搜索城市并选择）",
+      "placeholder": "例如：上海、北京、Tokyo、New York",
+      "active": true
+    },
+    {
+      "id": "tarot_01",
+      "section": "tarot",
+      "type": "mcq",
+      "text": "面对一个全新的机会时，你更容易先进入哪种状态？",
+      "active": true,
+      "dimension": "TAROT",
+      "options": [
+        {
+          "id": "a",
+          "label": "先上手推进，边做边看结果",
+          "weight": {
+            "tarot_chariot": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "先盘清资源和方法，再出手",
+          "weight": {
+            "tarot_magician": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "先拉开距离观察，确认自己真正想要什么",
+          "weight": {
+            "tarot_hermit": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "先想象这件事可能带来的长线变化",
+          "weight": {
+            "tarot_star": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "tarot_02",
+      "section": "tarot",
+      "type": "mcq",
+      "text": "别人最容易从你身上感受到的能量是：",
+      "active": true,
+      "dimension": "TAROT",
+      "options": [
+        {
+          "id": "a",
+          "label": "目标感很强，知道该往哪里冲",
+          "weight": {
+            "tarot_chariot": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "很会把零散资源变成可执行方案",
+          "weight": {
+            "tarot_magician": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "有自己的节奏，不轻易被外界带跑",
+          "weight": {
+            "tarot_hermit": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "带着一点理想主义，让人看到希望",
+          "weight": {
+            "tarot_star": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "tarot_03",
+      "section": "tarot",
+      "type": "mcq",
+      "text": "最近的你更需要哪种提醒？",
+      "active": true,
+      "dimension": "TAROT",
+      "options": [
+        {
+          "id": "a",
+          "label": "继续冲，但别把自己压成只有结果的人",
+          "weight": {
+            "tarot_chariot": 1,
+            "tarot_star": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "把灵感变成可落地动作，而不是只停在想法里",
+          "weight": {
+            "tarot_magician": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "留一点独处时间，让答案自己浮上来",
+          "weight": {
+            "tarot_hermit": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "别急着否定愿景，先给它一段生长期",
+          "weight": {
+            "tarot_star": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "tarot_04",
+      "section": "tarot",
+      "type": "mcq",
+      "text": "如果必须用一种方式赢回掌控感，你会选：",
+      "active": true,
+      "dimension": "TAROT",
+      "options": [
+        {
+          "id": "a",
+          "label": "马上把最重要的一步先做掉",
+          "weight": {
+            "tarot_chariot": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "重新搭一套方法或工具",
+          "weight": {
+            "tarot_magician": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "暂停输入，先回到内心的判断",
+          "weight": {
+            "tarot_hermit": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "找一个更值得投入的远方向",
+          "weight": {
+            "tarot_star": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bazi_01",
+      "section": "bazi",
+      "type": "mcq",
+      "text": "你的能量更像下面哪种状态？",
+      "active": true,
+      "dimension": "BAZI",
+      "options": [
+        {
+          "id": "a",
+          "label": "持续生长，喜欢一点点长出来",
+          "weight": {
+            "bazi_wood": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "快速点燃，靠热度推动现场",
+          "weight": {
+            "bazi_fire": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "稳稳承接，把局面先托住",
+          "weight": {
+            "bazi_earth": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "先立边界，再谈效率和标准",
+          "weight": {
+            "bazi_metal": 2
+          }
+        },
+        {
+          "id": "e",
+          "label": "保持流动，先观察再找到切口",
+          "weight": {
+            "bazi_water": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bazi_02",
+      "section": "bazi",
+      "type": "mcq",
+      "text": "遇到压力时，你通常会先做什么？",
+      "active": true,
+      "dimension": "BAZI",
+      "options": [
+        {
+          "id": "a",
+          "label": "给自己找一个新的增长方向",
+          "weight": {
+            "bazi_wood": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "把气氛先提起来，让事情重新动起来",
+          "weight": {
+            "bazi_fire": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "先稳住基本盘和关键关系",
+          "weight": {
+            "bazi_earth": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "重新切规则、边界和优先级",
+          "weight": {
+            "bazi_metal": 2
+          }
+        },
+        {
+          "id": "e",
+          "label": "退一步观察局势，再换路径",
+          "weight": {
+            "bazi_water": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bazi_03",
+      "section": "bazi",
+      "type": "mcq",
+      "text": "你更容易在哪类环境里发挥稳定？",
+      "active": true,
+      "dimension": "BAZI",
+      "options": [
+        {
+          "id": "a",
+          "label": "允许试错和成长的团队",
+          "weight": {
+            "bazi_wood": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "节奏快、反馈强的场子",
+          "weight": {
+            "bazi_fire": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "责任清晰、彼此可靠的组织",
+          "weight": {
+            "bazi_earth": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "标准明确、逻辑严谨的体系",
+          "weight": {
+            "bazi_metal": 2
+          }
+        },
+        {
+          "id": "e",
+          "label": "自由度高、信息密度大的场域",
+          "weight": {
+            "bazi_water": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "bazi_04",
+      "section": "bazi",
+      "type": "mcq",
+      "text": "如果最近要做一次调整，你最该补的是：",
+      "active": true,
+      "dimension": "BAZI",
+      "options": [
+        {
+          "id": "a",
+          "label": "持续性和耐心",
+          "weight": {
+            "bazi_wood": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "表达欲和存在感",
+          "weight": {
+            "bazi_fire": 2
+          }
+        },
+        {
+          "id": "c",
+          "label": "稳定感和落地性",
+          "weight": {
+            "bazi_earth": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "规则感和决断力",
+          "weight": {
+            "bazi_metal": 2
+          }
+        },
+        {
+          "id": "e",
+          "label": "弹性和洞察力",
+          "weight": {
+            "bazi_water": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "astro_01",
+      "section": "astro",
+      "type": "mcq",
+      "text": "进入一个新环境时，你会先注意什么？",
+      "active": true,
+      "dimension": "ASTRO",
+      "options": [
+        {
+          "id": "a",
+          "label": "我该如何出现，别人会怎么认识我",
+          "weight": {
+            "house_1": 2,
+            "house_10": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "这里的资源、回报和稳定性怎么样",
+          "weight": {
+            "house_2": 2,
+            "house_6": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "人际流动和信息交换顺不顺",
+          "weight": {
+            "house_3": 2,
+            "house_11": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "关系边界和深层氛围安不安全",
+          "weight": {
+            "house_8": 2,
+            "house_12": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "astro_02",
+      "section": "astro",
+      "type": "mcq",
+      "text": "你最容易被哪类议题长期吸引？",
+      "active": true,
+      "dimension": "ASTRO",
+      "options": [
+        {
+          "id": "a",
+          "label": "自我表达、作品、舞台与创造",
+          "weight": {
+            "house_5": 2,
+            "house_1": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "家庭、归属、安全和照顾",
+          "weight": {
+            "house_4": 2,
+            "house_7": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "知识拓展、远方、视野升级",
+          "weight": {
+            "house_9": 2,
+            "house_3": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "合作网络、社群和共同愿景",
+          "weight": {
+            "house_11": 2,
+            "house_7": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "astro_03",
+      "section": "astro",
+      "type": "mcq",
+      "text": "当你规划未来时，最先想清的是：",
+      "active": true,
+      "dimension": "ASTRO",
+      "options": [
+        {
+          "id": "a",
+          "label": "我想成为什么样的人",
+          "weight": {
+            "house_1": 2,
+            "house_9": 1
+          }
+        },
+        {
+          "id": "b",
+          "label": "我想建立怎样的事业位置",
+          "weight": {
+            "house_10": 2,
+            "house_2": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "我想和谁一起走以及如何合作",
+          "weight": {
+            "house_7": 2,
+            "house_11": 1
+          }
+        },
+        {
+          "id": "d",
+          "label": "我想把哪些隐秘课题处理干净",
+          "weight": {
+            "house_12": 2,
+            "house_8": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "astro_04",
+      "section": "astro",
+      "type": "mcq",
+      "text": "你更容易在哪种状态下感觉自己被点亮？",
+      "active": true,
+      "dimension": "ASTRO",
+      "options": [
+        {
+          "id": "a",
+          "label": "有人看见我的能力和表达",
+          "weight": {
+            "house_5": 1,
+            "house_10": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "我能把复杂事情整理得更有效率",
+          "weight": {
+            "house_6": 2,
+            "house_2": 1
+          }
+        },
+        {
+          "id": "c",
+          "label": "我和别人建立了真实连接",
+          "weight": {
+            "house_4": 1,
+            "house_7": 2
+          }
+        },
+        {
+          "id": "d",
+          "label": "我在深度研究里找到新的洞察",
+          "weight": {
+            "house_8": 1,
+            "house_12": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_01",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "?????",
+      "rightLabel": "?????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_02",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_03",
+      "section": "mbti",
+      "type": "likert",
+      "text": "???????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_04",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "?????????",
+      "rightLabel": "???????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_05",
+      "section": "mbti",
+      "type": "likert",
+      "text": "???????????????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_06",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????????",
+      "active": true,
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "?????????",
+      "rightLabel": "???????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_07",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "?????????????????",
+      "active": true,
+      "dimension": "EI",
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "??????????????",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "?????????????????",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_08",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "?????????????",
+      "active": true,
+      "dimension": "EI",
+      "axis": "EI",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "??????????",
+          "weight": {
+            "EI": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "?????????????",
+          "weight": {
+            "EI": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_09",
+      "section": "mbti",
+      "type": "likert",
+      "text": "?????????????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "??????",
+      "neutralLabel": "????"
+    },
+    {
+      "id": "mbti_v2_10",
+      "section": "mbti",
+      "type": "likert",
+      "text": "?????????????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_11",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "????????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_12",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_13",
+      "section": "mbti",
+      "type": "likert",
+      "text": "???????????????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_14",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????????????",
+      "active": true,
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_15",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "????????????????",
+      "active": true,
+      "dimension": "SN",
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "??????????",
+          "weight": {
+            "SN": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "?????????",
+          "weight": {
+            "SN": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_16",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "???????????????",
+      "active": true,
+      "dimension": "SN",
+      "axis": "SN",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "?????????????",
+          "weight": {
+            "SN": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "????????????????",
+          "weight": {
+            "SN": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_17",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "????????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_18",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "?????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_19",
+      "section": "mbti",
+      "type": "likert",
+      "text": "?????????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "??????????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_20",
+      "section": "mbti",
+      "type": "likert",
+      "text": "???????????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "??????",
+      "rightLabel": "????????",
+      "neutralLabel": "????"
+    },
+    {
+      "id": "mbti_v2_21",
+      "section": "mbti",
+      "type": "likert",
+      "text": "???????????????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "??????????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_22",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????????",
+      "active": true,
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_23",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "??????????????????",
+      "active": true,
+      "dimension": "TF",
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "??????????",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "?????????????",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_24",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "??????????????????????",
+      "active": true,
+      "dimension": "TF",
+      "axis": "TF",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "?????????????",
+          "weight": {
+            "TF": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "??????????????",
+          "weight": {
+            "TF": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_25",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_26",
+      "section": "mbti",
+      "type": "likert",
+      "text": "?????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "????????",
+      "rightLabel": "???????",
+      "neutralLabel": "????"
+    },
+    {
+      "id": "mbti_v2_27",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "?????????",
+      "rightLabel": "?????????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_28",
+      "section": "mbti",
+      "type": "likert",
+      "text": "?????????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "????"
+    },
+    {
+      "id": "mbti_v2_29",
+      "section": "mbti",
+      "type": "likert",
+      "text": "????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "reverse",
+      "presentation": "likert",
+      "leftLabel": "??????",
+      "rightLabel": "??????",
+      "neutralLabel": "?????"
+    },
+    {
+      "id": "mbti_v2_30",
+      "section": "mbti",
+      "type": "likert",
+      "text": "??????????????????????????????",
+      "active": true,
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "likert",
+      "leftLabel": "???????",
+      "rightLabel": "???????",
+      "neutralLabel": "???"
+    },
+    {
+      "id": "mbti_v2_31",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "?????????????????",
+      "active": true,
+      "dimension": "JP",
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "???????????????????",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "???????????????",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mbti_v2_32",
+      "section": "mbti",
+      "type": "mcq",
+      "text": "???????????????????????",
+      "active": true,
+      "dimension": "JP",
+      "axis": "JP",
+      "polarity": "direct",
+      "presentation": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "????????????",
+          "weight": {
+            "JP": 2
+          }
+        },
+        {
+          "id": "b",
+          "label": "?????????????????",
+          "weight": {
+            "JP": -2
+          }
+        }
+      ]
+    }
+  ],
+  "mbtiProfiles": {
+    "ENTJ": {
+      "title": "指挥官",
+      "summary": "你擅长把目标拆成结构，并高效推进落地。",
+      "strengths": [
+        "决策迅速",
+        "系统思维",
+        "责任感强"
+      ],
+      "blindSpots": [
+        "说话可能过于直接",
+        "容易忽略情绪语境"
+      ],
+      "teamStyle": "适合负责规划、推进和团队对齐。",
+      "relationStyle": "表达清晰直接，但要补充情绪确认。"
+    },
+    "ENTP": {
+      "title": "创新者",
+      "summary": "你善于从讨论和好奇心里生出新点子与新路径。",
+      "strengths": [
+        "点子多",
+        "联想快",
+        "表达灵活"
+      ],
+      "blindSpots": [
+        "容易过早跳步",
+        "执行节奏不够稳定"
+      ],
+      "teamStyle": "适合头脑风暴和增长型实验。",
+      "relationStyle": "保持好奇心的同时，也要给对方稳定反馈。"
+    },
+    "ESFJ": {
+      "title": "协调者",
+      "summary": "你会在照顾关系的同时稳稳推动事情向前。",
+      "strengths": [
+        "共情力",
+        "可靠性",
+        "执行稳定"
+      ],
+      "blindSpots": [
+        "容易回避冲突",
+        "有时过度照顾别人"
+      ],
+      "teamStyle": "擅长维护团队氛围和跟进落地。",
+      "relationStyle": "先照顾别人没问题，但要保留边界。"
+    },
+    "ESFP": {
+      "title": "活力体验家",
+      "summary": "你关注真实体验，擅长把当下气氛带热。",
+      "strengths": [
+        "感染力",
+        "灵活度",
+        "情绪色彩丰富"
+      ],
+      "blindSpots": [
+        "注意力容易分散",
+        "承诺可能偏冲动"
+      ],
+      "teamStyle": "适合沟通、活动与现场推进。",
+      "relationStyle": "保留轻松感，同时减少情绪化反应。"
+    },
+    "ENFJ": {
+      "title": "联结者",
+      "summary": "你擅长把目标和人连接起来，并激励大家行动。",
+      "strengths": [
+        "共情式引导",
+        "愿景感",
+        "凝聚力"
+      ],
+      "blindSpots": [
+        "容易答应过多",
+        "不擅长拒绝"
+      ],
+      "teamStyle": "适合担任导师、协调者和推动者。",
+      "relationStyle": "保持温度的同时，也要把界限说清楚。"
+    },
+    "ENFP": {
+      "title": "灵感火花",
+      "summary": "你富有想象力，善于把零散想法点燃成方向。",
+      "strengths": [
+        "创造力",
+        "感染力",
+        "高能量"
+      ],
+      "blindSpots": [
+        "执行可能跟不上",
+        "容易同时开太多线程"
+      ],
+      "teamStyle": "适合创意、早期探索和原型阶段。",
+      "relationStyle": "把魅力转化为具体行动承诺，会更稳定。"
+    },
+    "N/A": {
+      "title": "开放心态",
+      "summary": "当前结果主要结合了情境题线索，其中一套系统仍在补充判断中。",
+      "strengths": [
+        "愿意探索",
+        "对测试过程有好奇心",
+        "适合作为自我观察起点"
+      ],
+      "blindSpots": [
+        "其中一套结论尚未完全成型"
+      ],
+      "teamStyle": "不妨把测试卡片分享给朋友，一起对照看看。",
+      "relationStyle": "保持基于事实的讨论，避免过度解读。"
+    },
+    "INTP": {
+      "title": "分析者",
+      "summary": "你喜欢先把问题想透，再决定怎么出手。",
+      "strengths": [
+        "批判性思维",
+        "抽象能力",
+        "深度专注"
+      ],
+      "blindSpots": [
+        "容易迟迟不定",
+        "可能过度分析"
+      ],
+      "teamStyle": "适合研究、分析和技术拆解。",
+      "relationStyle": "通过阶段性回应，减少沟通延迟。"
+    },
+    "ESTJ": {
+      "title": "管理者",
+      "summary": "你重视可靠性、顺序感和可执行标准。",
+      "strengths": [
+        "执行纪律",
+        "结构感",
+        "责任担当"
+      ],
+      "blindSpots": [
+        "压力下可能偏僵硬",
+        "实验意愿较低"
+      ],
+      "teamStyle": "适合运营、流程和落地管理。",
+      "relationStyle": "把为什么要这样安排说清楚会更好。"
+    },
+    "ESTP": {
+      "title": "行动派",
+      "summary": "你偏向用行动解决问题，反应快、实操强。",
+      "strengths": [
+        "务实",
+        "反应快",
+        "果断"
+      ],
+      "blindSpots": [
+        "可能忽略长期风险",
+        "精力波动较大"
+      ],
+      "teamStyle": "适合销售、支持和现场执行。",
+      "relationStyle": "情绪起伏出现时，尽快拉回到具体行动。"
+    },
+    "INFJ": {
+      "title": "愿景守护者",
+      "summary": "你能把价值感和现实影响连接起来。",
+      "strengths": [
+        "洞察深",
+        "意义感强",
+        "共情力高"
+      ],
+      "blindSpots": [
+        "容易给自己太大心理压力",
+        "情绪负荷偏重"
+      ],
+      "teamStyle": "适合教练式沟通和长期策略讨论。",
+      "relationStyle": "早点说出自己的期待，会少很多误会。"
+    },
+    "INFP": {
+      "title": "理想主义者",
+      "summary": "你受到价值观和内在真实感的驱动。",
+      "strengths": [
+        "想象力",
+        "同理心",
+        "真诚"
+      ],
+      "blindSpots": [
+        "容易延迟决策",
+        "可能低估现实约束"
+      ],
+      "teamStyle": "适合叙事、创意和产品表达。",
+      "relationStyle": "用一些小而具体的承诺，能让关系更稳。"
+    },
+    "ISTJ": {
+      "title": "守护者",
+      "summary": "你重视承诺，也擅长用稳定节奏把事做好。",
+      "strengths": [
+        "责任心",
+        "流程质量",
+        "输出稳定"
+      ],
+      "blindSpots": [
+        "对变化较谨慎",
+        "容易陷入固化惯性"
+      ],
+      "teamStyle": "适合质量控制、文档和流程维护。",
+      "relationStyle": "用稳定可预期来建立信任。"
+    },
+    "ISTP": {
+      "title": "解决者",
+      "summary": "你喜欢直接处理现实问题，重视实操与效率。",
+      "strengths": [
+        "技术直觉",
+        "不确定中的冷静",
+        "自我修正能力"
+      ],
+      "blindSpots": [
+        "情绪表达较少",
+        "关系推进偏慢"
+      ],
+      "teamStyle": "适合调试、排障和具体实现。",
+      "relationStyle": "及时说出你的判断，不要总留到最后。"
+    },
+    "INTJ": {
+      "title": "建构师",
+      "summary": "你擅长搭建系统，并沿着长期路线稳步推进。",
+      "strengths": [
+        "战略规划",
+        "独立性",
+        "精确度"
+      ],
+      "blindSpots": [
+        "情绪上不易被看懂",
+        "容易显得疏离"
+      ],
+      "teamStyle": "适合架构设计和复杂问题拆解。",
+      "relationStyle": "把内心的逻辑模型说出来，别人会更容易理解你。"
+    },
+    "ISFJ": {
+      "title": "稳定支持者",
+      "summary": "你把关心和可靠性结合得很自然。",
+      "strengths": [
+        "一致性",
+        "服务意识",
+        "关系敏感度"
+      ],
+      "blindSpots": [
+        "容易因为照顾别人过度消耗",
+        "不太愿意分工"
+      ],
+      "teamStyle": "适合新人带教和稳定支持。",
+      "relationStyle": "保持温柔的同时，也要保护自己的界限。"
+    },
+    "ISFP": {
+      "title": "审美行动者",
+      "summary": "你能把感受转化成具体而有温度的行动。",
+      "strengths": [
+        "审美感",
+        "共情力",
+        "真诚照顾"
+      ],
+      "blindSpots": [
+        "倾向回避冲突",
+        "容易精力透支"
+      ],
+      "teamStyle": "适合设计落地和支持型协作。",
+      "relationStyle": "设定一个温和但明确的底线，会更舒服。"
+    }
+  },
+  "zodiacProfiles": {
+    "Unknown": {
+      "title": "待补充分析",
+      "summary": "完成这部分后，就能解锁更完整的星座匹配与组合建议。",
+      "strengths": [
+        "继续探索你的答案",
+        "把结果分享给朋友做对比"
+      ],
+      "blindSpots": [
+        "尚未提供出生日期",
+        "缺少生日时组合会有波动"
+      ],
+      "vibe": "还差一个关键信号就能更完整。"
+    },
+    "Aries": {
+      "title": "火焰发起者",
+      "summary": "你起步快，行动力强，容易带起节奏。",
+      "strengths": [
+        "行动力强",
+        "有勇气",
+        "精力高"
+      ],
+      "blindSpots": [
+        "容易不耐烦",
+        "有透支风险"
+      ],
+      "vibe": "在团队里像点火者。"
+    },
+    "Taurus": {
+      "title": "稳定建设者",
+      "summary": "你偏好务实且可持续的推进方式。",
+      "strengths": [
+        "韧性",
+        "务实",
+        "可靠"
+      ],
+      "blindSpots": [
+        "转向较慢",
+        "对新变化偏保守"
+      ],
+      "vibe": "擅长长期稳步推进。"
+    },
+    "Gemini": {
+      "title": "灵感切换者",
+      "summary": "你好奇、能说，也擅长同时处理多条信息线。",
+      "strengths": [
+        "适应力",
+        "信息整合",
+        "表达清晰"
+      ],
+      "blindSpots": [
+        "容易分散",
+        "切换过快"
+      ],
+      "vibe": "短时间里想法很多。"
+    },
+    "Cancer": {
+      "title": "情绪守护者",
+      "summary": "你对情绪变化敏感，也愿意照顾别人。",
+      "strengths": [
+        "敏锐倾听",
+        "保护欲",
+        "温度感"
+      ],
+      "blindSpots": [
+        "容易担忧",
+        "容易多想"
+      ],
+      "vibe": "很快能营造安全感。"
+    },
+    "Leo": {
+      "title": "聚光焦点",
+      "summary": "你通过可见度、热情和存在感影响他人。",
+      "strengths": [
+        "表达力",
+        "魅力",
+        "带动氛围"
+      ],
+      "blindSpots": [
+        "在意认可",
+        "容易答应过多"
+      ],
+      "vibe": "给团队带来勇气和热度。"
+    },
+    "Virgo": {
+      "title": "细节打磨者",
+      "summary": "你通过精确细节让事情变得更好。",
+      "strengths": [
+        "质量意识",
+        "方法感",
+        "务实优化"
+      ],
+      "blindSpots": [
+        "容易完美主义",
+        "对瑕疵压力大"
+      ],
+      "vibe": "稳定推进质量提升。"
+    },
+    "Libra": {
+      "title": "平衡调停者",
+      "summary": "你重视公平，也在乎关系是否舒服。",
+      "strengths": [
+        "协调力",
+        "审美感",
+        "外交感"
+      ],
+      "blindSpots": [
+        "容易过度权衡",
+        "决策拖延"
+      ],
+      "vibe": "擅长把冲突变成对话。"
+    },
+    "Scorpio": {
+      "title": "深度洞察者",
+      "summary": "你会深入感知模式、边界与人心。",
+      "strengths": [
+        "深度",
+        "专注",
+        "边界感"
+      ],
+      "blindSpots": [
+        "情绪防御强",
+        "有时过于严厉"
+      ],
+      "vibe": "内在判断很强。"
+    },
+    "Sagittarius": {
+      "title": "远行探索者",
+      "summary": "你擅长把远方愿景转成有意义的行动。",
+      "strengths": [
+        "大局观",
+        "乐观",
+        "扩张力"
+      ],
+      "blindSpots": [
+        "长线耐心不足",
+        "容易推进过快"
+      ],
+      "vibe": "能点亮更远的可能性。"
+    },
+    "Capricorn": {
+      "title": "结果建构者",
+      "summary": "你通过结构和持续投入来确保结果。",
+      "strengths": [
+        "责任感",
+        "稳定性",
+        "标准感"
+      ],
+      "blindSpots": [
+        "容易给自己太大压力",
+        "容易过度工作"
+      ],
+      "vibe": "以结果为核心推进。"
+    },
+    "Aquarius": {
+      "title": "未来开拓者",
+      "summary": "你善于围绕未来可能性连接人和想法。",
+      "strengths": [
+        "原创性",
+        "群体视角",
+        "独立性"
+      ],
+      "blindSpots": [
+        "表达可能过于抽象",
+        "容易理想化"
+      ],
+      "vibe": "擅长打破固有框架。"
+    },
+    "Pisces": {
+      "title": "共感流动者",
+      "summary": "你在情绪场景里敏感、柔软，也很有适应力。",
+      "strengths": [
+        "共情",
+        "想象力",
+        "安抚力"
+      ],
+      "blindSpots": [
+        "边界模糊",
+        "决策摇摆"
+      ],
+      "vibe": "温柔但有影响力。"
+    }
+  },
+  "comboRules": {
+    "A": [
+      {
+        "id": "A-1",
+        "condition": "startsWith(mbti,'E') && zodiacGroup === 'fire'",
+        "title": "高能火象联结",
+        "communication": "开场先给出明确下一步，再邀请对方反馈。",
+        "emotionTrigger": "当别人阻断节奏时，你的能量可能会明显下降。",
+        "relationship": "先一起定短期行动，再补一轮情绪复盘。",
+        "deepTalk": "每周试着说出一个目标，再补一句真实感受。"
+      },
+      {
+        "id": "A-2",
+        "condition": "startsWith(mbti,'I') && zodiacGroup === 'water'",
+        "title": "内敛深水气质",
+        "communication": "先听再说，表达时尽量精准。",
+        "emotionTrigger": "沉默容易被误解成抽离。",
+        "relationship": "用定期的情绪确认减少误会。",
+        "deepTalk": "冲突后的 24 小时内，主动发出一次近况更新。"
+      },
+      {
+        "id": "A-3",
+        "condition": "startsWith(mbti,'E') && zodiacGroup === 'earth'",
+        "title": "行动力与稳定感组合",
+        "communication": "开场可以温和，但任务要尽快落到具体。",
+        "emotionTrigger": "突发混乱会让你明显烦躁。",
+        "relationship": "固定节奏加一点弹性，最适合你。",
+        "deepTalk": "每次协作先说清角色、范围和兜底方案。"
+      },
+      {
+        "id": "A-4",
+        "condition": "startsWith(mbti,'I') && zodiacGroup === 'air'",
+        "title": "对话型分析者",
+        "communication": "先写下观点，再用简短表达面对面说明。",
+        "emotionTrigger": "过强的情绪表达会降低你的接收度。",
+        "relationship": "让讨论围绕目标并保持简洁更有效。",
+        "deepTalk": "试试“事实、感受、请求”三段式表达。"
+      },
+      {
+        "id": "A-5",
+        "condition": "true",
+        "title": "默认混合型",
+        "communication": "在表达和停顿之间保持平衡，先确认语境再判断。",
+        "emotionTrigger": "压力下你可能在很快和沉默之间切换。",
+        "relationship": "把模糊行为转成明确预期会更舒服。",
+        "deepTalk": "用三句话表达：我看到了什么、我感受如何、我需要什么。"
+      }
+    ],
+    "B": [
+      {
+        "id": "B-1",
+        "condition": "startsWith(mbti,'E') && zodiacGroup === 'fire'",
+        "title": "火力驱动型",
+        "communication": "先说结果，再在更新里补上共情。",
+        "emotionTrigger": "太久没有推进会让你坐不住。",
+        "relationship": "给出明确时间点和后续动作。",
+        "deepTalk": "紧张时先停一下，再总结一个下一步。"
+      },
+      {
+        "id": "B-2",
+        "condition": "startsWith(mbti,'I') && zodiacGroup === 'water'",
+        "title": "安静锚点",
+        "communication": "用低噪音的表达，再补一个明确确认。",
+        "emotionTrigger": "负荷过高时，你会暂时说不出话。",
+        "relationship": "稳定的关心信号能带来安全感。",
+        "deepTalk": "设一个每周小检查，并给出一次情绪评分。"
+      },
+      {
+        "id": "B-3",
+        "condition": "startsWith(mbti,'E') && zodiacGroup === 'air'",
+        "title": "联结启动器",
+        "communication": "你擅长快速创造短暂而高效的对齐时刻。",
+        "emotionTrigger": "太表层的聊天会让你觉得空。",
+        "relationship": "把宽泛想法落到一个具体动作上。",
+        "deepTalk": "每周问出一个有难度但真诚的问题。"
+      },
+      {
+        "id": "B-4",
+        "condition": "startsWith(mbti,'I') && zodiacGroup === 'air'",
+        "title": "先思后说",
+        "communication": "先在脑中打草稿，再用两句话讲出核心。",
+        "emotionTrigger": "情绪过强的场面会让你变得不够清晰。",
+        "relationship": "冲突时要保护好自己的认知带宽。",
+        "deepTalk": "先发一段短文字，再进行短通话。"
+      },
+      {
+        "id": "B-5",
+        "condition": "true",
+        "title": "通用融合型",
+        "communication": "用稳定和小承诺来建立信任。",
+        "emotionTrigger": "仓促的交流会制造不必要压力。",
+        "relationship": "把紧张情绪转成一次约定好的对话。",
+        "deepTalk": "为接下来 7 天设定一条可执行的互动规则。"
+      }
+    ]
+  },
+  "abAllocation": {
+    "quick-star-mbti": {
+      "A": 60,
+      "B": 40
+    },
+    "quick-mbti": {
+      "A": 100,
+      "B": 0
+    },
+    "quick-zodiac": {
+      "A": 80,
+      "B": 20
+    }
+  },
+  "tarotProfiles": {
+    "tarot_chariot": {
+      "title": "推进型原型",
+      "cardName": "战车",
+      "summary": "你在关键时刻更像战车牌，擅长把停滞局面重新推起来。",
+      "strengths": [
+        "执行推动",
+        "目标感",
+        "临场魄力"
+      ],
+      "blindSpots": [
+        "容易拉满节奏",
+        "忽略情绪缓冲"
+      ],
+      "guidance": "先定一条主线，再给自己保留修正空间。"
+    },
+    "tarot_magician": {
+      "title": "创造型原型",
+      "cardName": "魔术师",
+      "summary": "你习惯把资源、方法和表达重新编排成新的机会。",
+      "strengths": [
+        "整合能力",
+        "启动能力",
+        "表达掌控"
+      ],
+      "blindSpots": [
+        "容易过度控场",
+        "想得快做得也快，可能跳步"
+      ],
+      "guidance": "让方法服务目标，而不是被工具感绑住。"
+    },
+    "tarot_hermit": {
+      "title": "洞察型原型",
+      "cardName": "隐士",
+      "summary": "你需要通过观察和沉淀形成自己的判断，不喜欢被外界噪音牵着走。",
+      "strengths": [
+        "独立思考",
+        "深度洞察",
+        "边界感"
+      ],
+      "blindSpots": [
+        "容易显得慢热",
+        "在关键节点可能过于谨慎"
+      ],
+      "guidance": "保留独处，但别让犹豫消耗掉行动窗口。"
+    },
+    "tarot_star": {
+      "title": "愿景型原型",
+      "cardName": "星星",
+      "summary": "你更容易从远景、意义和未来可能性中获得持续能量。",
+      "strengths": [
+        "希望感",
+        "长线视角",
+        "鼓舞他人"
+      ],
+      "blindSpots": [
+        "容易理想化",
+        "有时忽略短期现实"
+      ],
+      "guidance": "愿景要落到下一步动作上，越具体越有力量。"
+    }
+  },
+  "baziProfiles": {
+    "bazi_wood": {
+      "title": "生长木",
+      "element": "木",
+      "summary": "你的节奏更像向上生长的木，适合在持续迭代中扩大能力边界。",
+      "strengths": [
+        "成长性",
+        "延展力",
+        "长期投入"
+      ],
+      "blindSpots": [
+        "容易把自己拉得太满",
+        "碰到阻力时会想换方向"
+      ],
+      "energy": "你需要在有成长空间的环境里持续拉高自己。"
+    },
+    "bazi_fire": {
+      "title": "点燃火",
+      "element": "火",
+      "summary": "你的气场更像火，适合靠表达、热度和行动感带动局面。",
+      "strengths": [
+        "感染力",
+        "推动力",
+        "存在感"
+      ],
+      "blindSpots": [
+        "容易消耗过快",
+        "情绪上头时判断会变快"
+      ],
+      "energy": "你适合高反馈、高互动的环境，不宜长期被压在低能见度位置。"
+    },
+    "bazi_earth": {
+      "title": "承载土",
+      "element": "土",
+      "summary": "你的稳定性很强，擅长承接、协调和把事情慢慢做实。",
+      "strengths": [
+        "稳定托底",
+        "耐心",
+        "组织感"
+      ],
+      "blindSpots": [
+        "容易过度承担",
+        "有时对变化不够快"
+      ],
+      "energy": "你适合在可靠关系和明确责任中建立长期影响力。"
+    },
+    "bazi_metal": {
+      "title": "定界金",
+      "element": "金",
+      "summary": "你的优势在于切边界、立标准、做判断，能把混乱拉回秩序。",
+      "strengths": [
+        "规则感",
+        "决断力",
+        "结构化"
+      ],
+      "blindSpots": [
+        "容易显得过硬",
+        "对模糊和低标准容忍度低"
+      ],
+      "energy": "你在标准清晰、目标明确的体系里最容易迅速建立专业形象。"
+    },
+    "bazi_water": {
+      "title": "流动水",
+      "element": "水",
+      "summary": "你的思维更像水，善于观察、连接信息并寻找更柔软的路径。",
+      "strengths": [
+        "洞察力",
+        "适应力",
+        "整合信息"
+      ],
+      "blindSpots": [
+        "容易想太多",
+        "节奏被打乱时会先退回观察"
+      ],
+      "energy": "你需要保留思考与观察的空间，环境越嘈杂越要主动留白。"
+    }
+  },
+  "astroProfiles": {
+    "house_1": {
+      "title": "自我驱动宫位",
+      "houseName": "第一宫",
+      "summary": "自我表达、身份感和个人风格。",
+      "strengths": [
+        "存在感",
+        "自我启动",
+        "风格明确"
+      ],
+      "blindSpots": [
+        "容易只顾自己节奏",
+        "压力下会变得强撑"
+      ],
+      "growthTip": "别只想着自己怎么表现，也要观察别人如何接住你。"
+    },
+    "house_2": {
+      "title": "价值沉淀宫位",
+      "houseName": "第二宫",
+      "summary": "资源、价值感与稳定兑现。",
+      "strengths": [
+        "重视长期回报",
+        "资源整合",
+        "现实判断"
+      ],
+      "blindSpots": [
+        "容易过度关注安全感",
+        "在不确定里起步较慢"
+      ],
+      "growthTip": "把能力和回报绑定起来，你会更有底气。"
+    },
+    "house_3": {
+      "title": "沟通流动宫位",
+      "houseName": "第三宫",
+      "summary": "表达、连接、学习和快速反馈。",
+      "strengths": [
+        "信息处理",
+        "表达能力",
+        "反应快"
+      ],
+      "blindSpots": [
+        "容易分散",
+        "想法太多时节奏会乱"
+      ],
+      "growthTip": "把高频输出沉淀成体系内容，会更容易放大影响力。"
+    },
+    "house_4": {
+      "title": "归属滋养宫位",
+      "houseName": "第四宫",
+      "summary": "安全感、归属感与情绪容器。",
+      "strengths": [
+        "陪伴感",
+        "稳定关系",
+        "情绪承接"
+      ],
+      "blindSpots": [
+        "容易被情绪牵动",
+        "对关系安全感要求较高"
+      ],
+      "growthTip": "先照顾自己，再去照顾别人，关系会更稳。"
+    },
+    "house_5": {
+      "title": "创作表达宫位",
+      "houseName": "第五宫",
+      "summary": "创造、热情、舞台感和作品意识。",
+      "strengths": [
+        "创意表达",
+        "感染力",
+        "风格化输出"
+      ],
+      "blindSpots": [
+        "容易在意外部反馈",
+        "情绪波动会影响创作"
+      ],
+      "growthTip": "固定输出作品，比等待灵感更能建立你的代表性。"
+    },
+    "house_6": {
+      "title": "秩序服务宫位",
+      "houseName": "第六宫",
+      "summary": "流程、效率、日常管理和交付能力。",
+      "strengths": [
+        "执行稳定",
+        "优化流程",
+        "责任感"
+      ],
+      "blindSpots": [
+        "容易过度劳累",
+        "可能把自己困在琐事里"
+      ],
+      "growthTip": "别只做救火者，要让你的方法成为团队资产。"
+    },
+    "house_7": {
+      "title": "关系合作宫位",
+      "houseName": "第七宫",
+      "summary": "合作、结盟、谈判与双向关系。",
+      "strengths": [
+        "协同能力",
+        "共情与对齐",
+        "关系经营"
+      ],
+      "blindSpots": [
+        "容易在意他人反馈",
+        "边界不清时会耗能"
+      ],
+      "growthTip": "合作前先谈清边界，关系反而会更轻松。"
+    },
+    "house_8": {
+      "title": "深度转化宫位",
+      "houseName": "第八宫",
+      "summary": "深层议题、变化、风险与重组。",
+      "strengths": [
+        "看透本质",
+        "抗压能力",
+        "处理复杂关系"
+      ],
+      "blindSpots": [
+        "容易把事情想得过深",
+        "不容易快速信任"
+      ],
+      "growthTip": "学会把深度思考翻译给别人听，影响力会更大。"
+    },
+    "house_9": {
+      "title": "远景拓展宫位",
+      "houseName": "第九宫",
+      "summary": "远方、学习、信念和更大的视野。",
+      "strengths": [
+        "高视角",
+        "学习力",
+        "方向感"
+      ],
+      "blindSpots": [
+        "容易嫌现实不够理想",
+        "不喜欢被局限"
+      ],
+      "growthTip": "给理想配一张执行地图，远景才会真正落地。"
+    },
+    "house_10": {
+      "title": "事业目标宫位",
+      "houseName": "第十宫",
+      "summary": "事业位置、社会角色与外部影响。",
+      "strengths": [
+        "目标感",
+        "责任担当",
+        "职业野心"
+      ],
+      "blindSpots": [
+        "容易给自己过高要求",
+        "过度在意阶段性结果"
+      ],
+      "growthTip": "把职业目标拆成阶段里程碑，会比一直顶着大目标更稳。"
+    },
+    "house_11": {
+      "title": "社群网络宫位",
+      "houseName": "第十一宫",
+      "summary": "社群、未来关系网和共同愿景。",
+      "strengths": [
+        "连接资源",
+        "组织网络",
+        "长期协作"
+      ],
+      "blindSpots": [
+        "容易对圈层期待过高",
+        "人太多时边界会模糊"
+      ],
+      "growthTip": "经营少量高质量关系，比堆积联系人更有效。"
+    },
+    "house_12": {
+      "title": "潜意识疗愈宫位",
+      "houseName": "第十二宫",
+      "summary": "潜意识、幕后能量、退隐与修复。",
+      "strengths": [
+        "直觉",
+        "内省能力",
+        "幕后支持"
+      ],
+      "blindSpots": [
+        "容易把压力往内吞",
+        "不想说时别人很难看懂你"
+      ],
+      "growthTip": "定期让情绪和信息排空，你的判断会更稳。"
+    }
+  }
+}
